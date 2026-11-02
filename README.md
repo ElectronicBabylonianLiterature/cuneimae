@@ -38,26 +38,6 @@ python .\main_finetune_cuneimae_label_efficiency_nocrop.py `
   --percentages 1 25 50 75 100
 ```
 
-## External CSDD Fine-Tuning with 100-Epoch CuneiMAE Pretraining
-
-The commands below initialize CSDD experiments from a CuneiMAE checkpoint obtained after 100 pretraining epochs. The experiments use a reconstructed 187-class CSDD-derived split. Replace the example paths with the locations of your project, data, checkpoint, and results directory. Run these Bash commands in the same shell session so the variables remain available.
-
-### Configure Paths
-
-```bash
-PROJECT_DIR="/path/to/cuneimae"
-DATA_DIR="/path/to/csdd_data"
-PRETRAINED_CHECKPOINT="/path/to/cuneimae_100_epoch_checkpoint.pth"
-RESULTS_DIR="/path/to/results"
-
-TRAIN_CSV="$DATA_DIR/train.csv"
-VAL_CSV="$DATA_DIR/validation.csv"
-TEST_CSV="$DATA_DIR/test.csv"
-
-cd "$PROJECT_DIR"
-mkdir -p "$RESULTS_DIR"
-```
-
 ## External CSDD Evaluation
 
 The experiments use the reconstructed 187-class CSDD-derived split. ResNet-18 and ViT-B/16 are ImageNet-initialized baselines; only the CuneiMAE experiments use the 100-epoch CuneiMAE checkpoint.
@@ -298,7 +278,6 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
   --num_workers 0 \
   --seed 42
 ```
-
 ## Acknowledgments
 
 CuneiMAE builds on the PyTorch implementation of Masked Autoencoders from [Facebook Research](https://github.com/facebookresearch/mae). We thank the contributors to the [Electronic Babylonian Literature sign-classification repository](https://github.com/ElectronicBabylonianLiterature/signs-classification) and the [cuneiform OCR data repository](https://github.com/ElectronicBabylonianLiterature/cuneiform-ocr-data) for making their code and resources available. We also thank the developers of [ProtoSnap](https://github.com/TAU-VAILab/ProtoSnap) for releasing the models used to generate synthetic sign samples.
