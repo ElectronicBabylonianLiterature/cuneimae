@@ -3,9 +3,9 @@ Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
 ## Internal Label Efficeincy Finetunining
 
-### Internal ResNet-18 Label-Efficiency Baseline
+### ImageNet-Initialized ResNet-18 Label-Efficiency Baseline
 
-This command trains an ImageNet-initialized ResNet-18 for 100 epochs on the internal 218-class label-efficiency subsets. Adjust the paths to match your data layout.
+This command evaluates an ImageNet-initialized ResNet-18 on the internal 218-class label-efficiency subsets at 1%, 25%, 50%, 75%, and 100% of the training data. The percentages are handled by the script; adjust the data and output paths to match your setup.
 
 ```powershell
 python .\finetune_resnet18_label_efficiency_nocrop.py `
