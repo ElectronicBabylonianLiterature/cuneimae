@@ -205,6 +205,25 @@ python train_external_cuneimae_cn_nocrop.py \
 
 This configuration corresponds to Table 8. It performs 90 epochs of end-to-end fine-tuning without synthetic augmentation and selects the checkpoint based on validation performance.
 
+#### ResNet-18 Full Fine-Tuning on CSDD for 90 Epochs
+
+Run this command from the project root in an environment with the required dependencies installed. Adjust the dataset paths to match your setup.
+
+```powershell
+python .\train_external_resnet18_nocrops.py `
+  --train_csv ".\data\external_preparation\external_train_probe.csv" `
+  --val_csv ".\data\external_preparation\external_val_probe.csv" `
+  --test_csv ".\data\external_preparation\external_test.csv" `
+  --output_dir ".\results\resnet18_csdd_full_finetuning_90_epochs_seed42" `
+  --num_classes 187 `
+  --epochs 90 `
+  --batch_size 64 `
+  --lr 0.001 `
+  --workers 4 `
+  --seed 42 `
+  --imagenet_init
+```
+
 #### ImageNet-Initialized ViT-B/16 Fine-Tuning on CSDD
 
 Run from the project root in an environment with the required dependencies installed. Adjust the dataset paths as needed.
