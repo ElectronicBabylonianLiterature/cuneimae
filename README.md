@@ -4,11 +4,11 @@ Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
 ## External CSDD Fine-Tuning with 100-Epoch CuneiMAE Pretraining
 
-The commands below initialize each CSDD experiment from a CuneiMAE checkpoint produced after 100 pretraining epochs. The 10-epoch and stage-wise fine-tuning configurations correspond to **Table 7**; the 90-epoch full fine-tuning configuration corresponds to **Table 8**.
+The commands below initialize the CSDD experiments from a CuneiMAE checkpoint obtained after 100 pretraining epochs. The experiments use the reconstructed 187-class CSDD-derived split.
 
 ### Configure Paths
 
-Replace the example paths with the locations of your project, CSDD data, checkpoint, and results directory. Run the commands in the same shell session so the variables remain available.
+Replace the example paths with the locations of your project, dataset files, checkpoint, and results directory. Run the commands in the same shell session so the variables remain available.
 
 ```bash
 PROJECT_DIR="/path/to/cuneimae"
@@ -24,9 +24,11 @@ cd "$PROJECT_DIR"
 mkdir -p "$RESULTS_DIR"
 ```
 
-### Table 7: CSDD Fine-Tuning Experiments
+### Table 7: Real-Data and Staged Synthetic-Augmentation Experiments
 
-#### Full Fine-Tuning for 10 Epochs
+The following configurations correspond to Table 7. The 10-epoch run uses real training data. The SD and CN runs use staged training: 8 epochs with real and synthetic data, followed by 10 epochs of fine-tuning on real data. The synthetic samples are generated using the released ProtoSnap diffusion and ControlNet models, respectively.
+
+#### Real-Data Fine-Tuning for 10 Epochs
 
 ```bash
 OUT="$RESULTS_DIR/finetuning_10_epochs"
@@ -51,7 +53,7 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
   --seed 42
 ```
 
-#### Stage-Wise Fine-Tuning with SD
+#### Staged Fine-Tuning with SD-Augmented Data
 
 ```bash
 OUT="$RESULTS_DIR/stagewise_sd"
@@ -77,7 +79,7 @@ python train_external_cuneimae_sd_nocrop.py \
   --seed 42
 ```
 
-#### Stage-Wise Fine-Tuning with CN
+#### Staged Fine-Tuning with CN-Augmented Data
 
 ```bash
 OUT="$RESULTS_DIR/stagewise_cn"
@@ -103,7 +105,9 @@ python train_external_cuneimae_cn_nocrop.py \
   --seed 42
 ```
 
-### Table 8: Full Fine-Tuning for 90 Epochs
+### Table 8: End-to-End Fine-Tuning for 90 Epochs
+
+This configuration corresponds to Table 8. It performs 90 epochs of end-to-end fine-tuning without synthetic augmentation and selects the checkpoint based on validation performance.
 
 ```bash
 OUT="$RESULTS_DIR/full_finetuning_90_epochs"
