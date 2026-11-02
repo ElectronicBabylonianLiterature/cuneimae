@@ -28,7 +28,47 @@ mkdir -p "$RESULTS_DIR"
 
 The following configurations correspond to Table 7. The 10-epoch run uses real training data. The SD and CN runs use staged training: 8 epochs with real and synthetic data, followed by 10 epochs of fine-tuning on real data. The synthetic samples are generated using the released ProtoSnap diffusion and ControlNet models, respectively.
 
-#### Real-Data Fine-Tuning for 10 Epochs
+#### ResNet-18 Baseline on CSDD
+
+Run this command from the project root in an environment with the required dependencies installed. Adjust the dataset paths to match your local CSDD files.
+
+```powershell
+python .\train_external_resnet18_nocrops.py `
+  --train_csv ".\data\external_preparation\external_train_probe.csv" `
+  --val_csv ".\data\external_preparation\external_val_probe.csv" `
+  --test_csv ".\data\external_preparation\external_test.csv" `
+  --output_dir ".\results\resnet18_csdd_wholecrop224_seed42" `
+  --num_classes 187 `
+  --epochs 10 `
+  --batch_size 64 `
+  --lr 0.001 `
+  --workers 4 `
+  --seed 42 `
+  --imagenet_init
+```
+
+### ResNet-18 Stage-Wise Fine-Tuning with SD-Augmented Data
+
+Run from the project root in an environment with the required dependencies installed. Adjust the CSV paths to match your dataset layout.
+
+```powershell
+python .\train_external_resnet18_sd_nocrop.py `
+  --stage1_train_csv ".\data\external_train_probe_plus_sd.csv" `
+  --stage2_train_csv ".\data\external_preparation\external_train_probe.csv" `
+  --val_csv ".\data\external_preparation\external_val_probe.csv" `
+  --test_csv ".\data\external_preparation\external_test.csv" `
+  --output_dir ".\results\resnet18_sd_nocrop_seed42" `
+  --num_classes 187 `
+  --stage1_epochs 8 `
+  --stage2_epochs 10 `
+  --batch_size 64 `
+  --lr 5e-4 `
+  --workers 4 `
+  --seed 42 `
+  --imagenet_init
+```
+
+#### CuneiMAE Real-Data Fine-Tuning for 10 Epochs
 
 ```bash
 OUT="$RESULTS_DIR/finetuning_10_epochs"
