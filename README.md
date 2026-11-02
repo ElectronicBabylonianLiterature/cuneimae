@@ -1,8 +1,28 @@
 # CuneiMAE
 Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
+## Internal Label Efficeincy Finetunining
 
-## Internal Label-Efficiency Fine-Tuning with 100-Epoch CuneiMAE Pretraining
+### Internal ResNet-18 Label-Efficiency Baseline
+
+This command trains an ImageNet-initialized ResNet-18 for 100 epochs on the internal 218-class label-efficiency subsets. Adjust the paths to match your data layout.
+
+```powershell
+python .\finetune_resnet18_label_efficiency_nocrop.py `
+  --subset_dir ".\data\cuneiform_label_efficiency_subsets" `
+  --val_csv ".\data\cuneiform_linear_probe_dataset\val.csv" `
+  --test_csv ".\data\cuneiform_linear_probe_dataset\test.csv" `
+  --output_dir ".\results\resnet18_label_efficiency_100_epochs" `
+  --num_classes 218 `
+  --epochs 100 `
+  --batch_size 64 `
+  --lr 5e-4 `
+  --workers 0 `
+  --seed 42 `
+  --imagenet_init
+```
+
+### Internal Label-Efficiency Fine-Tuning with 100-Epoch CuneiMAE Pretraining
 
 Run from the project root in an environment with the required dependencies installed. Adjust the data, checkpoint, and output paths to match your setup.
 
@@ -184,6 +204,29 @@ python train_external_cuneimae_cn_nocrop.py \
 ### Table 8: End-to-End Fine-Tuning for 90 Epochs
 
 This configuration corresponds to Table 8. It performs 90 epochs of end-to-end fine-tuning without synthetic augmentation and selects the checkpoint based on validation performance.
+
+#### ImageNet-Initialized ViT-B/16 Fine-Tuning on CSDD
+
+Run from the project root in an environment with the required dependencies installed. Adjust the dataset paths as needed.
+
+```powershell
+python .\train_external_imagenet_vit_nocrop.py `
+  --model vit_base_patch16 `
+  --train_csv ".\data\external_preparation\external_train_probe.csv" `
+  --val_csv ".\data\external_preparation\external_val_probe.csv" `
+  --test_csv ".\data\external_preparation\external_test.csv" `
+  --nb_classes 187 `
+  --epochs 90 `
+  --batch_size 32 `
+  --accum_iter 2 `
+  --lr 0.0001 `
+  --warmup_epochs 5 `
+  --output_dir ".\results\imagenet_vit_base_90_epochs" `
+  --num_workers 0 `
+  --seed 42
+```
+
+#### CuneiMAE
 
 ```bash
 OUT="$RESULTS_DIR/full_finetuning_90_epochs"
