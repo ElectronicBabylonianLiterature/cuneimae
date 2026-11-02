@@ -2,6 +2,21 @@
 Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
 
+## Internal Label-Efficiency Fine-Tuning with 100-Epoch CuneiMAE Pretraining
+
+Run from the project root in an environment with the required dependencies installed. Adjust the data, checkpoint, and output paths to match your setup.
+
+```powershell
+python .\main_finetune_cuneimae_label_efficiency_nocrop.py `
+  --subset_dir ".\data\cuneiform_label_efficiency_subsets" `
+  --val_csv ".\data\cuneiform_linear_probe_dataset\val.csv" `
+  --test_csv ".\data\cuneiform_linear_probe_dataset\test.csv" `
+  --finetune ".\checkpoints\cuneimae_100_epoch_checkpoint.pth" `
+  --output_dir ".\results\cuneimae_100_epoch_label_efficiency" `
+  --num_classes 218 `
+  --percentages 1 25 50 75 100
+```
+
 ## External CSDD Fine-Tuning with 100-Epoch CuneiMAE Pretraining
 
 The commands below initialize the CSDD experiments from a CuneiMAE checkpoint obtained after 100 pretraining epochs. The experiments use the reconstructed 187-class CSDD-derived split.
