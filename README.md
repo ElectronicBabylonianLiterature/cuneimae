@@ -133,4 +133,4 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
 ```
 ## Acknowledgments
 
-CuneiMAE builds on the PyTorch implementation of Masked Autoencoders from [Facebook Research](https://github.com/facebookresearch/mae). We also thank the contributors to the [Electronic Babylonian Literature sign-classification repository](https://github.com/ElectronicBabylonianLiterature/signs-classification), whose work supported the development of our cuneiMAE pipeline.
+CuneiMAE builds on the PyTorch implementation of Masked Autoencoders from [Facebook Research](https://github.com/facebookresearch/mae). We thank the contributors to the [Electronic Babylonian Literature sign-classification repository](https://github.com/ElectronicBabylonianLiterature/signs-classification) and the [cuneiform OCR data repository](https://github.com/ElectronicBabylonianLiterature/cuneiform-ocr-data) for making their code and resources available. We also thank the developers of [ProtoSnap](https://github.com/TAU-VAILab/ProtoSnap) for releasing the models used to generate synthetic sign samples.
