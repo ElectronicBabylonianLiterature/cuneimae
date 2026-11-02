@@ -4,7 +4,11 @@ Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
 ## External CSDD Fine-Tuning with 100-Epoch CuneiMAE Pretraining
 
-Set the project, dataset, checkpoint, and output paths:
+The commands below initialize each CSDD experiment from a CuneiMAE checkpoint produced after 100 pretraining epochs. The 10-epoch and stage-wise fine-tuning configurations correspond to **Table 7**; the 90-epoch full fine-tuning configuration corresponds to **Table 8**.
+
+### Configure Paths
+
+Replace the example paths with the locations of your project, CSDD data, checkpoint, and results directory. Run the commands in the same shell session so the variables remain available.
 
 ```bash
 PROJECT_DIR="/path/to/cuneimae"
@@ -20,36 +24,9 @@ cd "$PROJECT_DIR"
 mkdir -p "$RESULTS_DIR"
 ```
 
-### Full Fine-Tuning for 90 Epochs
+### Table 7: CSDD Fine-Tuning Experiments
 
-The following command reproduces the 90-epoch full fine-tuning experiment reported in Table~8 of the manuscript.
-
-```bash
-OUT="$RESULTS_DIR/full_finetuning_90_epochs"
-mkdir -p "$OUT"
-
-python main_finetune_cuneiform_accuracy_nocrop2.py \
-  --model vit_base_patch16 \
-  --finetune "$PRETRAINED_CHECKPOINT" \
-  --train_csv "$TRAIN_CSV" \
-  --val_csv "$VAL_CSV" \
-  --test_csv "$TEST_CSV" \
-  --nb_classes 187 \
-  --epochs 90 \
-  --batch_size 32 \
-  --accum_iter 2 \
-  --lr 0.0001 \
-  --min_lr 0.0001 \
-  --warmup_epochs 5 \
-  --output_dir "$OUT" \
-  --log_dir "$OUT" \
-  --num_workers 0 \
-  --seed 42
-```
-
-The following three configurations correspond to the CSDD experiments reported in Table~7 of the manuscript.
-
-### Fine-Tuning for 10 Epochs on CSDD
+#### Full Fine-Tuning for 10 Epochs
 
 ```bash
 OUT="$RESULTS_DIR/finetuning_10_epochs"
@@ -74,7 +51,7 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
   --seed 42
 ```
 
-### Stage-Wise Fine-Tuning on CSDD with SD
+#### Stage-Wise Fine-Tuning with SD
 
 ```bash
 OUT="$RESULTS_DIR/stagewise_sd"
@@ -100,7 +77,7 @@ python train_external_cuneimae_sd_nocrop.py \
   --seed 42
 ```
 
-### Stage-Wise Fine-Tuning on CSDD with CN
+#### Stage-Wise Fine-Tuning with CN
 
 ```bash
 OUT="$RESULTS_DIR/stagewise_cn"
@@ -126,6 +103,30 @@ python train_external_cuneimae_cn_nocrop.py \
   --seed 42
 ```
 
+### Table 8: Full Fine-Tuning for 90 Epochs
+
+```bash
+OUT="$RESULTS_DIR/full_finetuning_90_epochs"
+mkdir -p "$OUT"
+
+python main_finetune_cuneiform_accuracy_nocrop2.py \
+  --model vit_base_patch16 \
+  --finetune "$PRETRAINED_CHECKPOINT" \
+  --train_csv "$TRAIN_CSV" \
+  --val_csv "$VAL_CSV" \
+  --test_csv "$TEST_CSV" \
+  --nb_classes 187 \
+  --epochs 90 \
+  --batch_size 32 \
+  --accum_iter 2 \
+  --lr 0.0001 \
+  --min_lr 0.0001 \
+  --warmup_epochs 5 \
+  --output_dir "$OUT" \
+  --log_dir "$OUT" \
+  --num_workers 0 \
+  --seed 42
+```
 ## Acknowledgments
 
 CuneiMAE builds on the PyTorch implementation of Masked Autoencoders from [Facebook Research](https://github.com/facebookresearch/mae). We also thank the contributors to the [Electronic Babylonian Literature sign-classification repository](https://github.com/ElectronicBabylonianLiterature/signs-classification), whose work supported the development of our cuneiMAE pipeline.
