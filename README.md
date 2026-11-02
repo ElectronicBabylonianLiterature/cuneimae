@@ -68,6 +68,27 @@ python .\train_external_resnet18_sd_nocrop.py `
   --imagenet_init
 ```
 
+### ResNet-18 Stage-Wise Fine-Tuning with CN-Augmented Data
+
+Run from the project root in an environment with the required dependencies installed. Adjust the CSV paths to match your dataset layout.
+
+```powershell
+python .\train_external_resnet18_cn_nocrop.py `
+  --stage1_train_csv ".\data\external_train_probe_plus_cn.csv" `
+  --stage2_train_csv ".\data\external_preparation\external_train_probe.csv" `
+  --val_csv ".\data\external_preparation\external_val_probe.csv" `
+  --test_csv ".\data\external_preparation\external_test.csv" `
+  --output_dir ".\results\resnet18_cn_nocrop_seed42" `
+  --num_classes 187 `
+  --stage1_epochs 8 `
+  --stage2_epochs 10 `
+  --batch_size 64 `
+  --lr 5e-4 `
+  --workers 4 `
+  --seed 42 `
+  --imagenet_init
+```
+
 #### CuneiMAE Real-Data Fine-Tuning for 10 Epochs
 
 ```bash
