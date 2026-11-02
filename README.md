@@ -22,6 +22,8 @@ mkdir -p "$RESULTS_DIR"
 
 ### Full Fine-Tuning for 90 Epochs
 
+The following command reproduces the 90-epoch full fine-tuning experiment reported in Table~8 of the manuscript.
+
 ```bash
 OUT="$RESULTS_DIR/full_finetuning_90_epochs"
 mkdir -p "$OUT"
@@ -45,7 +47,9 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
   --seed 42
 ```
 
-### Fine-Tuning for 10 Epochs
+The following three configurations correspond to the CSDD experiments reported in Table~7 of the manuscript.
+
+### Fine-Tuning for 10 Epochs on CSDD
 
 ```bash
 OUT="$RESULTS_DIR/finetuning_10_epochs"
@@ -70,7 +74,7 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
   --seed 42
 ```
 
-### Stage-Wise Fine-Tuning with SD
+### Stage-Wise Fine-Tuning on CSDD with SD
 
 ```bash
 OUT="$RESULTS_DIR/stagewise_sd"
@@ -96,7 +100,7 @@ python train_external_cuneimae_sd_nocrop.py \
   --seed 42
 ```
 
-### Stage-Wise Fine-Tuning with CN
+### Stage-Wise Fine-Tuning on CSDD with CN
 
 ```bash
 OUT="$RESULTS_DIR/stagewise_cn"
