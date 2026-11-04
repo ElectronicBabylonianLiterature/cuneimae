@@ -1,4 +1,4 @@
-# CuneiMAE: Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation**
+# CuneiMAE: Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
 ![Overview of the pretraining pipeline](method.jpg)
 
