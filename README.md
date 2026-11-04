@@ -1,5 +1,16 @@
 # CuneiMAE: Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
+[**project page**](PROJECT_PAGE_URL) | [**paper**](PAPER_URL)
+
+[Asim Niaz](https://openreview.net/profile?id=~Asim_Niaz1)\<sup>1,2</sup>, [Morris Alper](https://openreview.net/profile?id=~Morris_Alper1)<sup>3</sup>, [Shai Gordin](https://openreview.net/profile?id=~Shai_Gordin1)<sup>4</sup>, [Enrique Jiménez](https://openreview.net/profile?id=~Enrique_Jim%C3%A9nez1)\<sup>1</sup>
+
+<sup>1</sup> [Ludwig-Maximilians-Universität München](https://www.lmu.de/en/)  
+<sup>2</sup> [Munich Center for Machine Learning](https://mcml.ai/)  
+<sup>3</sup> [University of Miami](https://miami.edu/)  
+<sup>4</sup> [Ariel University Center of Samaria](https://www.ariel.ac.il/)
+
+This repository contains the implementation of CuneiMAE, a domain-specific self-supervised masked autoencoder for learning cuneiform sign representations from unlabeled images. The paper, “Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation,” was accepted to WACV 2027 VisionDocs.
+
 ![Overview of the pretraining pipeline](method.jpg)
 
 ## Internal Label-Efficiency Fine-Tuning
