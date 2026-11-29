@@ -1,6 +1,6 @@
 # CuneiMAE: Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
 
-[**project page**](PROJECT_PAGE_URL) | [**paper**](PAPER_URL)
+[**Project page**](https://electronicbabylonianliterature.github.io/cuneimae-project/) | [**Paper**](https://arxiv.org/abs/2611.28712v2)
 
 [Asim Niaz](https://openreview.net/profile?id=~Asim_Niaz1)<sup>1,2</sup>, [Morris Alper](https://openreview.net/profile?id=~Morris_Alper1)<sup>3</sup>, [Shai Gordin](https://openreview.net/profile?id=~Shai_Gordin1)<sup>4</sup>, [Enrique Jiménez](https://openreview.net/profile?id=~Enrique_Jim%C3%A9nez1)<sup>1</sup>
 
