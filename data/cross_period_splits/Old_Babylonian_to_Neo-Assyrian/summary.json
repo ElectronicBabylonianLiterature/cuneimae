@@ -1,0 +1,16 @@
+{
+  "source_period": "Old Babylonian",
+  "target_period": "Neo-Assyrian",
+  "split_type": "tablet_disjoint",
+  "seed": 42,
+  "val_fraction": 0.2,
+  "min_source_images_per_class": 20,
+  "min_target_images_per_class": 10,
+  "num_shared_classes_used": 149,
+  "train_images": 25362,
+  "val_images": 6408,
+  "test_images": 21170,
+  "source_train_tablets": 313,
+  "source_val_tablets": 89,
+  "target_test_tablets": 3776
+}
