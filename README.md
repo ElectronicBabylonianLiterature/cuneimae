@@ -186,7 +186,7 @@ python .\main_finetune_cuneimae_label_efficiency_nocrop.py `
   --subset_dir ".\data\cuneiform_label_efficiency_subsets" `
   --val_csv ".\data\cuneiform_linear_probe_dataset\val.csv" `
   --test_csv ".\data\cuneiform_linear_probe_dataset\test.csv" `
-  --finetune ".\checkpoints\cuneimae_100_epoch_checkpoint.pth" `
+  --finetune ".\checkpoints\checkpoint-scratch-99.pth" `
   --output_dir ".\results\cuneimae_100_epoch_label_efficiency" `
   --num_classes 218 `
   --percentages 1 25 50 75 100
@@ -203,7 +203,7 @@ python .\qualitative_knn_balanced.py `
   --gallery_csv ".\data\cuneiform_linear_probe_dataset\train.csv" `
   --query_csv ".\data\cuneiform_linear_probe_dataset\test.csv" `
   --imagenet_checkpoint ".\checkpoints\mae_pretrain_vit_base.pth" `
-  --cunei_checkpoint "\checkpoints\cuneimae_100_epoch_checkpoint.pth" `
+  --cunei_checkpoint "\checkpoints\checkpoint-scratch-99.pth" `
   --model vit_base_patch16 `
   --neighbors 3 `
   --batch_size 32 `
@@ -226,7 +226,7 @@ These experiments evaluate how well frozen CuneiMAE representations transfer acr
 Run the following in PowerShell from the repository root. Set `$checkpoint` to the location of the 100-epoch CuneiMAE checkpoint.
 
 ```powershell
-$checkpoint = ".\checkpoints\cuneimae_100_epoch_checkpoint.pth"
+$checkpoint = ".\checkpoints\checkpoint-scratch-99.pth"
 $splitRoot = ".\data\cross_period_splits"
 $outputRoot = ".\results\cross_period_linear_cuneimae_100epoch"
 
@@ -285,7 +285,7 @@ $splitRoot = ".\data\cross_period_splits"
 $outputRoot = ".\results\cross_period_knn"
 
 $models = @(
-    @{ Name = "CuneiMAE"; Checkpoint = ".\checkpoints\cuneimae_100_epoch_checkpoint.pth" }
+    @{ Name = "CuneiMAE"; Checkpoint = ".\checkpoints\checkpoint-scratch-99.pth" }
     @{ Name = "ImageNet-MAE"; Checkpoint = ".\checkpoints\mae_pretrain_vit_base.pth" }
 )
 
@@ -343,7 +343,7 @@ Set these paths for the CuneiMAE commands. Replace the examples with your paths,
 ```bash
 PROJECT_DIR="/path/to/cuneimae"
 DATA_DIR="/path/to/csdd_data"
-PRETRAINED_CHECKPOINT="/path/to/cuneimae_100_epoch_checkpoint.pth"
+PRETRAINED_CHECKPOINT="/path/to/checkpoint-scratch-99.pth"
 RESULTS_DIR="/path/to/results"
 
 TRAIN_CSV="$DATA_DIR/train.csv"
