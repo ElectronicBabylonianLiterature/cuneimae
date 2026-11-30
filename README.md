@@ -10,6 +10,18 @@ This repository contains the implementation of CuneiMAE, a domain-specific self-
 
 ![Overview of the pretraining pipeline](method.jpg)
 
+## Pretrained Weights and Synthetic Data
+
+Download the CuneiMAE checkpoints and synthetic data from [Google Drive](https://drive.google.com/drive/folders/1mLR_oqpKiDpL77wXQKWMgHUhNcCX7NmL).
+
+| File or folder | Description |
+|---|---|
+| `checkpoint-scratch-99.pth` | CuneiMAE pretrained from scratch on cuneiform sign crops for 100 epochs. |
+| `checkpoint-imagenet-38.pth` | CuneiMAE initialized from ImageNet-MAE weights and then pretrained on cuneiform sign crops for 39 epochs. |
+| `synthetic_data/` | Synthetic sign crops used in the external CSDD augmentation experiments. |
+
+Checkpoint filenames use zero-based epoch indices. Index `99` corresponds to 100 completed epochs, and index `38` corresponds to 39 completed epochs.
+
 ## Internal Label-Efficiency Fine-Tuning (Table 3)
 
 ### ImageNet-Initialized ResNet-18 Baseline
