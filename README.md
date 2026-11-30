@@ -48,9 +48,7 @@ python .\main_finetune_cuneimae_label_efficiency_nocrop.py `
 
 ## Qualitative Nearest-Neighbor Retrieval (Figure 2 in Supp. Material)
 
-Figure 2 compares representative top-3 nearest-neighbor retrieval results for ImageNet-MAE and CuneiMAE on the internal cuneiform sign dataset. The training split serves as the retrieval gallery, and the test split supplies the queries. For each query, we rank the gallery separately for each model by cosine similarity between frozen, L2-normalized ViT-B/16 embeddings.
-
-Run the following command in PowerShell from the repository root. Adjust the CSV and checkpoint paths to match your setup. The CuneiMAE checkpoint is `checkpoint-latest99.pth` from the 100-epoch pretraining run.
+Run the following command in PowerShell from the repository root. Adjust the CSV and checkpoint paths to match your setup. The CuneiMAE checkpoint is from the 100-epoch pretraining run.
 
 ```powershell
 New-Item -ItemType Directory -Force ".\results\qualitative_knn" | Out-Null
