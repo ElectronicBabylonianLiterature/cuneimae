@@ -212,6 +212,51 @@ python .\qualitative_knn_balanced.py `
   --output ".\results\qualitative_knn\qualitative_knn_balanced.png"
 ```
 
+## Internal k-NN Evaluation
+
+We evaluate sign classification on the internal 218-class dataset using frozen ViT-B/16 embeddings from CuneiMAE and ImageNet-MAE. The training split serves as the gallery, and the test split supplies the queries. We evaluate `k = 1, 5, 10, 15, 20`.
+
+Place both checkpoints in `checkpoints/` using the filenames below. See [Pretrained Weights and Synthetic Data](#pretrained-weights-and-synthetic-data) for download links. Run the following in PowerShell from the repository root.
+
+```powershell
+$splitDir = ".\data\cuneiform_linear_probe_dataset"
+$galleryCsv = Join-Path $splitDir "train.csv"
+$queryCsv = Join-Path $splitDir "test.csv"
+$outputRoot = ".\results\internal_knn"
+
+$runs = @(
+    @{ Name = "cuneimae_100ep"; Checkpoint = ".\checkpoints\checkpoint-scratch-99.pth" }
+    @{ Name = "imagenet_mae"; Checkpoint = ".\checkpoints\mae_pretrain_vit_base.pth" }
+)
+
+foreach ($run in $runs) {
+    if (-not (Test-Path -LiteralPath $run.Checkpoint -PathType Leaf)) {
+        throw "Checkpoint not found: $($run.Checkpoint)"
+    }
+
+    $outputDir = Join-Path $outputRoot $run.Name
+    New-Item -ItemType Directory -Path $outputDir -Force | Out-Null
+
+    $knnArgs = @(
+        "--model", "vit_base_patch16"
+        "--checkpoint", $run.Checkpoint
+        "--gallery_csv", $galleryCsv
+        "--query_csv", $queryCsv
+        "--batch_size", "16"
+        "--query_chunk_size", "64"
+        "--num_workers", "0"
+        "--k", "1", "5", "10", "15", "20"
+        "--output", (Join-Path $outputDir "knn_results_bs16_chunk64.json")
+    )
+
+    python -u .\knn_eval_cuneiform.py @knnArgs
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "Internal k-NN evaluation failed for $($run.Name)."
+    }
+}
+```
+
 ## Cross-Period Linear Probing (Table 5)
 
 These experiments evaluate how well frozen CuneiMAE representations transfer across periods. Each run initializes the encoder from the 100-epoch CuneiMAE checkpoint and uses the train, validation, and test CSVs for one transfer direction.
