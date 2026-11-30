@@ -10,7 +10,7 @@ This repository contains the implementation of CuneiMAE, a domain-specific self-
 
 ![Overview of the pretraining pipeline](method.jpg)
 
-## Internal Label-Efficiency Fine-Tuning
+## Internal Label-Efficiency Fine-Tuning (Table 3)
 
 ### ImageNet-Initialized ResNet-18 Baseline
 
