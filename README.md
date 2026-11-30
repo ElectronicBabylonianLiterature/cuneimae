@@ -128,6 +128,64 @@ foreach ($transfer in $transfers) {
 }
 ```
 
+## Cross-Period k-NN Evaluation (Table 6)
+
+We evaluate 10-nearest-neighbor sign classification with frozen ViT-B/16 embeddings from CuneiMAE and ImageNet-MAE. For each transfer direction, `train.csv` is the gallery and `test.csv` provides the queries.
+
+Run the following in PowerShell from the repository root. Adjust the checkpoint paths to match your local setup.
+
+```powershell
+$splitRoot = ".\data\cross_period_splits"
+$outputRoot = ".\results\cross_period_knn"
+
+$models = @(
+    @{ Name = "CuneiMAE"; Checkpoint = ".\checkpoints\cuneimae_100_epoch_checkpoint.pth" }
+    @{ Name = "ImageNet-MAE"; Checkpoint = ".\checkpoints\mae_pretrain_vit_base.pth" }
+)
+
+$transfers = @(
+    @{ Name = "OB_to_MB"; Split = "Old_Babylonian_to_Middle_Babylonian" }
+    @{ Name = "MB_to_OB"; Split = "Middle_Babylonian_to_Old_Babylonian" }
+    @{ Name = "OB_to_NA"; Split = "Old_Babylonian_to_Neo-Assyrian" }
+    @{ Name = "NA_to_OB"; Split = "Neo-Assyrian_to_Old_Babylonian" }
+)
+
+New-Item -ItemType Directory -Path $outputRoot -Force | Out-Null
+
+foreach ($model in $models) {
+    if (-not (Test-Path -LiteralPath $model.Checkpoint -PathType Leaf)) {
+        throw "Checkpoint not found: $($model.Checkpoint)"
+    }
+
+    foreach ($transfer in $transfers) {
+        $splitDir = Join-Path $splitRoot $transfer.Split
+        $galleryCsv = Join-Path $splitDir "train.csv"
+        $queryCsv = Join-Path $splitDir "test.csv"
+        $outputJson = Join-Path $outputRoot "$($transfer.Name)_$($model.Name)_k10.json"
+
+        Write-Host "Running $($model.Name) on $($transfer.Name)..."
+
+        $knnArgs = @(
+            "--model", "vit_base_patch16"
+            "--checkpoint", $model.Checkpoint
+            "--gallery_csv", $galleryCsv
+            "--query_csv", $queryCsv
+            "--batch_size", "16"
+            "--query_chunk_size", "64"
+            "--num_workers", "0"
+            "--k", "10"
+            "--output", $outputJson
+        )
+
+        python -u .\knn_eval_cuneiform.py @knnArgs
+
+        if ($LASTEXITCODE -ne 0) {
+            throw "Evaluation failed for $($model.Name) on $($transfer.Name)."
+        }
+    }
+}
+```
+
 ## External CSDD Evaluation
 
 The experiments use the reconstructed 187-class CSDD-derived split. ResNet-18 and ViT-B/16 are ImageNet-initialized baselines; only the CuneiMAE experiments use the 100-epoch CuneiMAE checkpoint.
