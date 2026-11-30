@@ -1,0 +1,1065 @@
+crop_path,sign_name,period,tablet_id,tablet_image_path,annotation_path,tablet_image_exists,annotation_exists,class_id,split
+sign_crops/Old Assyrian/A/HS.442_0073_A.png,A,Old Assyrian,HS.442,imgs/HS.442.jpg,annotations/gt_HS.442.txt,True,True,1,train
+sign_crops/Middle Assyrian/ŠU/VAT.9307_0144_ŠU.png,ŠU,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,216,train
+sign_crops/Ur III/IG/HS.1168_0012_IG.png,IG,Ur III,HS.1168,imgs/HS.1168.jpg,annotations/gt_HS.1168.txt,True,True,75,train
+sign_crops/Middle Babylonian/RA/MLC.2614_0496_RA.png,RA,Middle Babylonian,MLC.2614,imgs/MLC.2614.jpg,annotations/gt_MLC.2614.txt,True,True,131,train
+sign_crops/Neo-Assyrian/SU/K.11983_0003_SU.png,SU,Neo-Assyrian,K.11983,imgs/K.11983.jpg,annotations/gt_K.11983.txt,True,True,142,train
+sign_crops/Old Assyrian/MA/NBC.4016_0135_MA.png,MA,Old Assyrian,NBC.4016,imgs/NBC.4016.jpg,annotations/gt_NBC.4016.txt,True,True,106,train
+sign_crops/Middle Assyrian/MA/BM.98727_0043_MA.png,MA,Middle Assyrian,BM.98727,imgs/BM.98727.jpg,annotations/gt_BM.98727.txt,True,True,106,train
+sign_crops/Old Babylonian/MA/HS.2075_0060_MA.png,MA,Old Babylonian,HS.2075,imgs/HS.2075.jpg,annotations/gt_HS.2075.txt,True,True,106,train
+sign_crops/Neo-Babylonian/AN/BM.46109_0004_AN.png,AN,Neo-Babylonian,BM.46109,imgs/BM.46109.jpg,annotations/gt_BM.46109.txt,True,True,10,train
+sign_crops/Hellenistic/IB/NCBT.2306_0588_IB.png,IB,Hellenistic,NCBT.2306,imgs/NCBT.2306.jpg,annotations/gt_NCBT.2306.txt,True,True,74,train
+sign_crops/Persian/AN/BM.30980_0093_AN.png,AN,Persian,BM.30980,imgs/BM.30980.jpg,annotations/gt_BM.30980.txt,True,True,10,train
+sign_crops/Neo-Assyrian/ŠU₂/Sm.1948_0003_ŠU₂.png,ŠU₂,Neo-Assyrian,Sm.1948,imgs/Sm.1948.jpg,annotations/gt_Sm.1948.txt,True,True,217,train
+sign_crops/Sargonic/ŠA₃/NBC.7007_0029_ŠA₃.png,ŠA₃,Sargonic,NBC.7007,imgs/NBC.7007.jpg,annotations/gt_NBC.7007.txt,True,True,210,train
+sign_crops/Middle Babylonian/KAB/CBS.14003_0049_KAB.png,KAB,Middle Babylonian,CBS.14003,imgs/CBS.14003.jpg,annotations/gt_CBS.14003.txt,True,True,85,train
+sign_crops/Ur III/GA/HS.1174_0031_GA.png,GA,Ur III,HS.1174,imgs/HS.1174.jpg,annotations/gt_HS.1174.txt,True,True,46,train
+sign_crops/Persian/_U.KA_/YBC.3836_0054__U.KA_.png,_U.KA_,Persian,YBC.3836,imgs/YBC.3836.jpg,annotations/gt_YBC.3836.txt,True,True,198,train
+sign_crops/Neo-Babylonian/PA/YBC.9574_0013_PA.png,PA,Neo-Babylonian,YBC.9574,imgs/YBC.9574.jpg,annotations/gt_YBC.9574.txt,True,True,128,train
+sign_crops/Old Babylonian/UD/HS.2052_0019_UD.png,UD,Old Babylonian,HS.2052,imgs/HS.2052.jpg,annotations/gt_HS.2052.txt,True,True,159,train
+sign_crops/Old Babylonian/MU/HS.2098_0088_MU.png,MU,Old Babylonian,HS.2098,imgs/HS.2098.jpg,annotations/gt_HS.2098.txt,True,True,117,train
+sign_crops/Middle Babylonian/NA/HS.1905_0064_NA.png,,Middle Babylonian,HS.1905,imgs/HS.1905.jpg,annotations/gt_HS.1905.txt,True,True,120,train
+sign_crops/Old Assyrian/SUR/HS.360_0027_SUR.png,SUR,Old Assyrian,HS.360,imgs/HS.360.jpg,annotations/gt_HS.360.txt,True,True,144,train
+sign_crops/Neo-Assyrian/GAR/K.2413_0001_GAR.png,GAR,Neo-Assyrian,K.2413,imgs/K.2413.jpg,annotations/gt_K.2413.txt,True,True,51,train
+sign_crops/Neo-Assyrian/NA/K.14854_0006_NA.png,,Neo-Assyrian,K.14854,imgs/K.14854.jpg,annotations/gt_K.14854.txt,True,True,120,train
+sign_crops/Neo-Assyrian/KU/K.11700_0003_KU.png,KU,Neo-Assyrian,K.11700,imgs/K.11700.jpg,annotations/gt_K.11700.txt,True,True,92,train
+sign_crops/Ur III/UR/HS.1024_0012_UR.png,UR,Ur III,HS.1024,imgs/HS.1024.jpg,annotations/gt_HS.1024.txt,True,True,162,train
+sign_crops/Middle Babylonian/IN/CBS.15203_0032_IN.png,IN,Middle Babylonian,CBS.15203,imgs/CBS.15203.jpg,annotations/gt_CBS.15203.txt,True,True,81,train
+sign_crops/Parthian/GAR/BM.33984_0202_GAR.png,GAR,Parthian,BM.33984,imgs/BM.33984.jpg,annotations/gt_BM.33984.txt,True,True,51,train
+sign_crops/Presargonic/DUG/MLC.1497_0218_DUG.png,DUG,Presargonic,MLC.1497,imgs/MLC.1497.jpg,annotations/gt_MLC.1497.txt,True,True,36,train
+sign_crops/Old Babylonian/MU/CBS.1422_0165_MU.png,MU,Old Babylonian,CBS.1422,imgs/CBS.1422.jpg,annotations/gt_CBS.1422.txt,True,True,117,train
+sign_crops/Middle Assyrian/NI/VAT.8875_1381_NI.png,NI,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,124,train
+sign_crops/Old Babylonian/UŠ/YBC.4196_0166_UŠ.png,UŠ,Old Babylonian,YBC.4196,imgs/YBC.4196.jpg,annotations/gt_YBC.4196.txt,True,True,164,train
+sign_crops/Old Babylonian/BI/YBC.4625_0002_BI.png,BI,Old Babylonian,YBC.4625,imgs/YBC.4625.jpg,annotations/gt_YBC.4625.txt,True,True,23,train
+sign_crops/Middle Babylonian/TUR/U.30511_0018_TUR.png,TUR,Middle Babylonian,U.30511,imgs/U.30511.jpg,annotations/gt_U.30511.txt,True,True,156,train
+sign_crops/Neo-Babylonian/GAR/YBC.3855_0196_GAR.png,GAR,Neo-Babylonian,YBC.3855,imgs/YBC.3855.jpg,annotations/gt_YBC.3855.txt,True,True,51,train
+sign_crops/Old Babylonian/SILA₃/HS.2078_0177_SILA₃.png,SILA₃,Old Babylonian,HS.2078,imgs/HS.2078.jpg,annotations/gt_HS.2078.txt,True,True,141,train
+sign_crops/Neo-Babylonian/DIŠ/YBC.7489_0009_DIŠ.png,DIŠ,Neo-Babylonian,YBC.7489,imgs/YBC.7489.jpg,annotations/gt_YBC.7489.txt,True,True,33,train
+sign_crops/Old Assyrian/NIM/NBC.3693_0007_NIM.png,NIM,Old Assyrian,NBC.3693,imgs/NBC.3693.jpg,annotations/gt_NBC.3693.txt,True,True,125,train
+sign_crops/Late Babylonian/MA/BM.114079_0029_MA.png,MA,Late Babylonian,BM.114079,imgs/BM.114079.jpg,annotations/gt_BM.114079.txt,True,True,106,train
+sign_crops/Neo-Assyrian/PA/K.18585_0000_PA.png,PA,Neo-Assyrian,K.18585,imgs/K.18585.jpg,annotations/gt_K.18585.txt,True,True,128,train
+sign_crops/Neo-Babylonian/AN/BM.34110_0046_AN.png,AN,Neo-Babylonian,BM.34110,imgs/BM.34110.jpg,annotations/gt_BM.34110.txt,True,True,10,train
+sign_crops/Old Babylonian/MUŠ₃/NBC.6341_0099_MUŠ₃.png,MUŠ₃,Old Babylonian,NBC.6341,imgs/NBC.6341.jpg,annotations/gt_NBC.6341.txt,True,True,119,train
+sign_crops/Ur III/diš/HS.1166_0002_diš.png,diš,Ur III,HS.1166,imgs/HS.1166.jpg,annotations/gt_HS.1166.txt,True,True,206,train
+sign_crops/Middle Assyrian/E/VAT.8875_0532_E.png,E,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,39,train
+sign_crops/Middle Assyrian/RU/K.205_0121_RU.png,RU,Middle Assyrian,K.205,imgs/K.205.jpg,annotations/gt_K.205.txt,True,True,133,train
+sign_crops/Ur III/NI/HS.1037_0017_NI.png,NI,Ur III,HS.1037,imgs/HS.1037.jpg,annotations/gt_HS.1037.txt,True,True,124,train
+sign_crops/Late Babylonian/GIŠ/YBC.3589_0001_GIŠ.png,GIŠ,Late Babylonian,YBC.3589,imgs/YBC.3589.jpg,annotations/gt_YBC.3589.txt,True,True,59,train
+sign_crops/Neo-Babylonian/_I.A_/CBS.1209_0128__I.A_.png,_I.A_,Neo-Babylonian,CBS.1209,imgs/CBS.1209.jpg,annotations/gt_CBS.1209.txt,True,True,183,train
+sign_crops/Middle Babylonian/HA@g/HS.1911_0212_HA@g.png,HA@g,Middle Babylonian,HS.1911,imgs/HS.1911.jpg,annotations/gt_HS.1911.txt,True,True,68,train
+sign_crops/Ur III/diš/HS.1087_0000_diš.png,diš,Ur III,HS.1087,imgs/HS.1087.jpg,annotations/gt_HS.1087.txt,True,True,206,train
+sign_crops/Hellenistic/U₂/NCBT.1961_0294_U₂.png,U₂,Hellenistic,NCBT.1961,imgs/NCBT.1961.jpg,annotations/gt_NCBT.1961.txt,True,True,165,train
+sign_crops/Middle Babylonian/AN/HS.1885_0026_AN.png,AN,Middle Babylonian,HS.1885,imgs/HS.1885.jpg,annotations/gt_HS.1885.txt,True,True,10,train
+sign_crops/Old Babylonian/UM/HS.2116_0019_UM.png,UM,Old Babylonian,HS.2116,imgs/HS.2116.jpg,annotations/gt_HS.2116.txt,True,True,160,train
+sign_crops/Old Babylonian/EŠ₂/HS.2104_0052_EŠ₂.png,EŠ₂,Old Babylonian,HS.2104,imgs/HS.2104.jpg,annotations/gt_HS.2104.txt,True,True,44,train
+sign_crops/Neo-Babylonian/E₂/YBC.7489_0079_E₂.png,E₂,Neo-Babylonian,YBC.7489,imgs/YBC.7489.jpg,annotations/gt_YBC.7489.txt,True,True,45,train
+sign_crops/Neo-Babylonian/LA/HS.454_0488_LA.png,LA,Neo-Babylonian,HS.454,imgs/HS.454.jpg,annotations/gt_HS.454.txt,True,True,96,train
+sign_crops/Late Babylonian/_KA×GAR_/YBC.3537_0086__KA×GAR_.png,_KA×GAR_,Late Babylonian,YBC.3537,imgs/YBC.3537.jpg,annotations/gt_YBC.3537.txt,True,True,187,train
+sign_crops/Neo-Assyrian/AN/DT.296_0001_AN.png,AN,Neo-Assyrian,DT.296,imgs/DT.296.jpg,annotations/gt_DT.296.txt,True,True,10,train
+sign_crops/Persian/NU/YBC.3925_0250_NU.png,NU,Persian,YBC.3925,imgs/YBC.3925.jpg,annotations/gt_YBC.3925.txt,True,True,126,train
+sign_crops/Neo-Assyrian/GIŠ/AO.9073_0041_GIŠ.png,GIŠ,Neo-Assyrian,AO.9073,imgs/AO.9073.jpg,annotations/gt_AO.9073.txt,True,True,59,train
+sign_crops/Ur III/ME/HS.1293_0043_ME.png,ME,Ur III,HS.1293,imgs/HS.1293.jpg,annotations/gt_HS.1293.txt,True,True,112,train
+sign_crops/Neo-Assyrian/BI/CBS.1516_0508_BI.png,BI,Neo-Assyrian,CBS.1516,imgs/CBS.1516.jpg,annotations/gt_CBS.1516.txt,True,True,23,train
+sign_crops/Neo-Assyrian/GAN₂/K.4063_0107_GAN₂.png,GAN₂,Neo-Assyrian,K.4063,imgs/K.4063.jpg,annotations/gt_K.4063.txt,True,True,50,train
+sign_crops/Neo-Assyrian/RI/IM.67556_0004_RI.png,RI,Neo-Assyrian,IM.67556,imgs/IM.67556.jpg,annotations/gt_IM.67556.txt,True,True,132,train
+sign_crops/Middle Assyrian/AD/VAT.9716_0215_AD.png,AD,Middle Assyrian,VAT.9716,imgs/VAT.9716.jpg,annotations/gt_VAT.9716.txt,True,True,5,train
+sign_crops/Neo-Babylonian/TA/BM.34242_0002_TA.png,TA,Neo-Babylonian,BM.34242,imgs/BM.34242.jpg,annotations/gt_BM.34242.txt,True,True,145,train
+sign_crops/Neo-Assyrian/U₂/BM.141781_0051_U₂.png,U₂,Neo-Assyrian,BM.141781,imgs/BM.141781.jpg,annotations/gt_BM.141781.txt,True,True,165,train
+sign_crops/Parthian/GI/BM.41894_0053_GI.png,GI,Parthian,BM.41894,imgs/BM.41894.jpg,annotations/gt_BM.41894.txt,True,True,55,train
+sign_crops/Neo-Assyrian/GAR/AO.9073_0243_GAR.png,GAR,Neo-Assyrian,AO.9073,imgs/AO.9073.jpg,annotations/gt_AO.9073.txt,True,True,51,train
+sign_crops/Hellenistic/A/NCBT.2306_0577_A.png,A,Hellenistic,NCBT.2306,imgs/NCBT.2306.jpg,annotations/gt_NCBT.2306.txt,True,True,1,train
+sign_crops/Hellenistic/RI/BM.30117_0270_RI.png,RI,Hellenistic,BM.30117,imgs/BM.30117.jpg,annotations/gt_BM.30117.txt,True,True,132,train
+sign_crops/Old Babylonian/TUM/HS.2143_0022_TUM.png,TUM,Old Babylonian,HS.2143,imgs/HS.2143.jpg,annotations/gt_HS.2143.txt,True,True,155,train
+sign_crops/Old Assyrian/NI/NBC.4016_0138_NI.png,NI,Old Assyrian,NBC.4016,imgs/NBC.4016.jpg,annotations/gt_NBC.4016.txt,True,True,124,train
+sign_crops/Parthian/DIN/BM.33013_0224_DIN.png,DIN,Parthian,BM.33013,imgs/BM.33013.jpg,annotations/gt_BM.33013.txt,True,True,32,train
+sign_crops/Neo-Babylonian/EN/CBS.1354_0003_EN.png,EN,Neo-Babylonian,CBS.1354,imgs/CBS.1354.jpg,annotations/gt_CBS.1354.txt,True,True,41,train
+sign_crops/Late Babylonian/GAR/BM.33506_0001_GAR.png,GAR,Late Babylonian,BM.33506,imgs/BM.33506.jpg,annotations/gt_BM.33506.txt,True,True,51,train
+sign_crops/Middle Assyrian/MES/VAT.9416_0925_MES.png,MES,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,113,train
+sign_crops/Ur III/KI/MLC.32_0114_KI.png,KI,Ur III,MLC.32,imgs/MLC.32.jpg,annotations/gt_MLC.32.txt,True,True,89,train
+sign_crops/Neo-Babylonian/LAL/BM.42333_0032_LAL.png,LAL,Neo-Babylonian,BM.42333,imgs/BM.42333.jpg,annotations/gt_BM.42333.txt,True,True,98,train
+sign_crops/Middle Assyrian/RI/VAT.9304_0842_RI.png,RI,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,132,train
+sign_crops/Neo-Babylonian/GAN/CBS.511_0104_GAN.png,GAN,Neo-Babylonian,CBS.511,imgs/CBS.511.jpg,annotations/gt_CBS.511.txt,True,True,49,train
+sign_crops/Old Assyrian/MAŠ/NBC.3671_0005_MAŠ.png,MAŠ,Old Assyrian,NBC.3671,imgs/NBC.3671.jpg,annotations/gt_NBC.3671.txt,True,True,109,train
+sign_crops/Ur III/SAR/U.503_0014_SAR.png,SAR,Ur III,U.503,imgs/U.503.jpg,annotations/gt_U.503.txt,True,True,137,train
+sign_crops/Old Assyrian/E/NBC.4016_0074_E.png,E,Old Assyrian,NBC.4016,imgs/NBC.4016.jpg,annotations/gt_NBC.4016.txt,True,True,39,train
+sign_crops/Hellenistic/GAR/BM.34035_0016_GAR.png,GAR,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,51,train
+sign_crops/Neo-Babylonian/A/HS.577_0051_A.png,A,Neo-Babylonian,HS.577,imgs/HS.577.jpg,annotations/gt_HS.577.txt,True,True,1,train
+sign_crops/Old Babylonian/NI/YBC.4356_0040_NI.png,NI,Old Babylonian,YBC.4356,imgs/YBC.4356.jpg,annotations/gt_YBC.4356.txt,True,True,124,train
+sign_crops/Ur III/EZEN/HS.1250_0034_EZEN.png,EZEN,Ur III,HS.1250,imgs/HS.1250.jpg,annotations/gt_HS.1250.txt,True,True,43,train
+sign_crops/Parthian/MEŠ/BM.41483_0301_MEŠ.png,MEŠ,Parthian,BM.41483,imgs/BM.41483.jpg,annotations/gt_BM.41483.txt,True,True,114,train
+sign_crops/Old Babylonian/AN/BM.33161_0062_AN.png,AN,Old Babylonian,BM.33161,imgs/BM.33161.jpg,annotations/gt_BM.33161.txt,True,True,10,train
+sign_crops/Neo-Babylonian/A/BM.40518_0000_A.png,A,Neo-Babylonian,BM.40518,imgs/BM.40518.jpg,annotations/gt_BM.40518.txt,True,True,1,train
+sign_crops/Middle Assyrian/LA/BM.122625_0314_LA.png,LA,Middle Assyrian,BM.122625,imgs/BM.122625.jpg,annotations/gt_BM.122625.txt,True,True,96,train
+sign_crops/Neo-Babylonian/DIŠ/HS.454_0448_DIŠ.png,DIŠ,Neo-Babylonian,HS.454,imgs/HS.454.jpg,annotations/gt_HS.454.txt,True,True,33,train
+sign_crops/Neo-Assyrian/MA/Sm.1520_0003_MA.png,MA,Neo-Assyrian,Sm.1520,imgs/Sm.1520.jpg,annotations/gt_Sm.1520.txt,True,True,106,train
+sign_crops/Neo-Babylonian/SIK₂/YBC.4068_0011_SIK₂.png,SIK₂,Neo-Babylonian,YBC.4068,imgs/YBC.4068.jpg,annotations/gt_YBC.4068.txt,True,True,140,train
+sign_crops/Ur III/KI/HS.1313_0045_KI.png,KI,Ur III,HS.1313,imgs/HS.1313.jpg,annotations/gt_HS.1313.txt,True,True,89,train
+sign_crops/Ur III/GIR₃/HS.1316_0018_GIR₃.png,GIR₃,Ur III,HS.1316,imgs/HS.1316.jpg,annotations/gt_HS.1316.txt,True,True,58,train
+sign_crops/Old Babylonian/LI/YBC.5674_0024_LI.png,LI,Old Babylonian,YBC.5674,imgs/YBC.5674.jpg,annotations/gt_YBC.5674.txt,True,True,100,train
+sign_crops/Ur III/EŠ₂/HS.1166_0025_EŠ₂.png,EŠ₂,Ur III,HS.1166,imgs/HS.1166.jpg,annotations/gt_HS.1166.txt,True,True,44,train
+sign_crops/Old Assyrian/HU/NBC.1751_0005_HU.png,HU,Old Assyrian,NBC.1751,imgs/NBC.1751.jpg,annotations/gt_NBC.1751.txt,True,True,71,train
+sign_crops/Neo-Assyrian/AN/Sm.1022_0001_AN.png,AN,Neo-Assyrian,Sm.1022,imgs/Sm.1022.jpg,annotations/gt_Sm.1022.txt,True,True,10,train
+sign_crops/Old Babylonian/IN/HS.2025_0053_IN.png,IN,Old Babylonian,HS.2025,imgs/HS.2025.jpg,annotations/gt_HS.2025.txt,True,True,81,train
+sign_crops/Old Babylonian/IGI/YBC.5704_0134_IGI.png,IGI,Old Babylonian,YBC.5704,imgs/YBC.5704.jpg,annotations/gt_YBC.5704.txt,True,True,76,train
+sign_crops/Neo-Assyrian/U/K.13348_0003_U.png,U,Neo-Assyrian,K.13348,imgs/K.13348.jpg,annotations/gt_K.13348.txt,True,True,157,train
+sign_crops/Hellenistic/AN/K.3753_0257_AN.png,AN,Hellenistic,K.3753,imgs/K.3753.jpg,annotations/gt_K.3753.txt,True,True,10,train
+sign_crops/Neo-Babylonian/BA/CBS.1209_0229_BA.png,BA,Neo-Babylonian,CBS.1209,imgs/CBS.1209.jpg,annotations/gt_CBS.1209.txt,True,True,18,train
+sign_crops/Neo-Babylonian/DIŠ/HS.458_0270_DIŠ.png,DIŠ,Neo-Babylonian,HS.458,imgs/HS.458.jpg,annotations/gt_HS.458.txt,True,True,33,train
+sign_crops/Neo-Assyrian/BI/K.14045_0004_BI.png,BI,Neo-Assyrian,K.14045,imgs/K.14045.jpg,annotations/gt_K.14045.txt,True,True,23,train
+sign_crops/Old Assyrian/DIN/NBC.3690_0024_DIN.png,DIN,Old Assyrian,NBC.3690,imgs/NBC.3690.jpg,annotations/gt_NBC.3690.txt,True,True,32,train
+sign_crops/Old Babylonian/IB/HS.2077_0308_IB.png,IB,Old Babylonian,HS.2077,imgs/HS.2077.jpg,annotations/gt_HS.2077.txt,True,True,74,train
+sign_crops/Neo-Babylonian/NA/BM.38867_0000_NA.png,,Neo-Babylonian,BM.38867,imgs/BM.38867.jpg,annotations/gt_BM.38867.txt,True,True,120,train
+sign_crops/Neo-Assyrian/KI/K.6554_0003_KI.png,KI,Neo-Assyrian,K.6554,imgs/K.6554.jpg,annotations/gt_K.6554.txt,True,True,89,train
+sign_crops/Old Assyrian/UD/HS.441_0099_UD.png,UD,Old Assyrian,HS.441,imgs/HS.441.jpg,annotations/gt_HS.441.txt,True,True,159,train
+sign_crops/Neo-Assyrian/TA/Sm.986_0119_TA.png,TA,Neo-Assyrian,Sm.986,imgs/Sm.986.jpg,annotations/gt_Sm.986.txt,True,True,145,train
+sign_crops/Neo-Babylonian/NA/BM.42642_0018_NA.png,,Neo-Babylonian,BM.42642,imgs/BM.42642.jpg,annotations/gt_BM.42642.txt,True,True,120,train
+sign_crops/Neo-Assyrian/KI/K.6393_0002_KI.png,KI,Neo-Assyrian,K.6393,imgs/K.6393.jpg,annotations/gt_K.6393.txt,True,True,89,train
+sign_crops/Late Babylonian/A₂/BM.32656_0236_A₂.png,A₂,Late Babylonian,BM.32656,imgs/BM.32656.jpg,annotations/gt_BM.32656.txt,True,True,17,train
+sign_crops/Parthian/DUN₃@g/BM.41665_0005_DUN₃@g.png,DUN₃@g,Parthian,BM.41665,imgs/BM.41665.jpg,annotations/gt_BM.41665.txt,True,True,38,train
+sign_crops/Neo-Babylonian/AN/CBS.1203_0031_AN.png,AN,Neo-Babylonian,CBS.1203,imgs/CBS.1203.jpg,annotations/gt_CBS.1203.txt,True,True,10,train
+sign_crops/Ur III/KU/HS.1102_0018_KU.png,KU,Ur III,HS.1102,imgs/HS.1102.jpg,annotations/gt_HS.1102.txt,True,True,92,train
+sign_crops/Presargonic/_NINDA₂×ŠE_/MLC.1473_0014__NINDA₂×ŠE_.png,_NINDA₂×ŠE_,Presargonic,MLC.1473,imgs/MLC.1473.jpg,annotations/gt_MLC.1473.txt,True,True,191,train
+sign_crops/Old Babylonian/EN/HS.1501_0435_EN.png,EN,Old Babylonian,HS.1501,imgs/HS.1501.jpg,annotations/gt_HS.1501.txt,True,True,41,train
+sign_crops/Middle Babylonian/_I.A_/HS.165_0104__I.A_.png,_I.A_,Middle Babylonian,HS.165,imgs/HS.165.jpg,annotations/gt_HS.165.txt,True,True,183,train
+sign_crops/Ur III/AN/HS.1295_0051_AN.png,AN,Ur III,HS.1295,imgs/HS.1295.jpg,annotations/gt_HS.1295.txt,True,True,10,train
+sign_crops/Hellenistic/A₂/MLC.2130_0437_A₂.png,A₂,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,17,train
+sign_crops/Presargonic/KI/BM.96588_0083_KI.png,KI,Presargonic,BM.96588,imgs/BM.96588.jpg,annotations/gt_BM.96588.txt,True,True,89,train
+sign_crops/Neo-Assyrian/ŠU₂/Sm.1630_0003_ŠU₂.png,ŠU₂,Neo-Assyrian,Sm.1630,imgs/Sm.1630.jpg,annotations/gt_Sm.1630.txt,True,True,217,train
+sign_crops/Old Babylonian/AN/YBC.4337_0036_AN.png,AN,Old Babylonian,YBC.4337,imgs/YBC.4337.jpg,annotations/gt_YBC.4337.txt,True,True,10,train
+sign_crops/Hellenistic/LUGAL/MLC.2130_0000_LUGAL.png,LUGAL,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,102,train
+sign_crops/Middle Babylonian/MIN/U.30504_0083_MIN.png,MIN,Middle Babylonian,U.30504,imgs/U.30504.jpg,annotations/gt_U.30504.txt,True,True,116,train
+sign_crops/Neo-Assyrian/MIN/K.10084_0030_MIN.png,MIN,Neo-Assyrian,K.10084,imgs/K.10084.jpg,annotations/gt_K.10084.txt,True,True,116,train
+sign_crops/Old Assyrian/A/NBC.1744_0031_A.png,A,Old Assyrian,NBC.1744,imgs/NBC.1744.jpg,annotations/gt_NBC.1744.txt,True,True,1,train
+sign_crops/Old Assyrian/A/HS.439_0014_A.png,A,Old Assyrian,HS.439,imgs/HS.439.jpg,annotations/gt_HS.439.txt,True,True,1,train
+sign_crops/Old Babylonian/UR/YBC.5710_0029_UR.png,UR,Old Babylonian,YBC.5710,imgs/YBC.5710.jpg,annotations/gt_YBC.5710.txt,True,True,162,train
+sign_crops/Neo-Babylonian/AB@g/YBC.4110_0054_AB@g.png,AB@g,Neo-Babylonian,YBC.4110,imgs/YBC.4110.jpg,annotations/gt_YBC.4110.txt,True,True,3,train
+sign_crops/Persian/MU/BM.30980_0076_MU.png,MU,Persian,BM.30980,imgs/BM.30980.jpg,annotations/gt_BM.30980.txt,True,True,117,train
+sign_crops/Ur III/_HI×BAD_/YBC.688_0033__HI×BAD_.png,_HI×BAD_,Ur III,YBC.688,imgs/YBC.688.jpg,annotations/gt_YBC.688.txt,True,True,181,train
+sign_crops/Neo-Assyrian/MEŠ/K.6305_0000_MEŠ.png,MEŠ,Neo-Assyrian,K.6305,imgs/K.6305.jpg,annotations/gt_K.6305.txt,True,True,114,train
+sign_crops/Old Babylonian/SAR/YBC.6147_0001_SAR.png,SAR,Old Babylonian,YBC.6147,imgs/YBC.6147.jpg,annotations/gt_YBC.6147.txt,True,True,137,train
+sign_crops/Neo-Babylonian/DIB/YBC.9120_0221_DIB.png,DIB,Neo-Babylonian,YBC.9120,imgs/YBC.9120.jpg,annotations/gt_YBC.9120.txt,True,True,29,train
+sign_crops/Old Babylonian/A/YBC.4201_0240_A.png,A,Old Babylonian,YBC.4201,imgs/YBC.4201.jpg,annotations/gt_YBC.4201.txt,True,True,1,train
+sign_crops/Middle Babylonian/TA/U.30510_0129_TA.png,TA,Middle Babylonian,U.30510,imgs/U.30510.jpg,annotations/gt_U.30510.txt,True,True,145,train
+sign_crops/Middle Assyrian/TE/VAT.9416_0398_TE.png,TE,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,149,train
+sign_crops/Neo-Babylonian/HI×BAD/GCBC.412_0001_HI×BAD.png,HI×BAD,Neo-Babylonian,GCBC.412,imgs/GCBC.412.jpg,annotations/gt_GCBC.412.txt,True,True,70,train
+sign_crops/Neo-Babylonian/NI/CBS.1498_0011_NI.png,NI,Neo-Babylonian,CBS.1498,imgs/CBS.1498.jpg,annotations/gt_CBS.1498.txt,True,True,124,train
+sign_crops/Neo-Assyrian/DIM/BM.141781_0281_DIM.png,DIM,Neo-Assyrian,BM.141781,imgs/BM.141781.jpg,annotations/gt_BM.141781.txt,True,True,30,train
+sign_crops/Middle Assyrian/NA/VAT.9307_0798_NA.png,,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,120,train
+sign_crops/Middle Babylonian/AD/HS.1885_0174_AD.png,AD,Middle Babylonian,HS.1885,imgs/HS.1885.jpg,annotations/gt_HS.1885.txt,True,True,5,train
+sign_crops/Persian/AK/YBC.3810_0000_AK.png,AK,Persian,YBC.3810,imgs/YBC.3810.jpg,annotations/gt_YBC.3810.txt,True,True,6,train
+sign_crops/Neo-Assyrian/MEŠ/K.6483_0000_MEŠ.png,MEŠ,Neo-Assyrian,K.6483,imgs/K.6483.jpg,annotations/gt_K.6483.txt,True,True,114,train
+sign_crops/Old Babylonian/IN/HS.2036_0089_IN.png,IN,Old Babylonian,HS.2036,imgs/HS.2036.jpg,annotations/gt_HS.2036.txt,True,True,81,train
+sign_crops/Presargonic/AN/NBC.5925_0026_AN.png,AN,Presargonic,NBC.5925,imgs/NBC.5925.jpg,annotations/gt_NBC.5925.txt,True,True,10,train
+sign_crops/Middle Assyrian/KI/VAT.8875_1803_KI.png,KI,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,89,train
+sign_crops/Neo-Assyrian/GABA/K.6201_0134_GABA.png,GABA,Neo-Assyrian,K.6201,imgs/K.6201.jpg,annotations/gt_K.6201.txt,True,True,47,train
+sign_crops/Old Babylonian/DA/CBS.1208_0311_DA.png,DA,Old Babylonian,CBS.1208,imgs/CBS.1208.jpg,annotations/gt_CBS.1208.txt,True,True,25,train
+sign_crops/Old Babylonian/DA/YBC.5726_0009_DA.png,DA,Old Babylonian,YBC.5726,imgs/YBC.5726.jpg,annotations/gt_YBC.5726.txt,True,True,25,train
+sign_crops/Old Babylonian/NAM/BM.42260_0045_NAM.png,NAM,Old Babylonian,BM.42260,imgs/BM.42260.jpg,annotations/gt_BM.42260.txt,True,True,121,train
+sign_crops/Old Babylonian/DIŠ/HS.2044_0000_DIŠ.png,DIŠ,Old Babylonian,HS.2044,imgs/HS.2044.jpg,annotations/gt_HS.2044.txt,True,True,33,train
+sign_crops/Old Assyrian/BAD/NBC.1763_0007_BAD.png,BAD,Old Assyrian,NBC.1763,imgs/NBC.1763.jpg,annotations/gt_NBC.1763.txt,True,True,19,train
+sign_crops/Parthian/KID/BM.33009_0033_KID.png,KID,Parthian,BM.33009,imgs/BM.33009.jpg,annotations/gt_BM.33009.txt,True,True,90,train
+sign_crops/Ur III/TU/HS.1253_0015_TU.png,TU,Ur III,HS.1253,imgs/HS.1253.jpg,annotations/gt_HS.1253.txt,True,True,152,train
+sign_crops/Ur III/MAH/HS.1138_0006_MAH.png,MAH,Ur III,HS.1138,imgs/HS.1138.jpg,annotations/gt_HS.1138.txt,True,True,107,train
+sign_crops/Hellenistic/ALEPH/NCBT.1961_0581_ALEPH.png,ALEPH,Hellenistic,NCBT.1961,imgs/NCBT.1961.jpg,annotations/gt_NCBT.1961.txt,True,True,8,train
+sign_crops/Ur III/_UD×(U.U.U)_/HS.1291_0068__UD×(U.U.U)_.png,_UD×(U.U.U)_,Ur III,HS.1291,imgs/HS.1291.jpg,annotations/gt_HS.1291.txt,True,True,202,train
+sign_crops/Neo-Babylonian/AMAR/BM.38287_0074_AMAR.png,AMAR,Neo-Babylonian,BM.38287,imgs/BM.38287.jpg,annotations/gt_BM.38287.txt,True,True,9,train
+sign_crops/Neo-Assyrian/KA/BM.141781_0424_KA.png,KA,Neo-Assyrian,BM.141781,imgs/BM.141781.jpg,annotations/gt_BM.141781.txt,True,True,84,train
+sign_crops/Ur III/A/HS.1239_0194_A.png,A,Ur III,HS.1239,imgs/HS.1239.jpg,annotations/gt_HS.1239.txt,True,True,1,train
+sign_crops/Persian/_IGI.DIB_/YBC.4045_0124__IGI.DIB_.png,_IGI.DIB_,Persian,YBC.4045,imgs/YBC.4045.jpg,annotations/gt_YBC.4045.txt,True,True,184,train
+sign_crops/Middle Assyrian/DIŠ/VAT.9416_1673_DIŠ.png,DIŠ,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,33,train
+sign_crops/Neo-Assyrian/ŠA₃/Rm.536_0002_ŠA₃.png,ŠA₃,Neo-Assyrian,Rm.536,imgs/Rm.536.jpg,annotations/gt_Rm.536.txt,True,True,210,train
+sign_crops/Old Assyrian/SUR/HS.434_0049_SUR.png,SUR,Old Assyrian,HS.434,imgs/HS.434.jpg,annotations/gt_HS.434.txt,True,True,144,train
+sign_crops/Old Babylonian/MA/BM.131460_0019_MA.png,MA,Old Babylonian,BM.131460,imgs/BM.131460.jpg,annotations/gt_BM.131460.txt,True,True,106,train
+sign_crops/Middle Babylonian/NE/CBS.15203_0099_NE.png,NE,Middle Babylonian,CBS.15203,imgs/CBS.15203.jpg,annotations/gt_CBS.15203.txt,True,True,123,train
+sign_crops/Old Babylonian/E₂/HS.2121_0002_E₂.png,E₂,Old Babylonian,HS.2121,imgs/HS.2121.jpg,annotations/gt_HS.2121.txt,True,True,45,train
+sign_crops/Neo-Assyrian/KI/K.1999_0403_KI.png,KI,Neo-Assyrian,K.1999,imgs/K.1999.jpg,annotations/gt_K.1999.txt,True,True,89,train
+sign_crops/Old Babylonian/IŠ/YBC.5674_0083_IŠ.png,IŠ,Old Babylonian,YBC.5674,imgs/YBC.5674.jpg,annotations/gt_YBC.5674.txt,True,True,83,train
+sign_crops/Neo-Assyrian/U₂/K.12459_0000_U₂.png,U₂,Neo-Assyrian,K.12459,imgs/K.12459.jpg,annotations/gt_K.12459.txt,True,True,165,train
+sign_crops/Neo-Babylonian/BU/HS.458_0078_BU.png,BU,Neo-Babylonian,HS.458,imgs/HS.458.jpg,annotations/gt_HS.458.txt,True,True,24,train
+sign_crops/Ur III/NI/HS.1189_0045_NI.png,NI,Ur III,HS.1189,imgs/HS.1189.jpg,annotations/gt_HS.1189.txt,True,True,124,train
+sign_crops/Middle Assyrian/NA/VAT.8875_1228_NA.png,,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,120,train
+sign_crops/Old Babylonian/RA/YBC.5704_0179_RA.png,RA,Old Babylonian,YBC.5704,imgs/YBC.5704.jpg,annotations/gt_YBC.5704.txt,True,True,131,train
+sign_crops/Old Babylonian/DU/HS.2021_0065_DU.png,DU,Old Babylonian,HS.2021,imgs/HS.2021.jpg,annotations/gt_HS.2021.txt,True,True,34,train
+sign_crops/Neo-Assyrian/E₂/K.3569_0005_E₂.png,E₂,Neo-Assyrian,K.3569,imgs/K.3569.jpg,annotations/gt_K.3569.txt,True,True,45,train
+sign_crops/Neo-Babylonian/A/BM.41044_0000_A.png,A,Neo-Babylonian,BM.41044,imgs/BM.41044.jpg,annotations/gt_BM.41044.txt,True,True,1,train
+sign_crops/Old Babylonian/KAK/YBC.7191_0019_KAK.png,KAK,Old Babylonian,YBC.7191,imgs/YBC.7191.jpg,annotations/gt_YBC.7191.txt,True,True,86,train
+sign_crops/Neo-Babylonian/LI/IM.57835_0028_LI.png,LI,Neo-Babylonian,IM.57835,imgs/IM.57835.jpg,annotations/gt_IM.57835.txt,True,True,100,train
+sign_crops/Ur III/LAL/HS.1239_0010_LAL.png,LAL,Ur III,HS.1239,imgs/HS.1239.jpg,annotations/gt_HS.1239.txt,True,True,98,train
+sign_crops/Old Babylonian/DA/IM.58415_0077_DA.png,DA,Old Babylonian,IM.58415,imgs/IM.58415.jpg,annotations/gt_IM.58415.txt,True,True,25,train
+sign_crops/Old Assyrian/E₂/HS.441_0066_E₂.png,E₂,Old Assyrian,HS.441,imgs/HS.441.jpg,annotations/gt_HS.441.txt,True,True,45,train
+sign_crops/Neo-Babylonian/ŠA₃/CBS.1514_0056_ŠA₃.png,ŠA₃,Neo-Babylonian,CBS.1514,imgs/CBS.1514.jpg,annotations/gt_CBS.1514.txt,True,True,210,train
+sign_crops/Neo-Babylonian/TAB/CBS.8646_0043_TAB.png,TAB,Neo-Babylonian,CBS.8646,imgs/CBS.8646.jpg,annotations/gt_CBS.8646.txt,True,True,146,train
+sign_crops/Hellenistic/GAR/BM.34703_0196_GAR.png,GAR,Hellenistic,BM.34703,imgs/BM.34703.jpg,annotations/gt_BM.34703.txt,True,True,51,train
+sign_crops/Sargonic/GIŠ/YBC.8577_0017_GIŠ.png,GIŠ,Sargonic,YBC.8577,imgs/YBC.8577.jpg,annotations/gt_YBC.8577.txt,True,True,59,train
+sign_crops/Neo-Babylonian/LUGAL/HS.571_0116_LUGAL.png,LUGAL,Neo-Babylonian,HS.571,imgs/HS.571.jpg,annotations/gt_HS.571.txt,True,True,102,train
+sign_crops/Middle Assyrian/UD/VAT.9308_0193_UD.png,UD,Middle Assyrian,VAT.9308,imgs/VAT.9308.jpg,annotations/gt_VAT.9308.txt,True,True,159,train
+sign_crops/Old Babylonian/ME/HS.2077_0314_ME.png,ME,Old Babylonian,HS.2077,imgs/HS.2077.jpg,annotations/gt_HS.2077.txt,True,True,112,train
+sign_crops/Parthian/GIR₂/BM.33013_0342_GIR₂.png,GIR₂,Parthian,BM.33013,imgs/BM.33013.jpg,annotations/gt_BM.33013.txt,True,True,57,train
+sign_crops/Hellenistic/MIN/BM.30117_0217_MIN.png,MIN,Hellenistic,BM.30117,imgs/BM.30117.jpg,annotations/gt_BM.30117.txt,True,True,116,train
+sign_crops/Old Babylonian/NA/NBC.7349_0226_NA.png,,Old Babylonian,NBC.7349,imgs/NBC.7349.jpg,annotations/gt_NBC.7349.txt,True,True,120,train
+sign_crops/Old Babylonian/TI/YBC.4642_0096_TI.png,TI,Old Babylonian,YBC.4642,imgs/YBC.4642.jpg,annotations/gt_YBC.4642.txt,True,True,150,train
+sign_crops/Old Assyrian/ZA/NBC.1763_0048_ZA.png,ZA,Old Assyrian,NBC.1763,imgs/NBC.1763.jpg,annotations/gt_NBC.1763.txt,True,True,166,train
+sign_crops/Neo-Babylonian/GAR/EAH.202_0304_GAR.png,GAR,Neo-Babylonian,EAH.202,imgs/EAH.202.jpg,annotations/gt_EAH.202.txt,True,True,51,train
+sign_crops/Hellenistic/MU/NCBT.2306_0411_MU.png,MU,Hellenistic,NCBT.2306,imgs/NCBT.2306.jpg,annotations/gt_NCBT.2306.txt,True,True,117,train
+sign_crops/Old Babylonian/KID/HS.2041_0019_KID.png,KID,Old Babylonian,HS.2041,imgs/HS.2041.jpg,annotations/gt_HS.2041.txt,True,True,90,train
+sign_crops/Old Assyrian/LAM/NBC.4029_0055_LAM.png,LAM,Old Assyrian,NBC.4029,imgs/NBC.4029.jpg,annotations/gt_NBC.4029.txt,True,True,99,train
+sign_crops/Late Babylonian/U₂/BM.34780_0037_U₂.png,U₂,Late Babylonian,BM.34780,imgs/BM.34780.jpg,annotations/gt_BM.34780.txt,True,True,165,train
+sign_crops/Middle Babylonian/ZUM/U.30505_0053_ZUM.png,ZUM,Middle Babylonian,U.30505,imgs/U.30505.jpg,annotations/gt_U.30505.txt,True,True,172,train
+sign_crops/Middle Assyrian/HA/BM.122625_0027_HA.png,HA,Middle Assyrian,BM.122625,imgs/BM.122625.jpg,annotations/gt_BM.122625.txt,True,True,67,train
+sign_crops/Neo-Assyrian/AN/K.4819_0004_AN.png,AN,Neo-Assyrian,K.4819,imgs/K.4819.jpg,annotations/gt_K.4819.txt,True,True,10,train
+sign_crops/Neo-Assyrian/MA/K.127_0146_MA.png,MA,Neo-Assyrian,K.127,imgs/K.127.jpg,annotations/gt_K.127.txt,True,True,106,train
+sign_crops/Old Babylonian/AB₂/HS.2017_0008_AB₂.png,AB₂,Old Babylonian,HS.2017,imgs/HS.2017.jpg,annotations/gt_HS.2017.txt,True,True,4,train
+sign_crops/Old Babylonian/AŠ/YBC.4642_0057_AŠ.png,AŠ,Old Babylonian,YBC.4642,imgs/YBC.4642.jpg,annotations/gt_YBC.4642.txt,True,True,14,train
+sign_crops/Ur III/diš/MLC.32_0010_DIŠ.png,diš,Ur III,MLC.32,imgs/MLC.32.jpg,annotations/gt_MLC.32.txt,True,True,206,train
+sign_crops/Hellenistic/A/NCBT.1961_0297_A.png,A,Hellenistic,NCBT.1961,imgs/NCBT.1961.jpg,annotations/gt_NCBT.1961.txt,True,True,1,train
+sign_crops/Hellenistic/AN/BM.30117_0048_AN.png,AN,Hellenistic,BM.30117,imgs/BM.30117.jpg,annotations/gt_BM.30117.txt,True,True,10,train
+sign_crops/Old Babylonian/U₂/YBC.4598_0023_U₂.png,U₂,Old Babylonian,YBC.4598,imgs/YBC.4598.jpg,annotations/gt_YBC.4598.txt,True,True,165,train
+sign_crops/Ur III/A/HS.1103_0027_A.png,A,Ur III,HS.1103,imgs/HS.1103.jpg,annotations/gt_HS.1103.txt,True,True,1,train
+sign_crops/Old Babylonian/GA/YBC.6317_0051_GA.png,GA,Old Babylonian,YBC.6317,imgs/YBC.6317.jpg,annotations/gt_YBC.6317.txt,True,True,46,train
+sign_crops/Neo-Assyrian/SIG/Sm.986_0055_SIG.png,SIG,Neo-Assyrian,Sm.986,imgs/Sm.986.jpg,annotations/gt_Sm.986.txt,True,True,139,train
+sign_crops/Neo-Babylonian/GAR/BM.41196_0004_GAR.png,GAR,Neo-Babylonian,BM.41196,imgs/BM.41196.jpg,annotations/gt_BM.41196.txt,True,True,51,train
+sign_crops/Ur III/GI/BM.130530_0004_GI.png,GI,Ur III,BM.130530,imgs/BM.130530.jpg,annotations/gt_BM.130530.txt,True,True,55,train
+sign_crops/Ur III/GU/HS.1153_0028_GU.png,GU,Ur III,HS.1153,imgs/HS.1153.jpg,annotations/gt_HS.1153.txt,True,True,61,train
+sign_crops/Ur III/diš/HS.1218_0072_diš.png,diš,Ur III,HS.1218,imgs/HS.1218.jpg,annotations/gt_HS.1218.txt,True,True,206,train
+sign_crops/Sargonic/_U.U_/NBC.5802_0071__U.U_.png,_U.U_,Sargonic,NBC.5802,imgs/NBC.5802.jpg,annotations/gt_NBC.5802.txt,True,True,200,train
+sign_crops/Middle Babylonian/GA/CBS.10493_0091_GA.png,GA,Middle Babylonian,CBS.10493,imgs/CBS.10493.jpg,annotations/gt_CBS.10493.txt,True,True,46,train
+sign_crops/Late Babylonian/IM/BM.34695_0043_IM.png,IM,Late Babylonian,BM.34695,imgs/BM.34695.jpg,annotations/gt_BM.34695.txt,True,True,79,train
+sign_crops/Ur III/KID/HS.1155_0045_KID.png,KID,Ur III,HS.1155,imgs/HS.1155.jpg,annotations/gt_HS.1155.txt,True,True,90,train
+sign_crops/Neo-Assyrian/TA/Rm-II.144_0000_TA.png,TA,Neo-Assyrian,Rm-II.144,imgs/Rm-II.144.jpg,annotations/gt_Rm-II.144.txt,True,True,145,train
+sign_crops/Old Assyrian/MAŠ/NBC.1733_0032_MAŠ.png,MAŠ,Old Assyrian,NBC.1733,imgs/NBC.1733.jpg,annotations/gt_NBC.1733.txt,True,True,109,train
+sign_crops/Middle Babylonian/ZE₂/CBS.10493_0104_ZE₂.png,ZE₂,Middle Babylonian,CBS.10493,imgs/CBS.10493.jpg,annotations/gt_CBS.10493.txt,True,True,168,train
+sign_crops/Hellenistic/TAG/BM.34703_0132_TAG.png,TAG,Hellenistic,BM.34703,imgs/BM.34703.jpg,annotations/gt_BM.34703.txt,True,True,147,train
+sign_crops/Neo-Assyrian/DIB/K.14994_0002_DIB.png,DIB,Neo-Assyrian,K.14994,imgs/K.14994.jpg,annotations/gt_K.14994.txt,True,True,29,train
+sign_crops/Old Babylonian/UD/NCBT.1812_0024_UD.png,UD,Old Babylonian,NCBT.1812,imgs/NCBT.1812.jpg,annotations/gt_NCBT.1812.txt,True,True,159,train
+sign_crops/Middle Assyrian/ŠEŠ/VAT.8875_0006_ŠEŠ.png,ŠEŠ,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,213,train
+sign_crops/Middle Assyrian/_U.U.U_/VAT.9416_0679__U.U.U_.png,_U.U.U_,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,199,train
+sign_crops/Persian/LA/BM.40807_0138_LA.png,LA,Persian,BM.40807,imgs/BM.40807.jpg,annotations/gt_BM.40807.txt,True,True,96,train
+sign_crops/Presargonic/GUD/VAT.4703_0011_GUD.png,GUD,Presargonic,VAT.4703,imgs/VAT.4703.jpg,annotations/gt_VAT.4703.txt,True,True,62,train
+sign_crops/Neo-Babylonian/AK/MLC.1765_0001_AK.png,AK,Neo-Babylonian,MLC.1765,imgs/MLC.1765.jpg,annotations/gt_MLC.1765.txt,True,True,6,train
+sign_crops/Old Babylonian/IL/BM.38765_0008_IL.png,IL,Old Babylonian,BM.38765,imgs/BM.38765.jpg,annotations/gt_BM.38765.txt,True,True,77,train
+sign_crops/Old Assyrian/I/HS.297_0017_I.png,I,Old Assyrian,HS.297,imgs/HS.297.jpg,annotations/gt_HS.297.txt,True,True,72,train
+sign_crops/Old Babylonian/AN/BM.42260_0031_AN.png,AN,Old Babylonian,BM.42260,imgs/BM.42260.jpg,annotations/gt_BM.42260.txt,True,True,10,train
+sign_crops/Old Assyrian/NA/NBC.3658_0137_NA.png,,Old Assyrian,NBC.3658,imgs/NBC.3658.jpg,annotations/gt_NBC.3658.txt,True,True,120,train
+sign_crops/Middle Assyrian/DIŠ/BM.122633_0070_DIŠ.png,DIŠ,Middle Assyrian,BM.122633,imgs/BM.122633.jpg,annotations/gt_BM.122633.txt,True,True,33,train
+sign_crops/Old Babylonian/LA/YBC.9091_0057_LA.png,LA,Old Babylonian,YBC.9091,imgs/YBC.9091.jpg,annotations/gt_YBC.9091.txt,True,True,96,train
+sign_crops/Middle Babylonian/NU/HS.1887_0076_NU.png,NU,Middle Babylonian,HS.1887,imgs/HS.1887.jpg,annotations/gt_HS.1887.txt,True,True,126,train
+sign_crops/Middle Babylonian/NE/CBS.1590_0094_NE.png,NE,Middle Babylonian,CBS.1590,imgs/CBS.1590.jpg,annotations/gt_CBS.1590.txt,True,True,123,train
+sign_crops/Neo-Babylonian/MEŠ/BM.45580_0003_MEŠ.png,MEŠ,Neo-Babylonian,BM.45580,imgs/BM.45580.jpg,annotations/gt_BM.45580.txt,True,True,114,train
+sign_crops/Neo-Babylonian/NI/BM.34110_0040_NI.png,NI,Neo-Babylonian,BM.34110,imgs/BM.34110.jpg,annotations/gt_BM.34110.txt,True,True,124,train
+sign_crops/Neo-Babylonian/UR/BM.43984_0000_UR.png,UR,Neo-Babylonian,BM.43984,imgs/BM.43984.jpg,annotations/gt_BM.43984.txt,True,True,162,train
+sign_crops/Middle Assyrian/IM/VAT.9416_1970_IM.png,IM,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,79,train
+sign_crops/Parthian/GUM/BM.33013_0085_GUM.png,GUM,Parthian,BM.33013,imgs/BM.33013.jpg,annotations/gt_BM.33013.txt,True,True,63,train
+sign_crops/Middle Babylonian/LU₂/CBS.14048_0063_LU₂.png,LU₂,Middle Babylonian,CBS.14048,imgs/CBS.14048.jpg,annotations/gt_CBS.14048.txt,True,True,105,train
+sign_crops/Presargonic/_U.GUD_/VAT.4893_0019__U.GUD_.png,_U.GUD_,Presargonic,VAT.4893,imgs/VAT.4893.jpg,annotations/gt_VAT.4893.txt,True,True,197,train
+sign_crops/Ur III/KU₃/HS.1132_0034_KU₃.png,KU₃,Ur III,HS.1132,imgs/HS.1132.jpg,annotations/gt_HS.1132.txt,True,True,95,train
+sign_crops/Neo-Babylonian/LU/CBS.1209_0201_LU.png,LU,Neo-Babylonian,CBS.1209,imgs/CBS.1209.jpg,annotations/gt_CBS.1209.txt,True,True,101,train
+sign_crops/Late Babylonian/_GUD×KUR_/BM.40804_0045__GUD×KUR_.png,_GUD×KUR_,Late Babylonian,BM.40804,imgs/BM.40804.jpg,annotations/gt_BM.40804.txt,True,True,179,train
+sign_crops/Old Babylonian/BI/HS.2121_0043_BI.png,BI,Old Babylonian,HS.2121,imgs/HS.2121.jpg,annotations/gt_HS.2121.txt,True,True,23,train
+sign_crops/Neo-Babylonian/LI/BM.34110_0154_LI.png,LI,Neo-Babylonian,BM.34110,imgs/BM.34110.jpg,annotations/gt_BM.34110.txt,True,True,100,train
+sign_crops/Old Babylonian/EL/YBC.9091_0035_EL.png,EL,Old Babylonian,YBC.9091,imgs/YBC.9091.jpg,annotations/gt_YBC.9091.txt,True,True,40,train
+sign_crops/Sargonic/AN/HS.904_0023_AN.png,AN,Sargonic,HS.904,imgs/HS.904.jpg,annotations/gt_HS.904.txt,True,True,10,train
+sign_crops/Neo-Babylonian/GI/GCBC.533_0005_GI.png,GI,Neo-Babylonian,GCBC.533,imgs/GCBC.533.jpg,annotations/gt_GCBC.533.txt,True,True,55,train
+sign_crops/Neo-Assyrian/LUGAL/K.5763_0001_LUGAL.png,LUGAL,Neo-Assyrian,K.5763,imgs/K.5763.jpg,annotations/gt_K.5763.txt,True,True,102,train
+sign_crops/Neo-Babylonian/MU/BM.34264_0002_MU.png,MU,Neo-Babylonian,BM.34264,imgs/BM.34264.jpg,annotations/gt_BM.34264.txt,True,True,117,train
+sign_crops/Old Babylonian/IGI/HS.2104_0084_IGI.png,IGI,Old Babylonian,HS.2104,imgs/HS.2104.jpg,annotations/gt_HS.2104.txt,True,True,76,train
+sign_crops/Hellenistic/GA/BM.34035_0494_GA.png,GA,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,46,train
+sign_crops/Neo-Babylonian/IR/YBC.9120_0631_IR.png,IR,Neo-Babylonian,YBC.9120,imgs/YBC.9120.jpg,annotations/gt_YBC.9120.txt,True,True,82,train
+sign_crops/Ur III/DUN/HS.1356_0032_DUN.png,DUN,Ur III,HS.1356,imgs/HS.1356.jpg,annotations/gt_HS.1356.txt,True,True,37,train
+sign_crops/Hellenistic/MA/BM.45641_0207_MA.png,MA,Hellenistic,BM.45641,imgs/BM.45641.jpg,annotations/gt_BM.45641.txt,True,True,106,train
+sign_crops/Old Babylonian/KU/HS.2053_0027_KU.png,KU,Old Babylonian,HS.2053,imgs/HS.2053.jpg,annotations/gt_HS.2053.txt,True,True,92,train
+sign_crops/Middle Babylonian/TA/U.30505_0010_TA.png,TA,Middle Babylonian,U.30505,imgs/U.30505.jpg,annotations/gt_U.30505.txt,True,True,145,train
+sign_crops/Neo-Assyrian/A₂/Rm-II.178_0002_A₂.png,A₂,Neo-Assyrian,Rm-II.178,imgs/Rm-II.178.jpg,annotations/gt_Rm-II.178.txt,True,True,17,train
+sign_crops/Middle Assyrian/GAL/BM.122625_0130_GAL.png,GAL,Middle Assyrian,BM.122625,imgs/BM.122625.jpg,annotations/gt_BM.122625.txt,True,True,48,train
+sign_crops/Neo-Babylonian/TI/K.20_0116_TI.png,TI,Neo-Babylonian,K.20,imgs/K.20.jpg,annotations/gt_K.20.txt,True,True,150,train
+sign_crops/Old Babylonian/GA/HS.2119_0049_GA.png,GA,Old Babylonian,HS.2119,imgs/HS.2119.jpg,annotations/gt_HS.2119.txt,True,True,46,train
+sign_crops/Old Assyrian/PI/HS.442_0072_PI.png,PI,Old Assyrian,HS.442,imgs/HS.442.jpg,annotations/gt_HS.442.txt,True,True,130,train
+sign_crops/Neo-Babylonian/_HI×BAD_/GCBC.284_0025__HI×BAD_.png,_HI×BAD_,Neo-Babylonian,GCBC.284,imgs/GCBC.284.jpg,annotations/gt_GCBC.284.txt,True,True,181,train
+sign_crops/Middle Assyrian/A/VAT.8875_1797_A.png,A,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,1,train
+sign_crops/Old Babylonian/BAR/YBC.6147_0219_BAR.png,BAR,Old Babylonian,YBC.6147,imgs/YBC.6147.jpg,annotations/gt_YBC.6147.txt,True,True,21,train
+sign_crops/Neo-Babylonian/DU/HS.454_0470_DU.png,DU,Neo-Babylonian,HS.454,imgs/HS.454.jpg,annotations/gt_HS.454.txt,True,True,34,train
+sign_crops/Neo-Babylonian/LU₂/BM.34110_0139_LU₂.png,LU₂,Neo-Babylonian,BM.34110,imgs/BM.34110.jpg,annotations/gt_BM.34110.txt,True,True,105,train
+sign_crops/Neo-Assyrian/NI/Rm.123_0004_NI.png,NI,Neo-Assyrian,Rm.123,imgs/Rm.123.jpg,annotations/gt_Rm.123.txt,True,True,124,train
+sign_crops/Neo-Assyrian/KIN/K.2712_0179_KIN.png,KIN,Neo-Assyrian,K.2712,imgs/K.2712.jpg,annotations/gt_K.2712.txt,True,True,91,train
+sign_crops/Neo-Assyrian/SAL/K.1999_0461_SAL.png,SAL,Neo-Assyrian,K.1999,imgs/K.1999.jpg,annotations/gt_K.1999.txt,True,True,136,train
+sign_crops/Neo-Assyrian/MEŠ/K.2712_0447_MEŠ.png,MEŠ,Neo-Assyrian,K.2712,imgs/K.2712.jpg,annotations/gt_K.2712.txt,True,True,114,train
+sign_crops/Neo-Babylonian/LI/K.128_0485_LI.png,LI,Neo-Babylonian,K.128,imgs/K.128.jpg,annotations/gt_K.128.txt,True,True,100,train
+sign_crops/Ur III/AL/HS.1291_0056_AL.png,AL,Ur III,HS.1291,imgs/HS.1291.jpg,annotations/gt_HS.1291.txt,True,True,7,train
+sign_crops/Neo-Babylonian/I/BM.40216_0037_I.png,I,Neo-Babylonian,BM.40216,imgs/BM.40216.jpg,annotations/gt_BM.40216.txt,True,True,72,train
+sign_crops/Middle Assyrian/U₂/VAT.8875_0389_U₂.png,U₂,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,165,train
+sign_crops/Neo-Assyrian/DU/Sm.290_0002_DU.png,DU,Neo-Assyrian,Sm.290,imgs/Sm.290.jpg,annotations/gt_Sm.290.txt,True,True,34,train
+sign_crops/Neo-Babylonian/PA/CBS.1209_0175_PA.png,PA,Neo-Babylonian,CBS.1209,imgs/CBS.1209.jpg,annotations/gt_CBS.1209.txt,True,True,128,train
+sign_crops/Hellenistic/UD/BM.38104_0036_UD.png,UD,Hellenistic,BM.38104,imgs/BM.38104.jpg,annotations/gt_BM.38104.txt,True,True,159,train
+sign_crops/Old Babylonian/DIŠ/YBC.5365_0013_DIŠ.png,DIŠ,Old Babylonian,YBC.5365,imgs/YBC.5365.jpg,annotations/gt_YBC.5365.txt,True,True,33,train
+sign_crops/Late Babylonian/DIŠ/BM.34731_0219_DIŠ.png,DIŠ,Late Babylonian,BM.34731,imgs/BM.34731.jpg,annotations/gt_BM.34731.txt,True,True,33,train
+sign_crops/Neo-Babylonian/LAL/YBC.9120_0241_LAL.png,LAL,Neo-Babylonian,YBC.9120,imgs/YBC.9120.jpg,annotations/gt_YBC.9120.txt,True,True,98,train
+sign_crops/Hellenistic/UD/MLC.2130_0479_UD.png,UD,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,159,train
+sign_crops/Middle Babylonian/U/CBS.10900_0035_U.png,U,Middle Babylonian,CBS.10900,imgs/CBS.10900.jpg,annotations/gt_CBS.10900.txt,True,True,157,train
+sign_crops/Neo-Babylonian/ŠE/HS.452_0313_ŠE.png,ŠE,Neo-Babylonian,HS.452,imgs/HS.452.jpg,annotations/gt_HS.452.txt,True,True,212,train
+sign_crops/Old Babylonian/_UD×(U.U.U)_/HS.2177_0315__UD×(U.U.U)_.png,_UD×(U.U.U)_,Old Babylonian,HS.2177,imgs/HS.2177.jpg,annotations/gt_HS.2177.txt,True,True,202,train
+sign_crops/Late Babylonian/DU/BM.32656_0555_DU.png,DU,Late Babylonian,BM.32656,imgs/BM.32656.jpg,annotations/gt_BM.32656.txt,True,True,34,train
+sign_crops/Old Babylonian/MA/YBC.12303_0059_MA.png,MA,Old Babylonian,YBC.12303,imgs/YBC.12303.jpg,annotations/gt_YBC.12303.txt,True,True,106,train
+"sign_crops/Neo-Babylonian/IGI/1880,0719.100_0061_IGI.png",IGI,Neo-Babylonian,"1880,0719.100","imgs/1880,0719.100.jpg","annotations/gt_1880,0719.100.txt",True,True,76,train
+sign_crops/Old Babylonian/AN/YBC.5570_0016_AN.png,AN,Old Babylonian,YBC.5570,imgs/YBC.5570.jpg,annotations/gt_YBC.5570.txt,True,True,10,train
+sign_crops/Ur III/AN/MLC.1069_0022_AN.png,AN,Ur III,MLC.1069,imgs/MLC.1069.jpg,annotations/gt_MLC.1069.txt,True,True,10,train
+sign_crops/Neo-Babylonian/A/GCBC.460_0001_A.png,A,Neo-Babylonian,GCBC.460,imgs/GCBC.460.jpg,annotations/gt_GCBC.460.txt,True,True,1,train
+sign_crops/Neo-Assyrian/SI/K.8596_0004_SI.png,SI,Neo-Assyrian,K.8596,imgs/K.8596.jpg,annotations/gt_K.8596.txt,True,True,138,train
+sign_crops/Ur III/DUB/HS.1249_0049_DUB.png,DUB,Ur III,HS.1249,imgs/HS.1249.jpg,annotations/gt_HS.1249.txt,True,True,35,train
+sign_crops/Middle Assyrian/DI/VAT.9304_0403_DI.png,DI,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,28,train
+sign_crops/Old Babylonian/ŠU/HS.2078_0201_ŠU.png,ŠU,Old Babylonian,HS.2078,imgs/HS.2078.jpg,annotations/gt_HS.2078.txt,True,True,216,train
+sign_crops/Neo-Assyrian/MU/K.1999_0009_MU.png,MU,Neo-Assyrian,K.1999,imgs/K.1999.jpg,annotations/gt_K.1999.txt,True,True,117,train
+sign_crops/Presargonic/TAR/VAT.4425_0058_TAR.png,TAR,Presargonic,VAT.4425,imgs/VAT.4425.jpg,annotations/gt_VAT.4425.txt,True,True,148,train
+sign_crops/Middle Babylonian/AN/BM.120960_0063_AN.png,AN,Middle Babylonian,BM.120960,imgs/BM.120960.jpg,annotations/gt_BM.120960.txt,True,True,10,train
+sign_crops/Neo-Assyrian/AN/K.8120_0002_AN.png,AN,Neo-Assyrian,K.8120,imgs/K.8120.jpg,annotations/gt_K.8120.txt,True,True,10,train
+sign_crops/Middle Assyrian/_HI×AŠ₂_/VAT.9307_0659__HI×AŠ₂_.png,_HI×AŠ₂_,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,180,train
+sign_crops/Persian/AN/YBC.4106_0013_AN.png,AN,Persian,YBC.4106,imgs/YBC.4106.jpg,annotations/gt_YBC.4106.txt,True,True,10,train
+sign_crops/Middle Assyrian/IGI/BM.128032_0052_IGI.png,IGI,Middle Assyrian,BM.128032,imgs/BM.128032.jpg,annotations/gt_BM.128032.txt,True,True,76,train
+sign_crops/Neo-Babylonian/IŠ/CBS.1203_0210_IŠ.png,IŠ,Neo-Babylonian,CBS.1203,imgs/CBS.1203.jpg,annotations/gt_CBS.1203.txt,True,True,83,train
+"sign_crops/Neo-Assyrian/KI/1879,0708.79_0004_KI.png",KI,Neo-Assyrian,"1879,0708.79","imgs/1879,0708.79.jpg","annotations/gt_1879,0708.79.txt",True,True,89,train
+sign_crops/Old Babylonian/MA/YBC.9091_0139_MA.png,MA,Old Babylonian,YBC.9091,imgs/YBC.9091.jpg,annotations/gt_YBC.9091.txt,True,True,106,train
+sign_crops/Hellenistic/HA/NCBT.2306_0013_HA.png,HA,Hellenistic,NCBT.2306,imgs/NCBT.2306.jpg,annotations/gt_NCBT.2306.txt,True,True,67,train
+sign_crops/Neo-Babylonian/NI/K.21803_0011_NI.png,NI,Neo-Babylonian,K.21803,imgs/K.21803.jpg,annotations/gt_K.21803.txt,True,True,124,train
+sign_crops/Middle Assyrian/GAR₃/BM.123372_0035_GAR₃.png,GAR₃,Middle Assyrian,BM.123372,imgs/BM.123372.jpg,annotations/gt_BM.123372.txt,True,True,52,train
+sign_crops/Ur III/A/HS.1174_0026_A.png,A,Ur III,HS.1174,imgs/HS.1174.jpg,annotations/gt_HS.1174.txt,True,True,1,train
+sign_crops/Neo-Babylonian/GA/HS.455_0136_GA.png,GA,Neo-Babylonian,HS.455,imgs/HS.455.jpg,annotations/gt_HS.455.txt,True,True,46,train
+sign_crops/Ur III/UR/HS.1015_0005_UR.png,UR,Ur III,HS.1015,imgs/HS.1015.jpg,annotations/gt_HS.1015.txt,True,True,162,train
+sign_crops/Persian/AN/YBC.4116_0000_AN.png,AN,Persian,YBC.4116,imgs/YBC.4116.jpg,annotations/gt_YBC.4116.txt,True,True,10,train
+sign_crops/Ur III/AN/HS.1300_0180_AN.png,AN,Ur III,HS.1300,imgs/HS.1300.jpg,annotations/gt_HS.1300.txt,True,True,10,train
+sign_crops/Neo-Assyrian/GAR/K.2332_0001_GAR.png,GAR,Neo-Assyrian,K.2332,imgs/K.2332.jpg,annotations/gt_K.2332.txt,True,True,51,train
+sign_crops/Old Babylonian/KA/YBC.4598_0038_KA.png,KA,Old Babylonian,YBC.4598,imgs/YBC.4598.jpg,annotations/gt_YBC.4598.txt,True,True,84,train
+sign_crops/Ur III/GAL/IM.136470_0016_GAL.png,GAL,Ur III,IM.136470,imgs/IM.136470.jpg,annotations/gt_IM.136470.txt,True,True,48,train
+sign_crops/Neo-Babylonian/TUR/HS.454_0108_TUR.png,TUR,Neo-Babylonian,HS.454,imgs/HS.454.jpg,annotations/gt_HS.454.txt,True,True,156,train
+sign_crops/Neo-Assyrian/_UD×(U.U.U)_/K.10084_0027__UD×(U.U.U)_.png,_UD×(U.U.U)_,Neo-Assyrian,K.10084,imgs/K.10084.jpg,annotations/gt_K.10084.txt,True,True,202,train
+sign_crops/Neo-Babylonian/EN/HS.454_0360_EN.png,EN,Neo-Babylonian,HS.454,imgs/HS.454.jpg,annotations/gt_HS.454.txt,True,True,41,train
+sign_crops/Neo-Babylonian/E/K.128_0028_E.png,E,Neo-Babylonian,K.128,imgs/K.128.jpg,annotations/gt_K.128.txt,True,True,39,train
+"sign_crops/Neo-Assyrian/UD/1883,0118.475_0003_UD.png",UD,Neo-Assyrian,"1883,0118.475","imgs/1883,0118.475.jpg","annotations/gt_1883,0118.475.txt",True,True,159,train
+sign_crops/Fara/NU/VAT.12745_0066_NU.png,NU,Fara,VAT.12745,imgs/VAT.12745.jpg,annotations/gt_VAT.12745.txt,True,True,126,train
+sign_crops/Middle Babylonian/U₂/CBS.10533_0030_U₂.png,U₂,Middle Babylonian,CBS.10533,imgs/CBS.10533.jpg,annotations/gt_CBS.10533.txt,True,True,165,train
+sign_crops/Middle Assyrian/MAŠ/VAT.9307_0085_MAŠ.png,MAŠ,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,109,train
+sign_crops/Neo-Assyrian/_IGI.DIB_/IM.67571_0113__IGI.DIB_.png,_IGI.DIB_,Neo-Assyrian,IM.67571,imgs/IM.67571.jpg,annotations/gt_IM.67571.txt,True,True,184,train
+sign_crops/Old Babylonian/MA/YBC.5704_0082_MA.png,MA,Old Babylonian,YBC.5704,imgs/YBC.5704.jpg,annotations/gt_YBC.5704.txt,True,True,106,train
+sign_crops/Presargonic/APIN/VAT.4811_0001_APIN.png,APIN,Presargonic,VAT.4811,imgs/VAT.4811.jpg,annotations/gt_VAT.4811.txt,True,True,12,train
+sign_crops/Neo-Babylonian/U/BM.37035_0005_U.png,U,Neo-Babylonian,BM.37035,imgs/BM.37035.jpg,annotations/gt_BM.37035.txt,True,True,157,train
+sign_crops/Middle Babylonian/DU/HS.1905_0153_DU.png,DU,Middle Babylonian,HS.1905,imgs/HS.1905.jpg,annotations/gt_HS.1905.txt,True,True,34,train
+sign_crops/Neo-Assyrian/IGI/K.8648_0002_IGI.png,IGI,Neo-Assyrian,K.8648,imgs/K.8648.jpg,annotations/gt_K.8648.txt,True,True,76,train
+sign_crops/Neo-Babylonian/EN/HS.452_0463_EN.png,EN,Neo-Babylonian,HS.452,imgs/HS.452.jpg,annotations/gt_HS.452.txt,True,True,41,train
+sign_crops/Neo-Babylonian/U/BM.35293_0018_U.png,U,Neo-Babylonian,BM.35293,imgs/BM.35293.jpg,annotations/gt_BM.35293.txt,True,True,157,train
+sign_crops/Neo-Babylonian/A/BM.46336_0000_A.png,A,Neo-Babylonian,BM.46336,imgs/BM.46336.jpg,annotations/gt_BM.46336.txt,True,True,1,train
+sign_crops/Hellenistic/_ŠE.NUN&NUN_/MLC.2130_0233__ŠE.NUN&NUN_.png,_ŠE.NUN&NUN_,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,203,train
+sign_crops/Old Babylonian/DA/YBC.5730_0020_DA.png,DA,Old Babylonian,YBC.5730,imgs/YBC.5730.jpg,annotations/gt_YBC.5730.txt,True,True,25,train
+sign_crops/Neo-Babylonian/NA/HS.445_0229_NA.png,,Neo-Babylonian,HS.445,imgs/HS.445.jpg,annotations/gt_HS.445.txt,True,True,120,train
+sign_crops/Neo-Assyrian/AN/K.9499_0016_AN.png,AN,Neo-Assyrian,K.9499,imgs/K.9499.jpg,annotations/gt_K.9499.txt,True,True,10,train
+sign_crops/Old Babylonian/KAK/HS.2077_0056_KAK.png,KAK,Old Babylonian,HS.2077,imgs/HS.2077.jpg,annotations/gt_HS.2077.txt,True,True,86,train
+sign_crops/Old Assyrian/LU/HS.357_0069_LU.png,LU,Old Assyrian,HS.357,imgs/HS.357.jpg,annotations/gt_HS.357.txt,True,True,101,train
+sign_crops/Ur III/TA/IM.136588_0012_TA.png,TA,Ur III,IM.136588,imgs/IM.136588.jpg,annotations/gt_IM.136588.txt,True,True,145,train
+sign_crops/Neo-Babylonian/DIŠ/BM.36735_0000_DIŠ.png,DIŠ,Neo-Babylonian,BM.36735,imgs/BM.36735.jpg,annotations/gt_BM.36735.txt,True,True,33,train
+sign_crops/Middle Babylonian/GIŠ/HS.1910_0056_GIŠ.png,GIŠ,Middle Babylonian,HS.1910,imgs/HS.1910.jpg,annotations/gt_HS.1910.txt,True,True,59,train
+sign_crops/Middle Babylonian/DIM/UM.29-13-714_0082_DIM.png,DIM,Middle Babylonian,UM.29-13-714,imgs/UM.29-13-714.jpg,annotations/gt_UM.29-13-714.txt,True,True,30,train
+sign_crops/Presargonic/_SAL.TUG₂_/NBC.2501_0287__SAL.TUG₂_.png,_SAL.TUG₂_,Presargonic,NBC.2501,imgs/NBC.2501.jpg,annotations/gt_NBC.2501.txt,True,True,193,train
+sign_crops/Neo-Assyrian/MA/AO.9073_0186_MA.png,MA,Neo-Assyrian,AO.9073,imgs/AO.9073.jpg,annotations/gt_AO.9073.txt,True,True,106,train
+sign_crops/Parthian/LAL/VAT.270_0079_LAL.png,LAL,Parthian,VAT.270,imgs/VAT.270.jpg,annotations/gt_VAT.270.txt,True,True,98,train
+sign_crops/Neo-Babylonian/DIŠ/BM.47310_0002_DIŠ.png,DIŠ,Neo-Babylonian,BM.47310,imgs/BM.47310.jpg,annotations/gt_BM.47310.txt,True,True,33,train
+sign_crops/Ur III/_EN.ZU_/HS.1238_0061__EN.ZU_.png,_EN.ZU_,Ur III,HS.1238,imgs/HS.1238.jpg,annotations/gt_HS.1238.txt,True,True,177,train
+sign_crops/Parthian/UD/BM.39310_0003_UD.png,UD,Parthian,BM.39310,imgs/BM.39310.jpg,annotations/gt_BM.39310.txt,True,True,159,train
+sign_crops/Middle Assyrian/IGI/VAT.9416_1657_IGI.png,IGI,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,76,train
+sign_crops/Neo-Babylonian/UD/YBC.9120_0645_UD.png,UD,Neo-Babylonian,YBC.9120,imgs/YBC.9120.jpg,annotations/gt_YBC.9120.txt,True,True,159,train
+sign_crops/Sargonic/BI/MLC.1243_0002_BI.png,BI,Sargonic,MLC.1243,imgs/MLC.1243.jpg,annotations/gt_MLC.1243.txt,True,True,23,train
+sign_crops/Old Babylonian/ŠE/BM.42263_0004_ŠE.png,ŠE,Old Babylonian,BM.42263,imgs/BM.42263.jpg,annotations/gt_BM.42263.txt,True,True,212,train
+sign_crops/Ur III/KI/YBC.103_0036_KI.png,KI,Ur III,YBC.103,imgs/YBC.103.jpg,annotations/gt_YBC.103.txt,True,True,89,train
+sign_crops/Neo-Babylonian/IR/BM.48190_0000_IR.png,IR,Neo-Babylonian,BM.48190,imgs/BM.48190.jpg,annotations/gt_BM.48190.txt,True,True,82,train
+sign_crops/Neo-Babylonian/LUM/BM.40216_0070_LUM.png,LUM,Neo-Babylonian,BM.40216,imgs/BM.40216.jpg,annotations/gt_BM.40216.txt,True,True,104,train
+sign_crops/Ur III/LAL/HS.1239_0077_LAL.png,LAL,Ur III,HS.1239,imgs/HS.1239.jpg,annotations/gt_HS.1239.txt,True,True,98,train
+sign_crops/Ur III/TA/HS.1051_0033_TA.png,TA,Ur III,HS.1051,imgs/HS.1051.jpg,annotations/gt_HS.1051.txt,True,True,145,train
+sign_crops/Late Babylonian/KA/BM.32656_0080_KA.png,KA,Late Babylonian,BM.32656,imgs/BM.32656.jpg,annotations/gt_BM.32656.txt,True,True,84,train
+sign_crops/Persian/A/YBC.4106_0007_A.png,A,Persian,YBC.4106,imgs/YBC.4106.jpg,annotations/gt_YBC.4106.txt,True,True,1,train
+sign_crops/Old Assyrian/KU/NBC.4017_0151_KU.png,KU,Old Assyrian,NBC.4017,imgs/NBC.4017.jpg,annotations/gt_NBC.4017.txt,True,True,92,train
+sign_crops/Middle Babylonian/BAD/MLC.2614_0281_BAD.png,BAD,Middle Babylonian,MLC.2614,imgs/MLC.2614.jpg,annotations/gt_MLC.2614.txt,True,True,19,train
+sign_crops/Neo-Assyrian/GIŠ/CBS.1470_0073_GIŠ.png,GIŠ,Neo-Assyrian,CBS.1470,imgs/CBS.1470.jpg,annotations/gt_CBS.1470.txt,True,True,59,train
+sign_crops/Neo-Babylonian/MAR/BM.35293_0021_MAR.png,MAR,Neo-Babylonian,BM.35293,imgs/BM.35293.jpg,annotations/gt_BM.35293.txt,True,True,108,train
+sign_crops/Neo-Babylonian/DIŠ/EAH.202_0105_DIŠ.png,DIŠ,Neo-Babylonian,EAH.202,imgs/EAH.202.jpg,annotations/gt_EAH.202.txt,True,True,33,train
+sign_crops/Neo-Assyrian/GAR/K.12317_0005_GAR.png,GAR,Neo-Assyrian,K.12317,imgs/K.12317.jpg,annotations/gt_K.12317.txt,True,True,51,train
+sign_crops/Neo-Assyrian/LUGAL/K.8261_0000_LUGAL.png,LUGAL,Neo-Assyrian,K.8261,imgs/K.8261.jpg,annotations/gt_K.8261.txt,True,True,102,train
+sign_crops/Ur III/KI/HS.1296_0056_KI.png,KI,Ur III,HS.1296,imgs/HS.1296.jpg,annotations/gt_HS.1296.txt,True,True,89,train
+sign_crops/Old Assyrian/U/NBC.3667_0032_U.png,U,Old Assyrian,NBC.3667,imgs/NBC.3667.jpg,annotations/gt_NBC.3667.txt,True,True,157,train
+sign_crops/Neo-Assyrian/I/BM.141781_0274_I.png,I,Neo-Assyrian,BM.141781,imgs/BM.141781.jpg,annotations/gt_BM.141781.txt,True,True,72,train
+sign_crops/Late Babylonian/MI/BM.34716_0032_MI.png,MI,Late Babylonian,BM.34716,imgs/BM.34716.jpg,annotations/gt_BM.34716.txt,True,True,115,train
+sign_crops/Old Babylonian/ZA/IM.58415_0115_ZA.png,ZA,Old Babylonian,IM.58415,imgs/IM.58415.jpg,annotations/gt_IM.58415.txt,True,True,166,train
+sign_crops/Old Assyrian/LU/HS.274_0050_LU.png,LU,Old Assyrian,HS.274,imgs/HS.274.jpg,annotations/gt_HS.274.txt,True,True,101,train
+sign_crops/Presargonic/NI/MLC.2612_0230_NI.png,NI,Presargonic,MLC.2612,imgs/MLC.2612.jpg,annotations/gt_MLC.2612.txt,True,True,124,train
+sign_crops/Ur III/ŠE/HS.1070_0002_ŠE.png,ŠE,Ur III,HS.1070,imgs/HS.1070.jpg,annotations/gt_HS.1070.txt,True,True,212,train
+sign_crops/Old Assyrian/U₂/NBC.3808_0088_U₂.png,U₂,Old Assyrian,NBC.3808,imgs/NBC.3808.jpg,annotations/gt_NBC.3808.txt,True,True,165,train
+sign_crops/Old Babylonian/KUR/IM.58712_0115_KUR.png,KUR,Old Babylonian,IM.58712,imgs/IM.58712.jpg,annotations/gt_IM.58712.txt,True,True,94,train
+sign_crops/Late Babylonian/MA/DT.184_0012_MA.png,MA,Late Babylonian,DT.184,imgs/DT.184.jpg,annotations/gt_DT.184.txt,True,True,106,train
+sign_crops/Middle Assyrian/MU/YBC.7145_0041_MU.png,MU,Middle Assyrian,YBC.7145,imgs/YBC.7145.jpg,annotations/gt_YBC.7145.txt,True,True,117,train
+sign_crops/Middle Assyrian/_A.AN_/BM.123365_0024__A.AN_.png,_A.AN_,Middle Assyrian,BM.123365,imgs/BM.123365.jpg,annotations/gt_BM.123365.txt,True,True,174,train
+sign_crops/Neo-Assyrian/TUR/K.9048_0103_TUR.png,TUR,Neo-Assyrian,K.9048,imgs/K.9048.jpg,annotations/gt_K.9048.txt,True,True,156,train
+sign_crops/Old Babylonian/BAL/YBC.5721_0035_BAL.png,BAL,Old Babylonian,YBC.5721,imgs/YBC.5721.jpg,annotations/gt_YBC.5721.txt,True,True,20,train
+sign_crops/Neo-Babylonian/DIŠ/HS.452_0484_DIŠ.png,DIŠ,Neo-Babylonian,HS.452,imgs/HS.452.jpg,annotations/gt_HS.452.txt,True,True,33,train
+sign_crops/Old Babylonian/IM/IM.58698_0017_IM.png,IM,Old Babylonian,IM.58698,imgs/IM.58698.jpg,annotations/gt_IM.58698.txt,True,True,79,train
+sign_crops/Ur III/ZIZ₂/HS.1296_0022_ZIZ₂.png,ZIZ₂,Ur III,HS.1296,imgs/HS.1296.jpg,annotations/gt_HS.1296.txt,True,True,170,train
+sign_crops/Middle Assyrian/DIM₂/VAT.9307_0321_DIM₂.png,DIM₂,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,31,train
+sign_crops/Old Babylonian/TUR/HS.2075_0219_TUR.png,TUR,Old Babylonian,HS.2075,imgs/HS.2075.jpg,annotations/gt_HS.2075.txt,True,True,156,train
+sign_crops/Old Babylonian/AN/HS.2067_0015_AN.png,AN,Old Babylonian,HS.2067,imgs/HS.2067.jpg,annotations/gt_HS.2067.txt,True,True,10,train
+sign_crops/Presargonic/BA/NBC.6875_0036_BA.png,BA,Presargonic,NBC.6875,imgs/NBC.6875.jpg,annotations/gt_NBC.6875.txt,True,True,18,train
+sign_crops/Neo-Assyrian/E₂/K.12543_0000_E₂.png,E₂,Neo-Assyrian,K.12543,imgs/K.12543.jpg,annotations/gt_K.12543.txt,True,True,45,train
+sign_crops/Middle Babylonian/IGI/IM.57961_0003_IGI.png,IGI,Middle Babylonian,IM.57961,imgs/IM.57961.jpg,annotations/gt_IM.57961.txt,True,True,76,train
+sign_crops/Old Babylonian/I/YBC.4642_0235_I.png,I,Old Babylonian,YBC.4642,imgs/YBC.4642.jpg,annotations/gt_YBC.4642.txt,True,True,72,train
+sign_crops/Persian/LU₂/UET-6.409_0001_LU₂.png,LU₂,Persian,UET-6.409,imgs/UET-6.409.jpg,annotations/gt_UET-6.409.txt,True,True,105,train
+sign_crops/Old Assyrian/ŠA/NBC.3668_0036_ŠA.png,ŠA,Old Assyrian,NBC.3668,imgs/NBC.3668.jpg,annotations/gt_NBC.3668.txt,True,True,209,train
+sign_crops/Late Babylonian/A/BM.34731_0051_A.png,A,Late Babylonian,BM.34731,imgs/BM.34731.jpg,annotations/gt_BM.34731.txt,True,True,1,train
+sign_crops/Parthian/UŠ/BM.41483_0121_UŠ.png,UŠ,Parthian,BM.41483,imgs/BM.41483.jpg,annotations/gt_BM.41483.txt,True,True,164,train
+sign_crops/Old Assyrian/AŠ₂/HS.439_0019_AŠ₂.png,AŠ₂,Old Assyrian,HS.439,imgs/HS.439.jpg,annotations/gt_HS.439.txt,True,True,16,train
+sign_crops/Old Assyrian/NA/NBC.3682_0027_NA.png,,Old Assyrian,NBC.3682,imgs/NBC.3682.jpg,annotations/gt_NBC.3682.txt,True,True,120,train
+sign_crops/Presargonic/GABA/MLC.2612_0046_GABA.png,GABA,Presargonic,MLC.2612,imgs/MLC.2612.jpg,annotations/gt_MLC.2612.txt,True,True,47,train
+sign_crops/Neo-Assyrian/IA₂/K.2638_0088_IA₂.png,IA₂,Neo-Assyrian,K.2638,imgs/K.2638.jpg,annotations/gt_K.2638.txt,True,True,73,train
+sign_crops/Neo-Babylonian/LA/K.128_0278_LA.png,LA,Neo-Babylonian,K.128,imgs/K.128.jpg,annotations/gt_K.128.txt,True,True,96,train
+sign_crops/Ur III/NA/HS.1200_0004_NA.png,,Ur III,HS.1200,imgs/HS.1200.jpg,annotations/gt_HS.1200.txt,True,True,120,train
+sign_crops/Neo-Babylonian/LA/BM.38760_0002_LA.png,LA,Neo-Babylonian,BM.38760,imgs/BM.38760.jpg,annotations/gt_BM.38760.txt,True,True,96,train
+sign_crops/Old Babylonian/UD/HS.2086_0124_UD.png,UD,Old Babylonian,HS.2086,imgs/HS.2086.jpg,annotations/gt_HS.2086.txt,True,True,159,train
+sign_crops/Ur III/TUG₂/HS.1230_0041_TUG₂.png,TUG₂,Ur III,HS.1230,imgs/HS.1230.jpg,annotations/gt_HS.1230.txt,True,True,153,train
+sign_crops/Old Babylonian/6(DIŠ)/HS.2067_0047_6(DIŠ).png,6(DIŠ),Old Babylonian,HS.2067,imgs/HS.2067.jpg,annotations/gt_HS.2067.txt,True,True,0,train
+sign_crops/Sargonic/GIŠ/YBC.8577_0002_GIŠ.png,GIŠ,Sargonic,YBC.8577,imgs/YBC.8577.jpg,annotations/gt_YBC.8577.txt,True,True,59,train
+sign_crops/Late Babylonian/HI/BM.33535_0039_HI.png,HI,Late Babylonian,BM.33535,imgs/BM.33535.jpg,annotations/gt_BM.33535.txt,True,True,69,train
+sign_crops/Late Babylonian/GAL/BM.34029_0006_GAL.png,GAL,Late Babylonian,BM.34029,imgs/BM.34029.jpg,annotations/gt_BM.34029.txt,True,True,48,train
+sign_crops/Presargonic/SAL/VAT.4859_0064_SAL.png,SAL,Presargonic,VAT.4859,imgs/VAT.4859.jpg,annotations/gt_VAT.4859.txt,True,True,136,train
+sign_crops/Hellenistic/RU/NCBT.1961_0271_RU.png,RU,Hellenistic,NCBT.1961,imgs/NCBT.1961.jpg,annotations/gt_NCBT.1961.txt,True,True,133,train
+sign_crops/Old Babylonian/IGI/NBC.7349_0179_IGI.png,IGI,Old Babylonian,NBC.7349,imgs/NBC.7349.jpg,annotations/gt_NBC.7349.txt,True,True,76,train
+sign_crops/Middle Babylonian/PI/HS.1893_0126_PI.png,PI,Middle Babylonian,HS.1893,imgs/HS.1893.jpg,annotations/gt_HS.1893.txt,True,True,130,train
+sign_crops/Middle Babylonian/ŠA₆/UM.29-15-399_0223_ŠA₆.png,ŠA₆,Middle Babylonian,UM.29-15-399,imgs/UM.29-15-399.jpg,annotations/gt_UM.29-15-399.txt,True,True,211,train
+sign_crops/Old Babylonian/SI/IM.58392_0038_SI.png,SI,Old Babylonian,IM.58392,imgs/IM.58392.jpg,annotations/gt_IM.58392.txt,True,True,138,train
+sign_crops/Middle Assyrian/BI/VAT.8875_0592_BI.png,BI,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,23,train
+sign_crops/Neo-Babylonian/AŠ/HS.526_0002_AŠ.png,AŠ,Neo-Babylonian,HS.526,imgs/HS.526.jpg,annotations/gt_HS.526.txt,True,True,14,train
+sign_crops/Middle Babylonian/NA/HS.1905_0151_NA.png,,Middle Babylonian,HS.1905,imgs/HS.1905.jpg,annotations/gt_HS.1905.txt,True,True,120,train
+sign_crops/Middle Babylonian/KU₃/BM.120960_0023_KU₃.png,KU₃,Middle Babylonian,BM.120960,imgs/BM.120960.jpg,annotations/gt_BM.120960.txt,True,True,95,train
+sign_crops/Neo-Assyrian/TI/K.8289_0001_TI.png,TI,Neo-Assyrian,K.8289,imgs/K.8289.jpg,annotations/gt_K.8289.txt,True,True,150,train
+sign_crops/Neo-Babylonian/_UD×(U.U.U)_/MLC.1765_0000__UD×(U.U.U)_.png,_UD×(U.U.U)_,Neo-Babylonian,MLC.1765,imgs/MLC.1765.jpg,annotations/gt_MLC.1765.txt,True,True,202,train
+sign_crops/Middle Assyrian/AN/VAT.9307_0361_AN.png,AN,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,10,train
+sign_crops/Fara/ŠE/NBC.5791_0023_ŠE.png,ŠE,Fara,NBC.5791,imgs/NBC.5791.jpg,annotations/gt_NBC.5791.txt,True,True,212,train
+sign_crops/Middle Babylonian/BI/MLC.2614_0418_BI.png,BI,Middle Babylonian,MLC.2614,imgs/MLC.2614.jpg,annotations/gt_MLC.2614.txt,True,True,23,train
+sign_crops/Hellenistic/GIŠ/BM.34703_0160_GIŠ.png,GIŠ,Hellenistic,BM.34703,imgs/BM.34703.jpg,annotations/gt_BM.34703.txt,True,True,59,train
+sign_crops/Middle Assyrian/E/VAT.8875_0009_E.png,E,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,39,train
+sign_crops/Hellenistic/ŠU₂/BM.34703_0029_ŠU₂.png,ŠU₂,Hellenistic,BM.34703,imgs/BM.34703.jpg,annotations/gt_BM.34703.txt,True,True,217,train
+sign_crops/Neo-Assyrian/_U.U.U_/K.7114_0184__U.U.U_.png,_U.U.U_,Neo-Assyrian,K.7114,imgs/K.7114.jpg,annotations/gt_K.7114.txt,True,True,199,train
+sign_crops/Old Babylonian/AN/YBC.5365_0068_AN.png,AN,Old Babylonian,YBC.5365,imgs/YBC.5365.jpg,annotations/gt_YBC.5365.txt,True,True,10,train
+sign_crops/Ur III/EŠ₂/HS.1070_0012_EŠ₂.png,EŠ₂,Ur III,HS.1070,imgs/HS.1070.jpg,annotations/gt_HS.1070.txt,True,True,44,train
+sign_crops/Late Babylonian/AŠ/BM.33535_0133_AŠ.png,AŠ,Late Babylonian,BM.33535,imgs/BM.33535.jpg,annotations/gt_BM.33535.txt,True,True,14,train
+sign_crops/Hellenistic/E₂/NCBT.2306_0097_E₂.png,E₂,Hellenistic,NCBT.2306,imgs/NCBT.2306.jpg,annotations/gt_NCBT.2306.txt,True,True,45,train
+sign_crops/Middle Babylonian/LA/HS.1893_0264_LA.png,LA,Middle Babylonian,HS.1893,imgs/HS.1893.jpg,annotations/gt_HS.1893.txt,True,True,96,train
+sign_crops/Parthian/GAR/BM.41780_0044_GAR.png,GAR,Parthian,BM.41780,imgs/BM.41780.jpg,annotations/gt_BM.41780.txt,True,True,51,train
+sign_crops/Ur III/BA/YBC.4_0005_BA.png,BA,Ur III,YBC.4,imgs/YBC.4.jpg,annotations/gt_YBC.4.txt,True,True,18,train
+sign_crops/Middle Babylonian/_IGI.DIB_/HS.1893_0098__IGI.DIB_.png,_IGI.DIB_,Middle Babylonian,HS.1893,imgs/HS.1893.jpg,annotations/gt_HS.1893.txt,True,True,184,train
+sign_crops/Middle Babylonian/ZAG/MLC.2614_0011_ZAG.png,ZAG,Middle Babylonian,MLC.2614,imgs/MLC.2614.jpg,annotations/gt_MLC.2614.txt,True,True,167,train
+sign_crops/Hellenistic/NU/BM.45641_0157_NU.png,NU,Hellenistic,BM.45641,imgs/BM.45641.jpg,annotations/gt_BM.45641.txt,True,True,126,train
+sign_crops/Ur III/A₂/HS.1354_0002_A₂.png,A₂,Ur III,HS.1354,imgs/HS.1354.jpg,annotations/gt_HS.1354.txt,True,True,17,train
+sign_crops/Parthian/UD/BM.41780_0055_UD.png,UD,Parthian,BM.41780,imgs/BM.41780.jpg,annotations/gt_BM.41780.txt,True,True,159,train
+sign_crops/Neo-Assyrian/ZE₂/K.10098_0002_ZE₂.png,ZE₂,Neo-Assyrian,K.10098,imgs/K.10098.jpg,annotations/gt_K.10098.txt,True,True,168,train
+sign_crops/Neo-Assyrian/BAR/K.12296_0004_BAR.png,BAR,Neo-Assyrian,K.12296,imgs/K.12296.jpg,annotations/gt_K.12296.txt,True,True,21,train
+sign_crops/Neo-Babylonian/A/HS.445_0308_A.png,A,Neo-Babylonian,HS.445,imgs/HS.445.jpg,annotations/gt_HS.445.txt,True,True,1,train
+sign_crops/Neo-Babylonian/MEŠ/HS.445_0058_MEŠ.png,MEŠ,Neo-Babylonian,HS.445,imgs/HS.445.jpg,annotations/gt_HS.445.txt,True,True,114,train
+sign_crops/Ur III/DA/HS.1189_0033_DA.png,DA,Ur III,HS.1189,imgs/HS.1189.jpg,annotations/gt_HS.1189.txt,True,True,25,train
+sign_crops/Ur III/KI/U.16073_0007_KI.png,KI,Ur III,U.16073,imgs/U.16073.jpg,annotations/gt_U.16073.txt,True,True,89,train
+sign_crops/Ur III/_ŠEŠ.KI_/MLC.27_0010__ŠEŠ.KI_.png,_ŠEŠ.KI_,Ur III,MLC.27,imgs/MLC.27.jpg,annotations/gt_MLC.27.txt,True,True,204,train
+sign_crops/Old Babylonian/IGI/YBC.5315_0047_IGI.png,IGI,Old Babylonian,YBC.5315,imgs/YBC.5315.jpg,annotations/gt_YBC.5315.txt,True,True,76,train
+sign_crops/Old Babylonian/ME/HS.2177_0011_ME.png,ME,Old Babylonian,HS.2177,imgs/HS.2177.jpg,annotations/gt_HS.2177.txt,True,True,112,train
+sign_crops/Neo-Assyrian/BI/Sm.2015_0000_BI.png,BI,Neo-Assyrian,Sm.2015,imgs/Sm.2015.jpg,annotations/gt_Sm.2015.txt,True,True,23,train
+sign_crops/Late Babylonian/U₂/BM.33016_0024_U₂.png,U₂,Late Babylonian,BM.33016,imgs/BM.33016.jpg,annotations/gt_BM.33016.txt,True,True,165,train
+sign_crops/Ur III/BA/BM.130530_0009_BA.png,BA,Ur III,BM.130530,imgs/BM.130530.jpg,annotations/gt_BM.130530.txt,True,True,18,train
+sign_crops/Old Babylonian/BI/HS.2177_0339_BI.png,BI,Old Babylonian,HS.2177,imgs/HS.2177.jpg,annotations/gt_HS.2177.txt,True,True,23,train
+sign_crops/Old Babylonian/A/HS.2086_0129_A.png,A,Old Babylonian,HS.2086,imgs/HS.2086.jpg,annotations/gt_HS.2086.txt,True,True,1,train
+sign_crops/Old Assyrian/NI/NBC.4017_0024_NI.png,NI,Old Assyrian,NBC.4017,imgs/NBC.4017.jpg,annotations/gt_NBC.4017.txt,True,True,124,train
+sign_crops/Old Babylonian/LU/CBS.1208_0359_LU.png,LU,Old Babylonian,CBS.1208,imgs/CBS.1208.jpg,annotations/gt_CBS.1208.txt,True,True,101,train
+"sign_crops/Neo-Assyrian/NU/1889,0426.40_0000_NU.png",NU,Neo-Assyrian,"1889,0426.40","imgs/1889,0426.40.jpg","annotations/gt_1889,0426.40.txt",True,True,126,train
+sign_crops/Middle Assyrian/MA/VAT.8875_1624_MA.png,MA,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,106,train
+sign_crops/Fara/AN/VAT.12626_0018_AN.png,AN,Fara,VAT.12626,imgs/VAT.12626.jpg,annotations/gt_VAT.12626.txt,True,True,10,train
+sign_crops/Old Assyrian/RI/NBC.1744_0013_RI.png,RI,Old Assyrian,NBC.1744,imgs/NBC.1744.jpg,annotations/gt_NBC.1744.txt,True,True,132,train
+sign_crops/Parthian/KUR/BM.35113_0004_KUR.png,KUR,Parthian,BM.35113,imgs/BM.35113.jpg,annotations/gt_BM.35113.txt,True,True,94,train
+sign_crops/Neo-Babylonian/DIŠ/YBC.4024_0227_DIŠ.png,DIŠ,Neo-Babylonian,YBC.4024,imgs/YBC.4024.jpg,annotations/gt_YBC.4024.txt,True,True,33,train
+sign_crops/Ur III/BA/HS.1089_0017_BA.png,BA,Ur III,HS.1089,imgs/HS.1089.jpg,annotations/gt_HS.1089.txt,True,True,18,train
+sign_crops/Middle Assyrian/UD/VAT.9416_1395_UD.png,UD,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,159,train
+sign_crops/Old Babylonian/DIŠ/YBC.4196_0038_DIŠ.png,DIŠ,Old Babylonian,YBC.4196,imgs/YBC.4196.jpg,annotations/gt_YBC.4196.txt,True,True,33,train
+sign_crops/Persian/DIŠ/YBC.3836_0180_DIŠ.png,DIŠ,Persian,YBC.3836,imgs/YBC.3836.jpg,annotations/gt_YBC.3836.txt,True,True,33,train
+sign_crops/Persian/DIN/BM.30980_0177_DIN.png,DIN,Persian,BM.30980,imgs/BM.30980.jpg,annotations/gt_BM.30980.txt,True,True,32,train
+sign_crops/Old Assyrian/ZU/NBC.4016_0058_ZU.png,ZU,Old Assyrian,NBC.4016,imgs/NBC.4016.jpg,annotations/gt_NBC.4016.txt,True,True,171,train
+sign_crops/Middle Babylonian/AŠ@z/UM.29-15-399_0138_AŠ@z.png,AŠ@z,Middle Babylonian,UM.29-15-399,imgs/UM.29-15-399.jpg,annotations/gt_UM.29-15-399.txt,True,True,15,train
+sign_crops/Neo-Assyrian/ŠU₂/K.6470_0002_ŠU₂.png,ŠU₂,Neo-Assyrian,K.6470,imgs/K.6470.jpg,annotations/gt_K.6470.txt,True,True,217,train
+sign_crops/Middle Babylonian/ŠA/HS.1889_0088_ŠA.png,ŠA,Middle Babylonian,HS.1889,imgs/HS.1889.jpg,annotations/gt_HS.1889.txt,True,True,209,train
+sign_crops/Parthian/NU/BM.32486_0003_NU.png,NU,Parthian,BM.32486,imgs/BM.32486.jpg,annotations/gt_BM.32486.txt,True,True,126,train
+sign_crops/Old Babylonian/IGI/YBC.4337_0075_IGI.png,IGI,Old Babylonian,YBC.4337,imgs/YBC.4337.jpg,annotations/gt_YBC.4337.txt,True,True,76,train
+sign_crops/Middle Babylonian/BU/HS.1889_0060_BU.png,BU,Middle Babylonian,HS.1889,imgs/HS.1889.jpg,annotations/gt_HS.1889.txt,True,True,24,train
+sign_crops/Middle Assyrian/A/BM.122625_0143_A.png,A,Middle Assyrian,BM.122625,imgs/BM.122625.jpg,annotations/gt_BM.122625.txt,True,True,1,train
+sign_crops/Middle Assyrian/_HI×AŠ₂_/VAT.8875_1172__HI×AŠ₂_.png,_HI×AŠ₂_,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,180,train
+sign_crops/Middle Babylonian/AN/BM.120960_0369_AN.png,AN,Middle Babylonian,BM.120960,imgs/BM.120960.jpg,annotations/gt_BM.120960.txt,True,True,10,train
+sign_crops/Neo-Babylonian/MU/YBC.7483_0003_MU.png,MU,Neo-Babylonian,YBC.7483,imgs/YBC.7483.jpg,annotations/gt_YBC.7483.txt,True,True,117,train
+sign_crops/Middle Babylonian/AD/HS.1885_0441_AD.png,AD,Middle Babylonian,HS.1885,imgs/HS.1885.jpg,annotations/gt_HS.1885.txt,True,True,5,train
+sign_crops/Neo-Babylonian/NU/K.128_0329_NU.png,NU,Neo-Babylonian,K.128,imgs/K.128.jpg,annotations/gt_K.128.txt,True,True,126,train
+sign_crops/Neo-Assyrian/SI/Sm.986_0020_SI.png,SI,Neo-Assyrian,Sm.986,imgs/Sm.986.jpg,annotations/gt_Sm.986.txt,True,True,138,train
+sign_crops/Neo-Babylonian/MI/Sm.1707_0002_MI.png,MI,Neo-Babylonian,Sm.1707,imgs/Sm.1707.jpg,annotations/gt_Sm.1707.txt,True,True,115,train
+sign_crops/Neo-Assyrian/KI/K.13731_0026_KI.png,KI,Neo-Assyrian,K.13731,imgs/K.13731.jpg,annotations/gt_K.13731.txt,True,True,89,train
+sign_crops/Persian/KAK/YBC.3872_0065_KAK.png,KAK,Persian,YBC.3872,imgs/YBC.3872.jpg,annotations/gt_YBC.3872.txt,True,True,86,train
+sign_crops/Middle Babylonian/_GUD×KUR_/HS.1911_0499__GUD×KUR_.png,_GUD×KUR_,Middle Babylonian,HS.1911,imgs/HS.1911.jpg,annotations/gt_HS.1911.txt,True,True,179,train
+sign_crops/Neo-Assyrian/IGI/K.17677_0003_IGI.png,IGI,Neo-Assyrian,K.17677,imgs/K.17677.jpg,annotations/gt_K.17677.txt,True,True,76,train
+sign_crops/Ur III/A/HS.1139_0002_A.png,A,Ur III,HS.1139,imgs/HS.1139.jpg,annotations/gt_HS.1139.txt,True,True,1,train
+sign_crops/Middle Assyrian/KU₃/VAT.8875_0144_KU₃.png,KU₃,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,95,train
+sign_crops/Late Babylonian/LAGAB/YBC.3537_0079_LAGAB.png,LAGAB,Late Babylonian,YBC.3537,imgs/YBC.3537.jpg,annotations/gt_YBC.3537.txt,True,True,97,train
+sign_crops/Middle Assyrian/MA/K.205_0086_MA.png,MA,Middle Assyrian,K.205,imgs/K.205.jpg,annotations/gt_K.205.txt,True,True,106,train
+sign_crops/Old Babylonian/NA/YBC.5711_0060_NA.png,,Old Babylonian,YBC.5711,imgs/YBC.5711.jpg,annotations/gt_YBC.5711.txt,True,True,120,train
+sign_crops/Hellenistic/RU/MLC.1881_0223_RU.png,RU,Hellenistic,MLC.1881,imgs/MLC.1881.jpg,annotations/gt_MLC.1881.txt,True,True,133,train
+sign_crops/Middle Assyrian/ŠA₃/Rm-II.101_0088_ŠA₃.png,ŠA₃,Middle Assyrian,Rm-II.101,imgs/Rm-II.101.jpg,annotations/gt_Rm-II.101.txt,True,True,210,train
+sign_crops/Parthian/GAR/BM.33010_0029_GAR.png,GAR,Parthian,BM.33010,imgs/BM.33010.jpg,annotations/gt_BM.33010.txt,True,True,51,train
+sign_crops/Old Babylonian/AB/YBC.5750_0013_AB.png,AB,Old Babylonian,YBC.5750,imgs/YBC.5750.jpg,annotations/gt_YBC.5750.txt,True,True,2,train
+sign_crops/Neo-Assyrian/HI/K.6393_0086_HI.png,HI,Neo-Assyrian,K.6393,imgs/K.6393.jpg,annotations/gt_K.6393.txt,True,True,69,train
+sign_crops/Old Assyrian/MA/NBC.1733_0011_MA.png,MA,Old Assyrian,NBC.1733,imgs/NBC.1733.jpg,annotations/gt_NBC.1733.txt,True,True,106,train
+sign_crops/Ur III/u/HS.1301_0021_u.png,u,Ur III,HS.1301,imgs/HS.1301.jpg,annotations/gt_HS.1301.txt,True,True,208,train
+sign_crops/Sargonic/NI/NBC.5802_0066_NI.png,NI,Sargonic,NBC.5802,imgs/NBC.5802.jpg,annotations/gt_NBC.5802.txt,True,True,124,train
+sign_crops/Old Babylonian/ŠA/HS.2177_0171_ŠA.png,ŠA,Old Babylonian,HS.2177,imgs/HS.2177.jpg,annotations/gt_HS.2177.txt,True,True,209,train
+sign_crops/Old Babylonian/DUN₃@g/YBC.5687_0055_DUN₃@g.png,DUN₃@g,Old Babylonian,YBC.5687,imgs/YBC.5687.jpg,annotations/gt_YBC.5687.txt,True,True,38,train
+sign_crops/Middle Assyrian/MA/BM.121034_0257_MA.png,MA,Middle Assyrian,BM.121034,imgs/BM.121034.jpg,annotations/gt_BM.121034.txt,True,True,106,train
+sign_crops/Middle Assyrian/RI/VAT.9307_1022_RI.png,RI,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,132,train
+sign_crops/Middle Assyrian/IN/VAT.8875_1351_IN.png,IN,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,81,train
+sign_crops/Old Babylonian/I/YBC.5687_0145_I.png,I,Old Babylonian,YBC.5687,imgs/YBC.5687.jpg,annotations/gt_YBC.5687.txt,True,True,72,train
+sign_crops/Neo-Babylonian/BI/BM.48589_0000_BI.png,BI,Neo-Babylonian,BM.48589,imgs/BM.48589.jpg,annotations/gt_BM.48589.txt,True,True,23,train
+sign_crops/Persian/A/YBC.4093_0183_A.png,A,Persian,YBC.4093,imgs/YBC.4093.jpg,annotations/gt_YBC.4093.txt,True,True,1,train
+sign_crops/Presargonic/MA/NBC.2501_0413_MA.png,MA,Presargonic,NBC.2501,imgs/NBC.2501.jpg,annotations/gt_NBC.2501.txt,True,True,106,train
+sign_crops/Middle Assyrian/MIN/VAT.9716_0217_MIN.png,MIN,Middle Assyrian,VAT.9716,imgs/VAT.9716.jpg,annotations/gt_VAT.9716.txt,True,True,116,train
+sign_crops/Neo-Babylonian/AK/NBC.6176_0027_AK.png,AK,Neo-Babylonian,NBC.6176,imgs/NBC.6176.jpg,annotations/gt_NBC.6176.txt,True,True,6,train
+sign_crops/Middle Babylonian/E/HS.1887_0016_E.png,E,Middle Babylonian,HS.1887,imgs/HS.1887.jpg,annotations/gt_HS.1887.txt,True,True,39,train
+sign_crops/Ur III/_SAL.TUG₂_/MLC.27_0024__SAL.TUG₂_.png,_SAL.TUG₂_,Ur III,MLC.27,imgs/MLC.27.jpg,annotations/gt_MLC.27.txt,True,True,193,train
+sign_crops/Old Babylonian/EN/IM.58488_0012_EN.png,EN,Old Babylonian,IM.58488,imgs/IM.58488.jpg,annotations/gt_IM.58488.txt,True,True,41,train
+sign_crops/Neo-Assyrian/ŠEŠ/Sm.313_0000_ŠEŠ.png,ŠEŠ,Neo-Assyrian,Sm.313,imgs/Sm.313.jpg,annotations/gt_Sm.313.txt,True,True,213,train
+sign_crops/Late Babylonian/GU/BM.34643_0172_GU.png,GU,Late Babylonian,BM.34643,imgs/BM.34643.jpg,annotations/gt_BM.34643.txt,True,True,61,train
+sign_crops/Neo-Assyrian/NA/K.7641_0004_NA.png,,Neo-Assyrian,K.7641,imgs/K.7641.jpg,annotations/gt_K.7641.txt,True,True,120,train
+sign_crops/Neo-Assyrian/MU/K.127_0125_MU.png,MU,Neo-Assyrian,K.127,imgs/K.127.jpg,annotations/gt_K.127.txt,True,True,117,train
+sign_crops/Old Babylonian/MA₂/YBC.5517_0023_MA₂.png,MA₂,Old Babylonian,YBC.5517,imgs/YBC.5517.jpg,annotations/gt_YBC.5517.txt,True,True,111,train
+sign_crops/Ur III/RA/YBC.3_0016_RA.png,RA,Ur III,YBC.3,imgs/YBC.3.jpg,annotations/gt_YBC.3.txt,True,True,131,train
+sign_crops/Middle Assyrian/_A.LAGAB×HAL_/BM.128032_0037__A.LAGAB×HAL_.png,_A.LAGAB×HAL_,Middle Assyrian,BM.128032,imgs/BM.128032.jpg,annotations/gt_BM.128032.txt,True,True,175,train
+sign_crops/Old Babylonian/KA/IM.58654_0175_KA.png,KA,Old Babylonian,IM.58654,imgs/IM.58654.jpg,annotations/gt_IM.58654.txt,True,True,84,train
+sign_crops/Middle Assyrian/I/VAT.9304_0254_I.png,I,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,72,train
+sign_crops/Old Babylonian/ŠU/YBC.5714_0105_ŠU.png,ŠU,Old Babylonian,YBC.5714,imgs/YBC.5714.jpg,annotations/gt_YBC.5714.txt,True,True,216,train
+sign_crops/Old Assyrian/PI/HS.297_0020_PI.png,PI,Old Assyrian,HS.297,imgs/HS.297.jpg,annotations/gt_HS.297.txt,True,True,130,train
+sign_crops/Fara/GURUŠ/VAT.12631_0003_GURUŠ.png,GURUŠ,Fara,VAT.12631,imgs/VAT.12631.jpg,annotations/gt_VAT.12631.txt,True,True,65,train
+sign_crops/Old Babylonian/IB/YBC.5910_0017_IB.png,IB,Old Babylonian,YBC.5910,imgs/YBC.5910.jpg,annotations/gt_YBC.5910.txt,True,True,74,train
+sign_crops/Late Babylonian/AN/BM.32656_0540_AN.png,AN,Late Babylonian,BM.32656,imgs/BM.32656.jpg,annotations/gt_BM.32656.txt,True,True,10,train
+sign_crops/Neo-Babylonian/_LAGAB.LAGAB_/CBS.1203_0073__LAGAB.LAGAB_.png,_LAGAB.LAGAB_,Neo-Babylonian,CBS.1203,imgs/CBS.1203.jpg,annotations/gt_CBS.1203.txt,True,True,189,train
+sign_crops/Persian/KU/YBC.3865_0004_KU.png,KU,Persian,YBC.3865,imgs/YBC.3865.jpg,annotations/gt_YBC.3865.txt,True,True,92,train
+sign_crops/Hellenistic/MEŠ/NCBT.2306_0299_MEŠ.png,MEŠ,Hellenistic,NCBT.2306,imgs/NCBT.2306.jpg,annotations/gt_NCBT.2306.txt,True,True,114,train
+sign_crops/Fara/AN/VAT.12745_0064_AN.png,AN,Fara,VAT.12745,imgs/VAT.12745.jpg,annotations/gt_VAT.12745.txt,True,True,10,train
+sign_crops/Middle Assyrian/IGI/VAT.9308_0115_IGI.png,IGI,Middle Assyrian,VAT.9308,imgs/VAT.9308.jpg,annotations/gt_VAT.9308.txt,True,True,76,train
+sign_crops/Old Babylonian/AN/HS.2074_0173_AN.png,AN,Old Babylonian,HS.2074,imgs/HS.2074.jpg,annotations/gt_HS.2074.txt,True,True,10,train
+sign_crops/Old Babylonian/ŠA/U.30489_0010_ŠA.png,ŠA,Old Babylonian,U.30489,imgs/U.30489.jpg,annotations/gt_U.30489.txt,True,True,209,train
+sign_crops/Old Babylonian/ŠA/YBC.4598_0089_ŠA.png,ŠA,Old Babylonian,YBC.4598,imgs/YBC.4598.jpg,annotations/gt_YBC.4598.txt,True,True,209,train
+sign_crops/Old Babylonian/NI/YBC.5750_0037_NI.png,NI,Old Babylonian,YBC.5750,imgs/YBC.5750.jpg,annotations/gt_YBC.5750.txt,True,True,124,train
+sign_crops/Neo-Assyrian/NA/Sm.730_0003_NA.png,,Neo-Assyrian,Sm.730,imgs/Sm.730.jpg,annotations/gt_Sm.730.txt,True,True,120,train
+sign_crops/Neo-Babylonian/A/HS.571_0070_A.png,A,Neo-Babylonian,HS.571,imgs/HS.571.jpg,annotations/gt_HS.571.txt,True,True,1,train
+sign_crops/Old Babylonian/I/BM.40955_0000_I.png,I,Old Babylonian,BM.40955,imgs/BM.40955.jpg,annotations/gt_BM.40955.txt,True,True,72,train
+sign_crops/Parthian/MA/BM.41483_0081_MA.png,MA,Parthian,BM.41483,imgs/BM.41483.jpg,annotations/gt_BM.41483.txt,True,True,106,train
+sign_crops/Old Assyrian/A/HS.444_0052_A.png,A,Old Assyrian,HS.444,imgs/HS.444.jpg,annotations/gt_HS.444.txt,True,True,1,train
+sign_crops/Old Babylonian/BI/IM.58533_0094_BI.png,BI,Old Babylonian,IM.58533,imgs/IM.58533.jpg,annotations/gt_IM.58533.txt,True,True,23,train
+sign_crops/Middle Babylonian/IG/CBS.10944_0034_IG.png,IG,Middle Babylonian,CBS.10944,imgs/CBS.10944.jpg,annotations/gt_CBS.10944.txt,True,True,75,train
+sign_crops/Middle Assyrian/TU/VAT.8875_1361_TU.png,TU,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,152,train
+sign_crops/Middle Assyrian/IGI/BM.123367_0059_IGI.png,IGI,Middle Assyrian,BM.123367,imgs/BM.123367.jpg,annotations/gt_BM.123367.txt,True,True,76,train
+sign_crops/Neo-Babylonian/LU/CBS.1203_0188_LU.png,LU,Neo-Babylonian,CBS.1203,imgs/CBS.1203.jpg,annotations/gt_CBS.1203.txt,True,True,101,train
+sign_crops/Old Babylonian/_NINDA₂×NE_/IM.58533_0131__NINDA₂×NE_.png,_NINDA₂×NE_,Old Babylonian,IM.58533,imgs/IM.58533.jpg,annotations/gt_IM.58533.txt,True,True,190,train
+sign_crops/Middle Assyrian/ŠU₂/BM.121034_0096_ŠU₂.png,ŠU₂,Middle Assyrian,BM.121034,imgs/BM.121034.jpg,annotations/gt_BM.121034.txt,True,True,217,train
+sign_crops/Old Assyrian/RI/NBC.1750_0034_RI.png,RI,Old Assyrian,NBC.1750,imgs/NBC.1750.jpg,annotations/gt_NBC.1750.txt,True,True,132,train
+sign_crops/Middle Assyrian/TUR/VAT.8875_1504_TUR.png,TUR,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,156,train
+sign_crops/Middle Babylonian/DU/HS.1895_0054_DU.png,DU,Middle Babylonian,HS.1895,imgs/HS.1895.jpg,annotations/gt_HS.1895.txt,True,True,34,train
+sign_crops/Neo-Babylonian/GAR/YBC.6870_0144_GAR.png,GAR,Neo-Babylonian,YBC.6870,imgs/YBC.6870.jpg,annotations/gt_YBC.6870.txt,True,True,51,train
+sign_crops/Hellenistic/A/MLC.2130_0325_A.png,A,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,1,train
+sign_crops/Ur III/NE/HS.1205_0019_NE.png,NE,Ur III,HS.1205,imgs/HS.1205.jpg,annotations/gt_HS.1205.txt,True,True,123,train
+sign_crops/Neo-Babylonian/GAR/BM.37329_0004_GAR.png,GAR,Neo-Babylonian,BM.37329,imgs/BM.37329.jpg,annotations/gt_BM.37329.txt,True,True,51,train
+sign_crops/Ur III/TUG₂/HS.1242_0095_TUG₂.png,TUG₂,Ur III,HS.1242,imgs/HS.1242.jpg,annotations/gt_HS.1242.txt,True,True,153,train
+sign_crops/Neo-Babylonian/DIŠ/BM.30895_0005_DIŠ.png,DIŠ,Neo-Babylonian,BM.30895,imgs/BM.30895.jpg,annotations/gt_BM.30895.txt,True,True,33,train
+sign_crops/Old Babylonian/BI/HS.2086_0105_BI.png,BI,Old Babylonian,HS.2086,imgs/HS.2086.jpg,annotations/gt_HS.2086.txt,True,True,23,train
+sign_crops/Hellenistic/AN/BM.34035_0565_AN.png,AN,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,10,train
+sign_crops/Old Babylonian/LA/YBC.5748_0058_LA.png,LA,Old Babylonian,YBC.5748,imgs/YBC.5748.jpg,annotations/gt_YBC.5748.txt,True,True,96,train
+sign_crops/Neo-Babylonian/A/NCBT.285_0002_A.png,A,Neo-Babylonian,NCBT.285,imgs/NCBT.285.jpg,annotations/gt_NCBT.285.txt,True,True,1,train
+sign_crops/Persian/GIŠ/YBC.4093_0108_GIŠ.png,GIŠ,Persian,YBC.4093,imgs/YBC.4093.jpg,annotations/gt_YBC.4093.txt,True,True,59,train
+"sign_crops/Neo-Assyrian/PAP/1881,0204.337_0004_PAP.png",PAP,Neo-Assyrian,"1881,0204.337","imgs/1881,0204.337.jpg","annotations/gt_1881,0204.337.txt",True,True,129,train
+sign_crops/Middle Assyrian/_HI×AŠ₂_/VAT.9716_0170__HI×AŠ₂_.png,_HI×AŠ₂_,Middle Assyrian,VAT.9716,imgs/VAT.9716.jpg,annotations/gt_VAT.9716.txt,True,True,180,train
+sign_crops/Fara/SAG/HS.825_0032_SAG.png,SAG,Fara,HS.825,imgs/HS.825.jpg,annotations/gt_HS.825.txt,True,True,135,train
+sign_crops/Parthian/GAR/BM.33009_0157_GAR.png,GAR,Parthian,BM.33009,imgs/BM.33009.jpg,annotations/gt_BM.33009.txt,True,True,51,train
+sign_crops/Neo-Babylonian/IGI/YBC.4110_0048_IGI.png,IGI,Neo-Babylonian,YBC.4110,imgs/YBC.4110.jpg,annotations/gt_YBC.4110.txt,True,True,76,train
+sign_crops/Old Babylonian/TUM/HS.1342_0121_TUM.png,TUM,Old Babylonian,HS.1342,imgs/HS.1342.jpg,annotations/gt_HS.1342.txt,True,True,155,train
+sign_crops/Neo-Assyrian/ZA/K.4003_0073_ZA.png,ZA,Neo-Assyrian,K.4003,imgs/K.4003.jpg,annotations/gt_K.4003.txt,True,True,166,train
+sign_crops/Middle Babylonian/DI/CBS.10493_0117_DI.png,DI,Middle Babylonian,CBS.10493,imgs/CBS.10493.jpg,annotations/gt_CBS.10493.txt,True,True,28,train
+sign_crops/Middle Babylonian/NI/CBS.9254_0092_NI.png,NI,Middle Babylonian,CBS.9254,imgs/CBS.9254.jpg,annotations/gt_CBS.9254.txt,True,True,124,train
+sign_crops/Hellenistic/AN/MLC.1881_0005_AN.png,AN,Hellenistic,MLC.1881,imgs/MLC.1881.jpg,annotations/gt_MLC.1881.txt,True,True,10,train
+sign_crops/Late Babylonian/MEŠ/Rm.798_0038_MEŠ.png,MEŠ,Late Babylonian,Rm.798,imgs/Rm.798.jpg,annotations/gt_Rm.798.txt,True,True,114,train
+sign_crops/Hellenistic/AMAR/BM.30117_0506_AMAR.png,AMAR,Hellenistic,BM.30117,imgs/BM.30117.jpg,annotations/gt_BM.30117.txt,True,True,9,train
+sign_crops/Presargonic/ŠU/MLC.1497_0236_ŠU.png,ŠU,Presargonic,MLC.1497,imgs/MLC.1497.jpg,annotations/gt_MLC.1497.txt,True,True,216,train
+sign_crops/Old Babylonian/EN/YBC.4277_0014_EN.png,EN,Old Babylonian,YBC.4277,imgs/YBC.4277.jpg,annotations/gt_YBC.4277.txt,True,True,41,train
+sign_crops/Old Assyrian/UM/NBC.1744_0050_UM.png,UM,Old Assyrian,NBC.1744,imgs/NBC.1744.jpg,annotations/gt_NBC.1744.txt,True,True,160,train
+sign_crops/Old Babylonian/IGI/HS.2077_0329_IGI.png,IGI,Old Babylonian,HS.2077,imgs/HS.2077.jpg,annotations/gt_HS.2077.txt,True,True,76,train
+sign_crops/Persian/BAD/BM.32511_0241_BAD.png,BAD,Persian,BM.32511,imgs/BM.32511.jpg,annotations/gt_BM.32511.txt,True,True,19,train
+sign_crops/Middle Babylonian/AN/CBS.13905_0011_AN.png,AN,Middle Babylonian,CBS.13905,imgs/CBS.13905.jpg,annotations/gt_CBS.13905.txt,True,True,10,train
+sign_crops/Ur III/ŠID/HS.1182_0023_ŠID.png,ŠID,Ur III,HS.1182,imgs/HS.1182.jpg,annotations/gt_HS.1182.txt,True,True,214,train
+sign_crops/Neo-Assyrian/MA/K.11645_0002_MA.png,MA,Neo-Assyrian,K.11645,imgs/K.11645.jpg,annotations/gt_K.11645.txt,True,True,106,train
+sign_crops/Middle Assyrian/IN/VAT.8875_0727_IN.png,IN,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,81,train
+sign_crops/Old Babylonian/BU/NBC.6340_0019_BU.png,BU,Old Babylonian,NBC.6340,imgs/NBC.6340.jpg,annotations/gt_NBC.6340.txt,True,True,24,train
+sign_crops/Neo-Babylonian/E/BM.37275_0002_E.png,E,Neo-Babylonian,BM.37275,imgs/BM.37275.jpg,annotations/gt_BM.37275.txt,True,True,39,train
+sign_crops/Middle Assyrian/DIŠ/BM.122633_0066_DIŠ.png,DIŠ,Middle Assyrian,BM.122633,imgs/BM.122633.jpg,annotations/gt_BM.122633.txt,True,True,33,train
+sign_crops/Neo-Babylonian/KI/BM.38432_0041_KI.png,KI,Neo-Babylonian,BM.38432,imgs/BM.38432.jpg,annotations/gt_BM.38432.txt,True,True,89,train
+sign_crops/Ur III/LU₂/HS.1301_0055_LU₂.png,LU₂,Ur III,HS.1301,imgs/HS.1301.jpg,annotations/gt_HS.1301.txt,True,True,105,train
+sign_crops/Middle Babylonian/ANŠE/CBS.8538_0059_ANŠE.png,ANŠE,Middle Babylonian,CBS.8538,imgs/CBS.8538.jpg,annotations/gt_CBS.8538.txt,True,True,11,train
+sign_crops/Neo-Assyrian/UŠ/K.2680_0010_UŠ.png,UŠ,Neo-Assyrian,K.2680,imgs/K.2680.jpg,annotations/gt_K.2680.txt,True,True,164,train
+sign_crops/Late Babylonian/KUR/BM.34695_0034_KUR.png,KUR,Late Babylonian,BM.34695,imgs/BM.34695.jpg,annotations/gt_BM.34695.txt,True,True,94,train
+sign_crops/Middle Babylonian/UD/HS.1911_0104_UD.png,UD,Middle Babylonian,HS.1911,imgs/HS.1911.jpg,annotations/gt_HS.1911.txt,True,True,159,train
+sign_crops/Neo-Babylonian/MU/YBC.9574_0039_MU.png,MU,Neo-Babylonian,YBC.9574,imgs/YBC.9574.jpg,annotations/gt_YBC.9574.txt,True,True,117,train
+sign_crops/Late Babylonian/AŠ/BM.33535_0265_AŠ.png,AŠ,Late Babylonian,BM.33535,imgs/BM.33535.jpg,annotations/gt_BM.33535.txt,True,True,14,train
+sign_crops/Old Babylonian/AN/HS.2177_0143_AN.png,AN,Old Babylonian,HS.2177,imgs/HS.2177.jpg,annotations/gt_HS.2177.txt,True,True,10,train
+sign_crops/Old Babylonian/KI/YBC.5730_0076_KI.png,KI,Old Babylonian,YBC.5730,imgs/YBC.5730.jpg,annotations/gt_YBC.5730.txt,True,True,89,train
+sign_crops/Old Babylonian/RU/YBC.5714_0003_RU.png,RU,Old Babylonian,YBC.5714,imgs/YBC.5714.jpg,annotations/gt_YBC.5714.txt,True,True,133,train
+sign_crops/Middle Babylonian/AD/UET-6.400_0029_AD.png,AD,Middle Babylonian,UET-6.400,imgs/UET-6.400.jpg,annotations/gt_UET-6.400.txt,True,True,5,train
+sign_crops/Old Assyrian/ME/HS.387_0044_ME.png,ME,Old Assyrian,HS.387,imgs/HS.387.jpg,annotations/gt_HS.387.txt,True,True,112,train
+sign_crops/Old Babylonian/UB/YBC.5711_0051_UB.png,UB,Old Babylonian,YBC.5711,imgs/YBC.5711.jpg,annotations/gt_YBC.5711.txt,True,True,158,train
+sign_crops/Ur III/diš/HS.1239_0207_diš.png,diš,Ur III,HS.1239,imgs/HS.1239.jpg,annotations/gt_HS.1239.txt,True,True,206,train
+sign_crops/Old Babylonian/GUD/HS.2017_0006_GUD.png,GUD,Old Babylonian,HS.2017,imgs/HS.2017.jpg,annotations/gt_HS.2017.txt,True,True,62,train
+sign_crops/Old Assyrian/E/NBC.4016_0133_E.png,E,Old Assyrian,NBC.4016,imgs/NBC.4016.jpg,annotations/gt_NBC.4016.txt,True,True,39,train
+sign_crops/Neo-Babylonian/A/K.128_0007_A.png,A,Neo-Babylonian,K.128,imgs/K.128.jpg,annotations/gt_K.128.txt,True,True,1,train
+sign_crops/Ur III/GA₂/HS.1301_0056_GA₂.png,GA₂,Ur III,HS.1301,imgs/HS.1301.jpg,annotations/gt_HS.1301.txt,True,True,54,train
+sign_crops/Ur III/DA/HS.1193_0012_DA.png,DA,Ur III,HS.1193,imgs/HS.1193.jpg,annotations/gt_HS.1193.txt,True,True,25,train
+sign_crops/Presargonic/AN/VAT.4425_0005_AN.png,AN,Presargonic,VAT.4425,imgs/VAT.4425.jpg,annotations/gt_VAT.4425.txt,True,True,10,train
+sign_crops/Old Babylonian/ŠU/YBC.5024_0133_ŠU.png,ŠU,Old Babylonian,YBC.5024,imgs/YBC.5024.jpg,annotations/gt_YBC.5024.txt,True,True,216,train
+sign_crops/Old Babylonian/UD/HS.2104_0044_UD.png,UD,Old Babylonian,HS.2104,imgs/HS.2104.jpg,annotations/gt_HS.2104.txt,True,True,159,train
+sign_crops/Neo-Babylonian/RI/BM.38194_0000_RI.png,RI,Neo-Babylonian,BM.38194,imgs/BM.38194.jpg,annotations/gt_BM.38194.txt,True,True,132,train
+sign_crops/Middle Assyrian/_IGI.RI_/VAT.8875_0831__IGI.RI_.png,_IGI.RI_,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,185,train
+sign_crops/Old Assyrian/DUN₃@g/NBC.3684_0054_DUN₃@g.png,DUN₃@g,Old Assyrian,NBC.3684,imgs/NBC.3684.jpg,annotations/gt_NBC.3684.txt,True,True,38,train
+sign_crops/Neo-Assyrian/TI/K.13731_0056_TI.png,TI,Neo-Assyrian,K.13731,imgs/K.13731.jpg,annotations/gt_K.13731.txt,True,True,150,train
+sign_crops/Middle Babylonian/IMIN/BM.120960_0170_IMIN.png,IMIN,Middle Babylonian,BM.120960,imgs/BM.120960.jpg,annotations/gt_BM.120960.txt,True,True,80,train
+sign_crops/Neo-Assyrian/RA/K.2451_0001_RA.png,RA,Neo-Assyrian,K.2451,imgs/K.2451.jpg,annotations/gt_K.2451.txt,True,True,131,train
+sign_crops/Old Babylonian/GA/YBC.5705_0119_GA.png,GA,Old Babylonian,YBC.5705,imgs/YBC.5705.jpg,annotations/gt_YBC.5705.txt,True,True,46,train
+sign_crops/Neo-Babylonian/GAR/BM.36623_0000_GAR.png,GAR,Neo-Babylonian,BM.36623,imgs/BM.36623.jpg,annotations/gt_BM.36623.txt,True,True,51,train
+sign_crops/Old Babylonian/NA/YBC.5704_0050_NA.png,,Old Babylonian,YBC.5704,imgs/YBC.5704.jpg,annotations/gt_YBC.5704.txt,True,True,120,train
+sign_crops/Neo-Assyrian/GABA/K.4003_0235_GABA.png,GABA,Neo-Assyrian,K.4003,imgs/K.4003.jpg,annotations/gt_K.4003.txt,True,True,47,train
+sign_crops/Old Babylonian/BA/YBC.5704_0071_BA.png,BA,Old Babylonian,YBC.5704,imgs/YBC.5704.jpg,annotations/gt_YBC.5704.txt,True,True,18,train
+sign_crops/Late Babylonian/AŠ/BM.32254_0085_AŠ.png,AŠ,Late Babylonian,BM.32254,imgs/BM.32254.jpg,annotations/gt_BM.32254.txt,True,True,14,train
+sign_crops/Neo-Babylonian/UD/BM.39788_0014_UD.png,UD,Neo-Babylonian,BM.39788,imgs/BM.39788.jpg,annotations/gt_BM.39788.txt,True,True,159,train
+sign_crops/Middle Assyrian/U₂/VAT.9416_1008_U₂.png,U₂,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,165,train
+sign_crops/Ur III/AB/HS.1264_0058_AB.png,AB,Ur III,HS.1264,imgs/HS.1264.jpg,annotations/gt_HS.1264.txt,True,True,2,train
+sign_crops/Neo-Assyrian/GIG/CBS.1470_0038_GIG.png,GIG,Neo-Assyrian,CBS.1470,imgs/CBS.1470.jpg,annotations/gt_CBS.1470.txt,True,True,56,train
+sign_crops/Ur III/ŠA₃/HS.1087_0027_ŠA₃.png,ŠA₃,Ur III,HS.1087,imgs/HS.1087.jpg,annotations/gt_HS.1087.txt,True,True,210,train
+sign_crops/Ur III/BA/HS.1088_0024_BA.png,BA,Ur III,HS.1088,imgs/HS.1088.jpg,annotations/gt_HS.1088.txt,True,True,18,train
+sign_crops/Neo-Babylonian/KAL/YBC.3855_0096_KAL.png,KAL,Neo-Babylonian,YBC.3855,imgs/YBC.3855.jpg,annotations/gt_YBC.3855.txt,True,True,87,train
+sign_crops/Old Babylonian/I/YBC.6142_0044_I.png,I,Old Babylonian,YBC.6142,imgs/YBC.6142.jpg,annotations/gt_YBC.6142.txt,True,True,72,train
+sign_crops/Ur III/NE/HS.1141_0008_NE.png,NE,Ur III,HS.1141,imgs/HS.1141.jpg,annotations/gt_HS.1141.txt,True,True,123,train
+sign_crops/Neo-Babylonian/GAN/BM.33328_0036_GAN.png,GAN,Neo-Babylonian,BM.33328,imgs/BM.33328.jpg,annotations/gt_BM.33328.txt,True,True,49,train
+sign_crops/Old Assyrian/A/HS.295_0079_A.png,A,Old Assyrian,HS.295,imgs/HS.295.jpg,annotations/gt_HS.295.txt,True,True,1,train
+sign_crops/Late Babylonian/U₂/BM.34218_0048_U₂.png,U₂,Late Babylonian,BM.34218,imgs/BM.34218.jpg,annotations/gt_BM.34218.txt,True,True,165,train
+sign_crops/Neo-Assyrian/U₂/Sm.1033_0003_U₂.png,U₂,Neo-Assyrian,Sm.1033,imgs/Sm.1033.jpg,annotations/gt_Sm.1033.txt,True,True,165,train
+sign_crops/Middle Assyrian/UN/VAT.9304_0838_UN.png,UN,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,161,train
+sign_crops/Persian/IA₂/YBC.3836_0038_IA₂.png,IA₂,Persian,YBC.3836,imgs/YBC.3836.jpg,annotations/gt_YBC.3836.txt,True,True,73,train
+sign_crops/Neo-Babylonian/LI/BM.38154_0002_LI.png,LI,Neo-Babylonian,BM.38154,imgs/BM.38154.jpg,annotations/gt_BM.38154.txt,True,True,100,train
+sign_crops/Fara/NAM/VAT.12745_0087_NAM.png,NAM,Fara,VAT.12745,imgs/VAT.12745.jpg,annotations/gt_VAT.12745.txt,True,True,121,train
+sign_crops/Hellenistic/A/MLC.2130_0001_A.png,A,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,1,train
+"sign_crops/Neo-Babylonian/BI/1881,0727.205_0099_BI.png",BI,Neo-Babylonian,"1881,0727.205","imgs/1881,0727.205.jpg","annotations/gt_1881,0727.205.txt",True,True,23,train
+sign_crops/Hellenistic/DIŠ/NCBT.1961_0500_DIŠ.png,DIŠ,Hellenistic,NCBT.1961,imgs/NCBT.1961.jpg,annotations/gt_NCBT.1961.txt,True,True,33,train
+sign_crops/Neo-Babylonian/U₂/BM.76578_0002_U₂.png,U₂,Neo-Babylonian,BM.76578,imgs/BM.76578.jpg,annotations/gt_BM.76578.txt,True,True,165,train
+sign_crops/Middle Assyrian/PAP/VAT.9416_1583_PAP.png,PAP,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,129,train
+sign_crops/Ur III/TIL/HS.1143_0115_TIL.png,TIL,Ur III,HS.1143,imgs/HS.1143.jpg,annotations/gt_HS.1143.txt,True,True,151,train
+sign_crops/Middle Babylonian/_GUD×KUR_/CBS.10900_0057__GUD×KUR_.png,_GUD×KUR_,Middle Babylonian,CBS.10900,imgs/CBS.10900.jpg,annotations/gt_CBS.10900.txt,True,True,179,train
+sign_crops/Neo-Babylonian/BAD/K.11551_0004_BAD.png,BAD,Neo-Babylonian,K.11551,imgs/K.11551.jpg,annotations/gt_K.11551.txt,True,True,19,train
+sign_crops/Middle Assyrian/MU/VAT.9416_0475_MU.png,MU,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,117,train
+sign_crops/Middle Assyrian/ERIN₂/Rm-II.101_0014_ERIN₂.png,ERIN₂,Middle Assyrian,Rm-II.101,imgs/Rm-II.101.jpg,annotations/gt_Rm-II.101.txt,True,True,42,train
+sign_crops/Neo-Babylonian/MI/BM.48572_0003_MI.png,MI,Neo-Babylonian,BM.48572,imgs/BM.48572.jpg,annotations/gt_BM.48572.txt,True,True,115,train
+sign_crops/Hellenistic/NA/BM.30117_0178_NA.png,,Hellenistic,BM.30117,imgs/BM.30117.jpg,annotations/gt_BM.30117.txt,True,True,120,train
+sign_crops/Middle Babylonian/MA/BM.108874_0663_MA.png,MA,Middle Babylonian,BM.108874,imgs/BM.108874.jpg,annotations/gt_BM.108874.txt,True,True,106,train
+sign_crops/Middle Assyrian/TE/VAT.8875_0251_TE.png,TE,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,149,train
+sign_crops/Neo-Assyrian/A/K.13306_0002_A.png,A,Neo-Assyrian,K.13306,imgs/K.13306.jpg,annotations/gt_K.13306.txt,True,True,1,train
+sign_crops/Hellenistic/AŠ/BM.34703_0284_AŠ.png,AŠ,Hellenistic,BM.34703,imgs/BM.34703.jpg,annotations/gt_BM.34703.txt,True,True,14,train
+sign_crops/Neo-Babylonian/GAR/HS.445_0303_GAR.png,GAR,Neo-Babylonian,HS.445,imgs/HS.445.jpg,annotations/gt_HS.445.txt,True,True,51,train
+sign_crops/Old Babylonian/DU/YBC.9841_0070_DU.png,DU,Old Babylonian,YBC.9841,imgs/YBC.9841.jpg,annotations/gt_YBC.9841.txt,True,True,34,train
+sign_crops/Old Babylonian/_U.GUD_/HS.1501_0206__U.GUD_.png,_U.GUD_,Old Babylonian,HS.1501,imgs/HS.1501.jpg,annotations/gt_HS.1501.txt,True,True,197,train
+sign_crops/Old Babylonian/ŠU/BM.42263_0016_ŠU.png,ŠU,Old Babylonian,BM.42263,imgs/BM.42263.jpg,annotations/gt_BM.42263.txt,True,True,216,train
+sign_crops/Old Babylonian/BU/U.30627_0051_BU.png,BU,Old Babylonian,U.30627,imgs/U.30627.jpg,annotations/gt_U.30627.txt,True,True,24,train
+sign_crops/Old Babylonian/AN/HS.2086_0242_AN.png,AN,Old Babylonian,HS.2086,imgs/HS.2086.jpg,annotations/gt_HS.2086.txt,True,True,10,train
+sign_crops/Middle Assyrian/ZI/VAT.9304_0263_ZI.png,ZI,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,169,train
+sign_crops/Ur III/ME/HS.1082_0043_ME.png,ME,Ur III,HS.1082,imgs/HS.1082.jpg,annotations/gt_HS.1082.txt,True,True,112,train
+sign_crops/Neo-Assyrian/BI/K.4404_0002_BI.png,BI,Neo-Assyrian,K.4404,imgs/K.4404.jpg,annotations/gt_K.4404.txt,True,True,23,train
+sign_crops/Hellenistic/E₂/MLC.2130_0201_E₂.png,E₂,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,45,train
+sign_crops/Sargonic/TUG₂/YBC.5020_0010_TUG₂.png,TUG₂,Sargonic,YBC.5020,imgs/YBC.5020.jpg,annotations/gt_YBC.5020.txt,True,True,153,train
+sign_crops/Middle Babylonian/SI/UM.29-15-399_0131_SI.png,SI,Middle Babylonian,UM.29-15-399,imgs/UM.29-15-399.jpg,annotations/gt_UM.29-15-399.txt,True,True,138,train
+sign_crops/Middle Babylonian/SUM/HS.1910_0065_SUM.png,SUM,Middle Babylonian,HS.1910,imgs/HS.1910.jpg,annotations/gt_HS.1910.txt,True,True,143,train
+sign_crops/Old Babylonian/RI/HS.1342_0173_RI.png,RI,Old Babylonian,HS.1342,imgs/HS.1342.jpg,annotations/gt_HS.1342.txt,True,True,132,train
+sign_crops/Neo-Assyrian/PA/K.127_0195_PA.png,PA,Neo-Assyrian,K.127,imgs/K.127.jpg,annotations/gt_K.127.txt,True,True,128,train
+sign_crops/Middle Assyrian/KU₃/VAT.9304_0404_KU₃.png,KU₃,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,95,train
+sign_crops/Old Babylonian/GUR/BM.42260_0044_GUR.png,GUR,Old Babylonian,BM.42260,imgs/BM.42260.jpg,annotations/gt_BM.42260.txt,True,True,64,train
+sign_crops/Neo-Assyrian/A/K.9594_0001_A.png,A,Neo-Assyrian,K.9594,imgs/K.9594.jpg,annotations/gt_K.9594.txt,True,True,1,train
+sign_crops/Neo-Babylonian/ban₂/YBC.6870_0093_ban₂.png,ban₂,Neo-Babylonian,YBC.6870,imgs/YBC.6870.jpg,annotations/gt_YBC.6870.txt,True,True,205,train
+sign_crops/Middle Babylonian/BAD/MLC.2614_0457_BAD.png,BAD,Middle Babylonian,MLC.2614,imgs/MLC.2614.jpg,annotations/gt_MLC.2614.txt,True,True,19,train
+sign_crops/Presargonic/TI/NBC.2501_0475_TI.png,TI,Presargonic,NBC.2501,imgs/NBC.2501.jpg,annotations/gt_NBC.2501.txt,True,True,150,train
+sign_crops/Old Babylonian/BI/YBC.5678_0125_BI.png,BI,Old Babylonian,YBC.5678,imgs/YBC.5678.jpg,annotations/gt_YBC.5678.txt,True,True,23,train
+sign_crops/Neo-Babylonian/A/BM.38769_0003_A.png,A,Neo-Babylonian,BM.38769,imgs/BM.38769.jpg,annotations/gt_BM.38769.txt,True,True,1,train
+sign_crops/Persian/KUR/BM.32511_0000_KUR.png,KUR,Persian,BM.32511,imgs/BM.32511.jpg,annotations/gt_BM.32511.txt,True,True,94,train
+sign_crops/Presargonic/A/NBC.6950_0019_A.png,A,Presargonic,NBC.6950,imgs/NBC.6950.jpg,annotations/gt_NBC.6950.txt,True,True,1,train
+sign_crops/Presargonic/DA/HS.908_0009_DA.png,DA,Presargonic,HS.908,imgs/HS.908.jpg,annotations/gt_HS.908.txt,True,True,25,train
+sign_crops/Middle Assyrian/ZI/VAT.9304_0187_ZI.png,ZI,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,169,train
+sign_crops/Neo-Assyrian/KUR/K.12410_0001_KUR.png,KUR,Neo-Assyrian,K.12410,imgs/K.12410.jpg,annotations/gt_K.12410.txt,True,True,94,train
+sign_crops/Old Babylonian/RA/YBC.4318_0021_RA.png,RA,Old Babylonian,YBC.4318,imgs/YBC.4318.jpg,annotations/gt_YBC.4318.txt,True,True,131,train
+sign_crops/Old Babylonian/RI/BM.38325_0053_RI.png,RI,Old Babylonian,BM.38325,imgs/BM.38325.jpg,annotations/gt_BM.38325.txt,True,True,132,train
+sign_crops/Old Assyrian/KI/NBC.3682_0005_KI.png,KI,Old Assyrian,NBC.3682,imgs/NBC.3682.jpg,annotations/gt_NBC.3682.txt,True,True,89,train
+sign_crops/Persian/EN/YBC.3872_0109_EN.png,EN,Persian,YBC.3872,imgs/YBC.3872.jpg,annotations/gt_YBC.3872.txt,True,True,41,train
+sign_crops/Old Babylonian/SILA₃/HS.2052_0003_SILA₃.png,SILA₃,Old Babylonian,HS.2052,imgs/HS.2052.jpg,annotations/gt_HS.2052.txt,True,True,141,train
+sign_crops/Neo-Babylonian/NU/BM.48582_0004_NU.png,NU,Neo-Babylonian,BM.48582,imgs/BM.48582.jpg,annotations/gt_BM.48582.txt,True,True,126,train
+sign_crops/Neo-Assyrian/DIŠ/K.6201_0093_DIŠ.png,DIŠ,Neo-Assyrian,K.6201,imgs/K.6201.jpg,annotations/gt_K.6201.txt,True,True,33,train
+sign_crops/Late Babylonian/A/BM.32656_0138_A.png,A,Late Babylonian,BM.32656,imgs/BM.32656.jpg,annotations/gt_BM.32656.txt,True,True,1,train
+sign_crops/Old Babylonian/_UD×(U.U.U)_/HS.2045_0012__UD×(U.U.U)_.png,_UD×(U.U.U)_,Old Babylonian,HS.2045,imgs/HS.2045.jpg,annotations/gt_HS.2045.txt,True,True,202,train
+sign_crops/Persian/IL₂/HS.450_0069_IL₂.png,IL₂,Persian,HS.450,imgs/HS.450.jpg,annotations/gt_HS.450.txt,True,True,78,train
+sign_crops/Neo-Babylonian/ŠIM/BM.34205_0003_ŠIM.png,ŠIM,Neo-Babylonian,BM.34205,imgs/BM.34205.jpg,annotations/gt_BM.34205.txt,True,True,215,train
+sign_crops/Neo-Assyrian/GIŠ/K.4003_0256_GIŠ.png,GIŠ,Neo-Assyrian,K.4003,imgs/K.4003.jpg,annotations/gt_K.4003.txt,True,True,59,train
+sign_crops/Old Babylonian/DIŠ/YBC.4196_0074_DIŠ.png,DIŠ,Old Babylonian,YBC.4196,imgs/YBC.4196.jpg,annotations/gt_YBC.4196.txt,True,True,33,train
+sign_crops/Persian/A/YBC.4085_0022_A.png,A,Persian,YBC.4085,imgs/YBC.4085.jpg,annotations/gt_YBC.4085.txt,True,True,1,train
+sign_crops/Old Babylonian/NA/IM.58712_0084_NA.png,,Old Babylonian,IM.58712,imgs/IM.58712.jpg,annotations/gt_IM.58712.txt,True,True,120,train
+sign_crops/Presargonic/ŠU/VAT.4438_0018_ŠU.png,ŠU,Presargonic,VAT.4438,imgs/VAT.4438.jpg,annotations/gt_VAT.4438.txt,True,True,216,train
+sign_crops/Middle Assyrian/GUR/VAT.8875_1445_GUR.png,GUR,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,64,train
+sign_crops/Neo-Babylonian/KAL/YBC.4024_0148_KAL.png,KAL,Neo-Babylonian,YBC.4024,imgs/YBC.4024.jpg,annotations/gt_YBC.4024.txt,True,True,87,train
+sign_crops/Middle Assyrian/ŠU/K.205_0389_ŠU.png,ŠU,Middle Assyrian,K.205,imgs/K.205.jpg,annotations/gt_K.205.txt,True,True,216,train
+sign_crops/Middle Assyrian/NA₄/VAT.8875_1548_NA₄.png,NA₄,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,122,train
+sign_crops/Middle Assyrian/_3×AN_/VAT.9416_1674__3×AN_.png,_3×AN_,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,173,train
+sign_crops/Middle Babylonian/ŠA/CBS.8538_0028_ŠA.png,ŠA,Middle Babylonian,CBS.8538,imgs/CBS.8538.jpg,annotations/gt_CBS.8538.txt,True,True,209,train
+sign_crops/Neo-Babylonian/TA/BM.32359_0000_TA.png,TA,Neo-Babylonian,BM.32359,imgs/BM.32359.jpg,annotations/gt_BM.32359.txt,True,True,145,train
+sign_crops/Neo-Assyrian/DA/Rm.484_0001_DA.png,DA,Neo-Assyrian,Rm.484,imgs/Rm.484.jpg,annotations/gt_Rm.484.txt,True,True,25,train
+sign_crops/Old Assyrian/_DIŠ.DIŠ.DIŠ_/NBC.4016_0269__DIŠ.DIŠ.DIŠ_.png,_DIŠ.DIŠ.DIŠ_,Old Assyrian,NBC.4016,imgs/NBC.4016.jpg,annotations/gt_NBC.4016.txt,True,True,176,train
+sign_crops/Old Assyrian/_HI×BAD_/HS.288_0060__HI×BAD_.png,_HI×BAD_,Old Assyrian,HS.288,imgs/HS.288.jpg,annotations/gt_HS.288.txt,True,True,181,train
+sign_crops/Neo-Babylonian/KU/BM.47243_0003_KU.png,KU,Neo-Babylonian,BM.47243,imgs/BM.47243.jpg,annotations/gt_BM.47243.txt,True,True,92,train
+sign_crops/Persian/ŠU/YBC.4045_0183_ŠU.png,ŠU,Persian,YBC.4045,imgs/YBC.4045.jpg,annotations/gt_YBC.4045.txt,True,True,216,train
+sign_crops/Middle Assyrian/U₂/VAT.9304_0795_U₂.png,U₂,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,165,train
+sign_crops/Old Assyrian/MA/NBC.3658_0014_MA.png,MA,Old Assyrian,NBC.3658,imgs/NBC.3658.jpg,annotations/gt_NBC.3658.txt,True,True,106,train
+sign_crops/Neo-Assyrian/BAD/K.8447_0001_BAD.png,BAD,Neo-Assyrian,K.8447,imgs/K.8447.jpg,annotations/gt_K.8447.txt,True,True,19,train
+sign_crops/Neo-Assyrian/NA/BM.123378_0002_NA.png,,Neo-Assyrian,BM.123378,imgs/BM.123378.jpg,annotations/gt_BM.123378.txt,True,True,120,train
+sign_crops/Neo-Babylonian/_U.5(DIŠ)_/K.20_0123__U.5(DIŠ)_.png,_U.5(DIŠ)_,Neo-Babylonian,K.20,imgs/K.20.jpg,annotations/gt_K.20.txt,True,True,196,train
+sign_crops/Middle Assyrian/BAL/VAT.8875_0660_BAL.png,BAL,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,20,train
+sign_crops/Middle Babylonian/NI/HS.1895_0010_NI.png,NI,Middle Babylonian,HS.1895,imgs/HS.1895.jpg,annotations/gt_HS.1895.txt,True,True,124,train
+sign_crops/Late Babylonian/SAG/BM.56605_0004_SAG.png,SAG,Late Babylonian,BM.56605,imgs/BM.56605.jpg,annotations/gt_BM.56605.txt,True,True,135,train
+sign_crops/Ur III/BA/HS.1153_0061_BA.png,BA,Ur III,HS.1153,imgs/HS.1153.jpg,annotations/gt_HS.1153.txt,True,True,18,train
+sign_crops/Neo-Assyrian/U₂/K.4280_0003_U₂.png,U₂,Neo-Assyrian,K.4280,imgs/K.4280.jpg,annotations/gt_K.4280.txt,True,True,165,train
+sign_crops/Ur III/diš/HS.1206_0006_diš.png,diš,Ur III,HS.1206,imgs/HS.1206.jpg,annotations/gt_HS.1206.txt,True,True,206,train
+sign_crops/Neo-Babylonian/TU/BM.42737_0000_TU.png,TU,Neo-Babylonian,BM.42737,imgs/BM.42737.jpg,annotations/gt_BM.42737.txt,True,True,152,train
+sign_crops/Neo-Babylonian/AN/YBC.6903_0001_AN.png,AN,Neo-Babylonian,YBC.6903,imgs/YBC.6903.jpg,annotations/gt_YBC.6903.txt,True,True,10,train
+sign_crops/Neo-Assyrian/DIŠ/BM.122626_0000_DIŠ.png,DIŠ,Neo-Assyrian,BM.122626,imgs/BM.122626.jpg,annotations/gt_BM.122626.txt,True,True,33,train
+sign_crops/Ur III/RI/HS.1297_0098_RI.png,RI,Ur III,HS.1297,imgs/HS.1297.jpg,annotations/gt_HS.1297.txt,True,True,132,train
+sign_crops/Ur III/AN/HS.1289_0010_AN.png,AN,Ur III,HS.1289,imgs/HS.1289.jpg,annotations/gt_HS.1289.txt,True,True,10,train
+sign_crops/Old Babylonian/IGI/HS.2078_0033_IGI.png,IGI,Old Babylonian,HS.2078,imgs/HS.2078.jpg,annotations/gt_HS.2078.txt,True,True,76,train
+sign_crops/Middle Babylonian/IGI/BM.120960_0353_IGI.png,IGI,Middle Babylonian,BM.120960,imgs/BM.120960.jpg,annotations/gt_BM.120960.txt,True,True,76,train
+sign_crops/Sargonic/TUR/YBC.8580_0065_TUR.png,TUR,Sargonic,YBC.8580,imgs/YBC.8580.jpg,annotations/gt_YBC.8580.txt,True,True,156,train
+sign_crops/Neo-Babylonian/MA/BM.49460_0000_MA.png,MA,Neo-Babylonian,BM.49460,imgs/BM.49460.jpg,annotations/gt_BM.49460.txt,True,True,106,train
+sign_crops/Neo-Assyrian/ŠU₂/K.7916_0003_ŠU₂.png,ŠU₂,Neo-Assyrian,K.7916,imgs/K.7916.jpg,annotations/gt_K.7916.txt,True,True,217,train
+sign_crops/Persian/NA/YBC.4045_0212_NA.png,,Persian,YBC.4045,imgs/YBC.4045.jpg,annotations/gt_YBC.4045.txt,True,True,120,train
+sign_crops/Neo-Babylonian/ARAD/K.128_0259_ARAD.png,ARAD,Neo-Babylonian,K.128,imgs/K.128.jpg,annotations/gt_K.128.txt,True,True,13,train
+sign_crops/Middle Assyrian/AB/BM.123372_0059_AB.png,AB,Middle Assyrian,BM.123372,imgs/BM.123372.jpg,annotations/gt_BM.123372.txt,True,True,2,train
+sign_crops/Presargonic/BA/NBC.2501_0307_BA.png,BA,Presargonic,NBC.2501,imgs/NBC.2501.jpg,annotations/gt_NBC.2501.txt,True,True,18,train
+sign_crops/Old Babylonian/I/YBC.6236_0049_I.png,I,Old Babylonian,YBC.6236,imgs/YBC.6236.jpg,annotations/gt_YBC.6236.txt,True,True,72,train
+sign_crops/Persian/ŠU₂/YBC.4023_0242_ŠU₂.png,ŠU₂,Persian,YBC.4023,imgs/YBC.4023.jpg,annotations/gt_YBC.4023.txt,True,True,217,train
+sign_crops/Neo-Babylonian/DI/BM.38476_0003_DI.png,DI,Neo-Babylonian,BM.38476,imgs/BM.38476.jpg,annotations/gt_BM.38476.txt,True,True,28,train
+sign_crops/Middle Assyrian/NA/VAT.9304_0022_NA.png,,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,120,train
+sign_crops/Ur III/geš₂/HS.1304_0005_geš₂.png,geš₂,Ur III,HS.1304,imgs/HS.1304.jpg,annotations/gt_HS.1304.txt,True,True,207,train
+sign_crops/Presargonic/ŠE/MLC.1499_0139_ŠE.png,ŠE,Presargonic,MLC.1499,imgs/MLC.1499.jpg,annotations/gt_MLC.1499.txt,True,True,212,train
+sign_crops/Neo-Babylonian/A/BM.34924_0002_A.png,A,Neo-Babylonian,BM.34924,imgs/BM.34924.jpg,annotations/gt_BM.34924.txt,True,True,1,train
+sign_crops/Middle Babylonian/UN/CBS.10900_0005_UN.png,UN,Middle Babylonian,CBS.10900,imgs/CBS.10900.jpg,annotations/gt_CBS.10900.txt,True,True,161,train
+sign_crops/Old Babylonian/A/YBC.4966_0022_A.png,A,Old Babylonian,YBC.4966,imgs/YBC.4966.jpg,annotations/gt_YBC.4966.txt,True,True,1,train
+sign_crops/Old Assyrian/IŠ/HS.287_0027_IŠ.png,IŠ,Old Assyrian,HS.287,imgs/HS.287.jpg,annotations/gt_HS.287.txt,True,True,83,train
+sign_crops/Neo-Assyrian/MU/Sm.2066_0000_MU.png,MU,Neo-Assyrian,Sm.2066,imgs/Sm.2066.jpg,annotations/gt_Sm.2066.txt,True,True,117,train
+sign_crops/Persian/DU/BM.47860_0053_DU.png,DU,Persian,BM.47860,imgs/BM.47860.jpg,annotations/gt_BM.47860.txt,True,True,34,train
+sign_crops/Old Babylonian/E₂/HS.2062_0006_E₂.png,E₂,Old Babylonian,HS.2062,imgs/HS.2062.jpg,annotations/gt_HS.2062.txt,True,True,45,train
+sign_crops/Old Babylonian/TI/CBS.1208_0008_TI.png,TI,Old Babylonian,CBS.1208,imgs/CBS.1208.jpg,annotations/gt_CBS.1208.txt,True,True,150,train
+sign_crops/Neo-Assyrian/MA/K.6375_0001_MA.png,MA,Neo-Assyrian,K.6375,imgs/K.6375.jpg,annotations/gt_K.6375.txt,True,True,106,train
+sign_crops/Hellenistic/MI/BM.45743_0000_MI.png,MI,Hellenistic,BM.45743,imgs/BM.45743.jpg,annotations/gt_BM.45743.txt,True,True,115,train
+sign_crops/Ur III/SAR/NBC.7439_0021_SAR.png,SAR,Ur III,NBC.7439,imgs/NBC.7439.jpg,annotations/gt_NBC.7439.txt,True,True,137,train
+sign_crops/Old Babylonian/SU/HS.2363_0118_SU.png,SU,Old Babylonian,HS.2363,imgs/HS.2363.jpg,annotations/gt_HS.2363.txt,True,True,142,train
+sign_crops/Neo-Babylonian/SI/CBS.1514_0329_SI.png,SI,Neo-Babylonian,CBS.1514,imgs/CBS.1514.jpg,annotations/gt_CBS.1514.txt,True,True,138,train
+sign_crops/Presargonic/DUN₃@g/MLC.1497_0007_DUN₃@g.png,DUN₃@g,Presargonic,MLC.1497,imgs/MLC.1497.jpg,annotations/gt_MLC.1497.txt,True,True,38,train
+sign_crops/Neo-Assyrian/ME/CBS.1642_0000_ME.png,ME,Neo-Assyrian,CBS.1642,imgs/CBS.1642.jpg,annotations/gt_CBS.1642.txt,True,True,112,train
+sign_crops/Neo-Babylonian/E₂/HS.445_0155_E₂.png,E₂,Neo-Babylonian,HS.445,imgs/HS.445.jpg,annotations/gt_HS.445.txt,True,True,45,train
+sign_crops/Hellenistic/IG/K.3753_0091_IG.png,IG,Hellenistic,K.3753,imgs/K.3753.jpg,annotations/gt_K.3753.txt,True,True,75,train
+sign_crops/Ur III/BA/HS.1225_0038_BA.png,BA,Ur III,HS.1225,imgs/HS.1225.jpg,annotations/gt_HS.1225.txt,True,True,18,train
+sign_crops/Neo-Babylonian/UD/BM.49471_0006_UD.png,UD,Neo-Babylonian,BM.49471,imgs/BM.49471.jpg,annotations/gt_BM.49471.txt,True,True,159,train
+sign_crops/Neo-Babylonian/MU/HS.454_0159_MU.png,MU,Neo-Babylonian,HS.454,imgs/HS.454.jpg,annotations/gt_HS.454.txt,True,True,117,train
+sign_crops/Middle Assyrian/_TE.A_/K.205_0216__TE.A_.png,_TE.A_,Middle Assyrian,K.205,imgs/K.205.jpg,annotations/gt_K.205.txt,True,True,195,train
+sign_crops/Neo-Assyrian/LUGAL/K.7916_0002_LUGAL.png,LUGAL,Neo-Assyrian,K.7916,imgs/K.7916.jpg,annotations/gt_K.7916.txt,True,True,102,train
+sign_crops/Middle Assyrian/_3×AN_/VAT.9416_0404__3×AN_.png,_3×AN_,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,173,train
+sign_crops/Old Babylonian/KI/YBC.7227_0016_KI.png,KI,Old Babylonian,YBC.7227,imgs/YBC.7227.jpg,annotations/gt_YBC.7227.txt,True,True,89,train
+sign_crops/Old Assyrian/NI/NBC.3675_0031_NI.png,NI,Old Assyrian,NBC.3675,imgs/NBC.3675.jpg,annotations/gt_NBC.3675.txt,True,True,124,train
+sign_crops/Middle Assyrian/BA/VAT.9307_0295_BA.png,BA,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,18,train
+sign_crops/Old Babylonian/BA/YBC.5079_0032_BA.png,BA,Old Babylonian,YBC.5079,imgs/YBC.5079.jpg,annotations/gt_YBC.5079.txt,True,True,18,train
+sign_crops/Neo-Babylonian/_SI.A_/YBC.9388_0019__SI.A_.png,_SI.A_,Neo-Babylonian,YBC.9388,imgs/YBC.9388.jpg,annotations/gt_YBC.9388.txt,True,True,194,train
+sign_crops/Hellenistic/GAR/BM.34035_0261_GAR.png,GAR,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,51,train
+sign_crops/Middle Babylonian/_UD.DU_/U.30504_0050__UD.DU_.png,_UD.DU_,Middle Babylonian,U.30504,imgs/U.30504.jpg,annotations/gt_U.30504.txt,True,True,201,train
+sign_crops/Late Babylonian/_PIRIG×ZA_/BM.32656_0310__PIRIG×ZA_.png,_PIRIG×ZA_,Late Babylonian,BM.32656,imgs/BM.32656.jpg,annotations/gt_BM.32656.txt,True,True,192,train
+sign_crops/Persian/NA/YBC.3925_0121_NA.png,,Persian,YBC.3925,imgs/YBC.3925.jpg,annotations/gt_YBC.3925.txt,True,True,120,train
+sign_crops/Old Babylonian/SA/CBS.112_0184_SA.png,SA,Old Babylonian,CBS.112,imgs/CBS.112.jpg,annotations/gt_CBS.112.txt,True,True,134,train
+sign_crops/Old Babylonian/GA₂/HS.1501_0627_GA₂.png,GA₂,Old Babylonian,HS.1501,imgs/HS.1501.jpg,annotations/gt_HS.1501.txt,True,True,54,train
+sign_crops/Neo-Assyrian/KA/K.4777_0003_KA.png,KA,Neo-Assyrian,K.4777,imgs/K.4777.jpg,annotations/gt_K.4777.txt,True,True,84,train
+sign_crops/Persian/GAR/YBC.4085_0100_GAR.png,GAR,Persian,YBC.4085,imgs/YBC.4085.jpg,annotations/gt_YBC.4085.txt,True,True,51,train
+sign_crops/Ur III/BU/HS.1281_0021_BU.png,BU,Ur III,HS.1281,imgs/HS.1281.jpg,annotations/gt_HS.1281.txt,True,True,24,train
+sign_crops/Neo-Assyrian/AŠ/CBS.1516_0182_AŠ.png,AŠ,Neo-Assyrian,CBS.1516,imgs/CBS.1516.jpg,annotations/gt_CBS.1516.txt,True,True,14,train
+sign_crops/Old Babylonian/ŠA/YBC.6248_0045_ŠA.png,ŠA,Old Babylonian,YBC.6248,imgs/YBC.6248.jpg,annotations/gt_YBC.6248.txt,True,True,209,train
+sign_crops/Old Babylonian/ME/HS.2136_0074_ME.png,ME,Old Babylonian,HS.2136,imgs/HS.2136.jpg,annotations/gt_HS.2136.txt,True,True,112,train
+sign_crops/Ur III/BA/HS.1323_0003_BA.png,BA,Ur III,HS.1323,imgs/HS.1323.jpg,annotations/gt_HS.1323.txt,True,True,18,train
+sign_crops/Middle Assyrian/RA/VAT.8875_0846_RA.png,RA,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,131,train
+sign_crops/Hellenistic/ŠU/BM.34703_0207_ŠU.png,ŠU,Hellenistic,BM.34703,imgs/BM.34703.jpg,annotations/gt_BM.34703.txt,True,True,216,train
+sign_crops/Middle Assyrian/DA/VAT.9307_0641_DA.png,DA,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,25,train
+sign_crops/Old Babylonian/ME/YBC.5024_0138_ME.png,ME,Old Babylonian,YBC.5024,imgs/YBC.5024.jpg,annotations/gt_YBC.5024.txt,True,True,112,train
+sign_crops/Neo-Babylonian/EN/YBC.9120_0593_EN.png,EN,Neo-Babylonian,YBC.9120,imgs/YBC.9120.jpg,annotations/gt_YBC.9120.txt,True,True,41,train
+sign_crops/Ur III/EŠ₂/HS.1024_0025_EŠ₂.png,EŠ₂,Ur III,HS.1024,imgs/HS.1024.jpg,annotations/gt_HS.1024.txt,True,True,44,train
+sign_crops/Neo-Babylonian/U₂/BM.42273_0587_U₂.png,U₂,Neo-Babylonian,BM.42273,imgs/BM.42273.jpg,annotations/gt_BM.42273.txt,True,True,165,train
+sign_crops/Old Assyrian/I/NBC.3658_0054_I.png,I,Old Assyrian,NBC.3658,imgs/NBC.3658.jpg,annotations/gt_NBC.3658.txt,True,True,72,train
+sign_crops/Hellenistic/AŠ/BM.38104_0023_AŠ.png,AŠ,Hellenistic,BM.38104,imgs/BM.38104.jpg,annotations/gt_BM.38104.txt,True,True,14,train
+sign_crops/Old Assyrian/BU/NBC.3686_0006_BU.png,BU,Old Assyrian,NBC.3686,imgs/NBC.3686.jpg,annotations/gt_NBC.3686.txt,True,True,24,train
+sign_crops/Neo-Assyrian/DI/MGT.3_0016_DI.png,DI,Neo-Assyrian,MGT.3,imgs/MGT.3.jpg,annotations/gt_MGT.3.txt,True,True,28,train
+sign_crops/Neo-Babylonian/IM/HS.452_0118_IM.png,IM,Neo-Babylonian,HS.452,imgs/HS.452.jpg,annotations/gt_HS.452.txt,True,True,79,train
+sign_crops/Neo-Assyrian/DIŠ/K.6393_0058_DIŠ.png,DIŠ,Neo-Assyrian,K.6393,imgs/K.6393.jpg,annotations/gt_K.6393.txt,True,True,33,train
+sign_crops/Neo-Babylonian/IG/BM.39160_0001_IG.png,IG,Neo-Babylonian,BM.39160,imgs/BM.39160.jpg,annotations/gt_BM.39160.txt,True,True,75,train
+sign_crops/Ur III/_IGI.DIB_/HS.1267_0010__IGI.DIB_.png,_IGI.DIB_,Ur III,HS.1267,imgs/HS.1267.jpg,annotations/gt_HS.1267.txt,True,True,184,train
+sign_crops/Neo-Assyrian/TUM/AO.9073_0255_TUM.png,TUM,Neo-Assyrian,AO.9073,imgs/AO.9073.jpg,annotations/gt_AO.9073.txt,True,True,155,train
+sign_crops/Middle Assyrian/_UD×(U.U.U)_/BM.121034_0229__UD×(U.U.U)_.png,_UD×(U.U.U)_,Middle Assyrian,BM.121034,imgs/BM.121034.jpg,annotations/gt_BM.121034.txt,True,True,202,train
+sign_crops/Persian/TUR/YBC.4111_0071_TUR.png,TUR,Persian,YBC.4111,imgs/YBC.4111.jpg,annotations/gt_YBC.4111.txt,True,True,156,train
+sign_crops/Ur III/_SAL.TUG₂_/HS.1311_0032__SAL.TUG₂_.png,_SAL.TUG₂_,Ur III,HS.1311,imgs/HS.1311.jpg,annotations/gt_HS.1311.txt,True,True,193,train
+sign_crops/Neo-Assyrian/AŠ/K.4003_0239_AŠ.png,AŠ,Neo-Assyrian,K.4003,imgs/K.4003.jpg,annotations/gt_K.4003.txt,True,True,14,train
+sign_crops/Middle Assyrian/MU/VAT.9304_0099_MU.png,MU,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,117,train
+"sign_crops/Neo-Assyrian/I/1881,0204.151_0002_I.png",I,Neo-Assyrian,"1881,0204.151","imgs/1881,0204.151.jpg","annotations/gt_1881,0204.151.txt",True,True,72,train
+sign_crops/Old Babylonian/UD/IM.58531_0054_UD.png,UD,Old Babylonian,IM.58531,imgs/IM.58531.jpg,annotations/gt_IM.58531.txt,True,True,159,train
+sign_crops/Neo-Babylonian/TUR/HS.452_0475_TUR.png,TUR,Neo-Babylonian,HS.452,imgs/HS.452.jpg,annotations/gt_HS.452.txt,True,True,156,train
+sign_crops/Neo-Babylonian/PA/YBC.9120_0297_PA.png,PA,Neo-Babylonian,YBC.9120,imgs/YBC.9120.jpg,annotations/gt_YBC.9120.txt,True,True,128,train
+sign_crops/Ur III/diš/HS.1238_0110_diš.png,diš,Ur III,HS.1238,imgs/HS.1238.jpg,annotations/gt_HS.1238.txt,True,True,206,train
+sign_crops/Middle Babylonian/DIŠ/BM.108874_0159_DIŠ.png,DIŠ,Middle Babylonian,BM.108874,imgs/BM.108874.jpg,annotations/gt_BM.108874.txt,True,True,33,train
+sign_crops/Persian/MU/YBC.3872_0006_MU.png,MU,Persian,YBC.3872,imgs/YBC.3872.jpg,annotations/gt_YBC.3872.txt,True,True,117,train
+sign_crops/Old Assyrian/diš/NBC.3671_0001_DIŠ.png,diš,Old Assyrian,NBC.3671,imgs/NBC.3671.jpg,annotations/gt_NBC.3671.txt,True,True,206,train
+sign_crops/Ur III/TI/HS.1317_0013_TI.png,TI,Ur III,HS.1317,imgs/HS.1317.jpg,annotations/gt_HS.1317.txt,True,True,150,train
+sign_crops/Old Babylonian/UM/YBC.6142_0008_UM.png,UM,Old Babylonian,YBC.6142,imgs/YBC.6142.jpg,annotations/gt_YBC.6142.txt,True,True,160,train
+sign_crops/Ur III/u/HS.1175_0070_u.png,u,Ur III,HS.1175,imgs/HS.1175.jpg,annotations/gt_HS.1175.txt,True,True,208,train
+sign_crops/Late Babylonian/MI/BM.34780_0028_MI.png,MI,Late Babylonian,BM.34780,imgs/BM.34780.jpg,annotations/gt_BM.34780.txt,True,True,115,train
+sign_crops/Old Babylonian/ZE₂/CBS.112_0253_ZE₂.png,ZE₂,Old Babylonian,CBS.112,imgs/CBS.112.jpg,annotations/gt_CBS.112.txt,True,True,168,train
+sign_crops/Old Babylonian/UM/YBC.5705_0025_UM.png,UM,Old Babylonian,YBC.5705,imgs/YBC.5705.jpg,annotations/gt_YBC.5705.txt,True,True,160,train
+sign_crops/Middle Babylonian/HI/U.30506_0033_HI.png,HI,Middle Babylonian,U.30506,imgs/U.30506.jpg,annotations/gt_U.30506.txt,True,True,69,train
+sign_crops/Neo-Assyrian/ŠU/Rm-II.229_0012_ŠU.png,ŠU,Neo-Assyrian,Rm-II.229,imgs/Rm-II.229.jpg,annotations/gt_Rm-II.229.txt,True,True,216,train
+sign_crops/Neo-Assyrian/TA/K.4003_0189_TA.png,TA,Neo-Assyrian,K.4003,imgs/K.4003.jpg,annotations/gt_K.4003.txt,True,True,145,train
+sign_crops/Persian/KUR/YBC.4093_0121_KUR.png,KUR,Persian,YBC.4093,imgs/YBC.4093.jpg,annotations/gt_YBC.4093.txt,True,True,94,train
+sign_crops/Neo-Assyrian/E/DT.42_0101_E.png,E,Neo-Assyrian,DT.42,imgs/DT.42.jpg,annotations/gt_DT.42.txt,True,True,39,train
+sign_crops/Old Assyrian/UŠ/HS.440_0064_UŠ.png,UŠ,Old Assyrian,HS.440,imgs/HS.440.jpg,annotations/gt_HS.440.txt,True,True,164,train
+sign_crops/Old Assyrian/IM/NBC.3871_0014_IM.png,IM,Old Assyrian,NBC.3871,imgs/NBC.3871.jpg,annotations/gt_NBC.3871.txt,True,True,79,train
+sign_crops/Middle Assyrian/KID/VAT.9308_0066_KID.png,KID,Middle Assyrian,VAT.9308,imgs/VAT.9308.jpg,annotations/gt_VAT.9308.txt,True,True,90,train
+sign_crops/Old Babylonian/TI/YBC.5726_0094_TI.png,TI,Old Babylonian,YBC.5726,imgs/YBC.5726.jpg,annotations/gt_YBC.5726.txt,True,True,150,train
+sign_crops/Neo-Babylonian/AN/K.128_0542_AN.png,AN,Neo-Babylonian,K.128,imgs/K.128.jpg,annotations/gt_K.128.txt,True,True,10,train
+sign_crops/Old Babylonian/NE/YBC.6383_0013_NE.png,NE,Old Babylonian,YBC.6383,imgs/YBC.6383.jpg,annotations/gt_YBC.6383.txt,True,True,123,train
+sign_crops/Hellenistic/DIŠ/BM.30117_0550_DIŠ.png,DIŠ,Hellenistic,BM.30117,imgs/BM.30117.jpg,annotations/gt_BM.30117.txt,True,True,33,train
+sign_crops/Middle Assyrian/_HI×NUN_/VAT.8875_1779__HI×NUN_.png,_HI×NUN_,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,182,train
+sign_crops/Neo-Babylonian/ME/IM.57835_0016_ME.png,ME,Neo-Babylonian,IM.57835,imgs/IM.57835.jpg,annotations/gt_IM.57835.txt,True,True,112,train
+sign_crops/Late Babylonian/NA/BM.34218_0071_NA.png,,Late Babylonian,BM.34218,imgs/BM.34218.jpg,annotations/gt_BM.34218.txt,True,True,120,train
+sign_crops/Neo-Babylonian/GUR/YBC.4024_0191_GUR.png,GUR,Neo-Babylonian,YBC.4024,imgs/YBC.4024.jpg,annotations/gt_YBC.4024.txt,True,True,64,train
+sign_crops/Old Babylonian/TI/BM.38325_0013_TI.png,TI,Old Babylonian,BM.38325,imgs/BM.38325.jpg,annotations/gt_BM.38325.txt,True,True,150,train
+sign_crops/Old Babylonian/NA/HS.2086_0312_NA.png,,Old Babylonian,HS.2086,imgs/HS.2086.jpg,annotations/gt_HS.2086.txt,True,True,120,train
+sign_crops/Neo-Assyrian/ZI/K.9501_0005_ZI.png,ZI,Neo-Assyrian,K.9501,imgs/K.9501.jpg,annotations/gt_K.9501.txt,True,True,169,train
+sign_crops/Persian/DIŠ/YBC.4023_0128_DIŠ.png,DIŠ,Persian,YBC.4023,imgs/YBC.4023.jpg,annotations/gt_YBC.4023.txt,True,True,33,train
+sign_crops/Middle Assyrian/TE/BM.122625_0398_TE.png,TE,Middle Assyrian,BM.122625,imgs/BM.122625.jpg,annotations/gt_BM.122625.txt,True,True,149,train
+sign_crops/Middle Assyrian/UD/VAT.8875_1369_UD.png,UD,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,159,train
+sign_crops/Neo-Babylonian/NA/GCBC.498_0003_NA.png,,Neo-Babylonian,GCBC.498,imgs/GCBC.498.jpg,annotations/gt_GCBC.498.txt,True,True,120,train
+sign_crops/Middle Assyrian/GAL/VAT.9307_1147_GAL.png,GAL,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,48,train
+sign_crops/Hellenistic/MU/MLC.2130_0578_MU.png,MU,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,117,train
+sign_crops/Middle Babylonian/IB/HS.2943_0028_IB.png,IB,Middle Babylonian,HS.2943,imgs/HS.2943.jpg,annotations/gt_HS.2943.txt,True,True,74,train
+sign_crops/Hellenistic/_U.U_/BM.34035_0504__U.U_.png,_U.U_,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,200,train
+sign_crops/Old Babylonian/NI/YBC.4379_0016_NI.png,NI,Old Babylonian,YBC.4379,imgs/YBC.4379.jpg,annotations/gt_YBC.4379.txt,True,True,124,train
+sign_crops/Middle Assyrian/GIŠ/VAT.8875_1008_GIŠ.png,GIŠ,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,59,train
+sign_crops/Old Babylonian/DUB/IM.58712_0069_DUB.png,DUB,Old Babylonian,IM.58712,imgs/IM.58712.jpg,annotations/gt_IM.58712.txt,True,True,35,train
+sign_crops/Neo-Assyrian/RA/ND.6200_0148_RA.png,RA,Neo-Assyrian,ND.6200,imgs/ND.6200.jpg,annotations/gt_ND.6200.txt,True,True,131,train
+sign_crops/Parthian/MIN/BM.45947_0002_MIN.png,MIN,Parthian,BM.45947,imgs/BM.45947.jpg,annotations/gt_BM.45947.txt,True,True,116,train
+sign_crops/Middle Assyrian/MIN/VAT.9304_0363_MIN.png,MIN,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,116,train
+sign_crops/Parthian/EN/BM.40068_0064_EN.png,EN,Parthian,BM.40068,imgs/BM.40068.jpg,annotations/gt_BM.40068.txt,True,True,41,train
+sign_crops/Ur III/GU₂/HS.1311_0112_GU₂.png,GU₂,Ur III,HS.1311,imgs/HS.1311.jpg,annotations/gt_HS.1311.txt,True,True,66,train
+sign_crops/Parthian/HI/BM.41780_0054_HI.png,HI,Parthian,BM.41780,imgs/BM.41780.jpg,annotations/gt_BM.41780.txt,True,True,69,train
+sign_crops/Old Babylonian/DIŠ/HS.2025_0010_DIŠ.png,DIŠ,Old Babylonian,HS.2025,imgs/HS.2025.jpg,annotations/gt_HS.2025.txt,True,True,33,train
+sign_crops/Old Assyrian/ŠU/HS.294_0073_ŠU.png,ŠU,Old Assyrian,HS.294,imgs/HS.294.jpg,annotations/gt_HS.294.txt,True,True,216,train
+sign_crops/Persian/URU/HS.450_0241_URU.png,URU,Persian,HS.450,imgs/HS.450.jpg,annotations/gt_HS.450.txt,True,True,163,train
+sign_crops/Neo-Babylonian/KI/YBC.3605_0003_KI.png,KI,Neo-Babylonian,YBC.3605,imgs/YBC.3605.jpg,annotations/gt_YBC.3605.txt,True,True,89,train
+sign_crops/Neo-Babylonian/GAŠAN/YBC.4087_0063_GAŠAN.png,GAŠAN,Neo-Babylonian,YBC.4087,imgs/YBC.4087.jpg,annotations/gt_YBC.4087.txt,True,True,53,train
+sign_crops/Old Babylonian/KU/HS.2085_0005_KU.png,KU,Old Babylonian,HS.2085,imgs/HS.2085.jpg,annotations/gt_HS.2085.txt,True,True,92,train
+sign_crops/Old Babylonian/MU/IM.58392_0002_MU.png,MU,Old Babylonian,IM.58392,imgs/IM.58392.jpg,annotations/gt_IM.58392.txt,True,True,117,train
+sign_crops/Neo-Babylonian/ŠU₂/BM.33726_0002_ŠU₂.png,ŠU₂,Neo-Babylonian,BM.33726,imgs/BM.33726.jpg,annotations/gt_BM.33726.txt,True,True,217,train
+sign_crops/Neo-Assyrian/SUM/K.6400_0104_SUM.png,SUM,Neo-Assyrian,K.6400,imgs/K.6400.jpg,annotations/gt_K.6400.txt,True,True,143,train
+sign_crops/Old Babylonian/ŠA₃/YBC.6248_0042_ŠA₃.png,ŠA₃,Old Babylonian,YBC.6248,imgs/YBC.6248.jpg,annotations/gt_YBC.6248.txt,True,True,210,train
+sign_crops/Neo-Babylonian/_UD×(U.U.U)_/GCBC.118_0003__UD×(U.U.U)_.png,_UD×(U.U.U)_,Neo-Babylonian,GCBC.118,imgs/GCBC.118.jpg,annotations/gt_GCBC.118.txt,True,True,202,train
+sign_crops/Neo-Assyrian/MEŠ/K.9159_0002_MEŠ.png,MEŠ,Neo-Assyrian,K.9159,imgs/K.9159.jpg,annotations/gt_K.9159.txt,True,True,114,train
+sign_crops/Old Babylonian/_EN.ZU_/HS.2075_0052__EN.ZU_.png,_EN.ZU_,Old Babylonian,HS.2075,imgs/HS.2075.jpg,annotations/gt_HS.2075.txt,True,True,177,train
+sign_crops/Old Babylonian/UM/YBC.6147_0019_UM.png,UM,Old Babylonian,YBC.6147,imgs/YBC.6147.jpg,annotations/gt_YBC.6147.txt,True,True,160,train
+sign_crops/Ur III/MU/HS.1064_0019_MU.png,MU,Ur III,HS.1064,imgs/HS.1064.jpg,annotations/gt_HS.1064.txt,True,True,117,train
+sign_crops/Middle Assyrian/ZU/VAT.8875_0341_ZU.png,ZU,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,171,train
+sign_crops/Hellenistic/LUL/BM.34703_0374_LUL.png,LUL,Hellenistic,BM.34703,imgs/BM.34703.jpg,annotations/gt_BM.34703.txt,True,True,103,train
+sign_crops/Ur III/NA/HS.1307_0048_NA.png,,Ur III,HS.1307,imgs/HS.1307.jpg,annotations/gt_HS.1307.txt,True,True,120,train
+sign_crops/Middle Assyrian/MA/BM.122625_0151_MA.png,MA,Middle Assyrian,BM.122625,imgs/BM.122625.jpg,annotations/gt_BM.122625.txt,True,True,106,train
+sign_crops/Persian/SU/YBC.3836_0094_SU.png,SU,Persian,YBC.3836,imgs/YBC.3836.jpg,annotations/gt_YBC.3836.txt,True,True,142,train
+sign_crops/Middle Assyrian/AN/VAT.9304_0717_AN.png,AN,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,10,train
+sign_crops/Neo-Babylonian/DIŠ/HS.458_0296_DIŠ.png,DIŠ,Neo-Babylonian,HS.458,imgs/HS.458.jpg,annotations/gt_HS.458.txt,True,True,33,train
+sign_crops/Late Babylonian/NI/BM.34780_0052_NI.png,NI,Late Babylonian,BM.34780,imgs/BM.34780.jpg,annotations/gt_BM.34780.txt,True,True,124,train
+sign_crops/Old Assyrian/_IGI.DIB_/HS.362_0010__IGI.DIB_.png,_IGI.DIB_,Old Assyrian,HS.362,imgs/HS.362.jpg,annotations/gt_HS.362.txt,True,True,184,train
+sign_crops/Neo-Babylonian/BAD/BM.35790_0003_BAD.png,BAD,Neo-Babylonian,BM.35790,imgs/BM.35790.jpg,annotations/gt_BM.35790.txt,True,True,19,train
+sign_crops/Neo-Assyrian/LA/K.8790_0002_LA.png,LA,Neo-Assyrian,K.8790,imgs/K.8790.jpg,annotations/gt_K.8790.txt,True,True,96,train
+sign_crops/Old Babylonian/A/YBC.5763_0069_A.png,A,Old Babylonian,YBC.5763,imgs/YBC.5763.jpg,annotations/gt_YBC.5763.txt,True,True,1,train
+sign_crops/Old Babylonian/LI/YBC.5674_0068_LI.png,LI,Old Babylonian,YBC.5674,imgs/YBC.5674.jpg,annotations/gt_YBC.5674.txt,True,True,100,train
+sign_crops/Old Babylonian/BI/YBC.5721_0063_BI.png,BI,Old Babylonian,YBC.5721,imgs/YBC.5721.jpg,annotations/gt_YBC.5721.txt,True,True,23,train
+sign_crops/Neo-Babylonian/MUŠ/BM.33337_0001_MUŠ.png,MUŠ,Neo-Babylonian,BM.33337,imgs/BM.33337.jpg,annotations/gt_BM.33337.txt,True,True,118,train
+sign_crops/Neo-Babylonian/_U.5(DIŠ)_/BM.45642_0080__U.5(DIŠ)_.png,_U.5(DIŠ)_,Neo-Babylonian,BM.45642,imgs/BM.45642.jpg,annotations/gt_BM.45642.txt,True,True,196,train
+sign_crops/Middle Assyrian/_GA₂×AN_/VAT.9304_0059__GA₂×AN_.png,_GA₂×AN_,Middle Assyrian,VAT.9304,imgs/VAT.9304.jpg,annotations/gt_VAT.9304.txt,True,True,178,train
+sign_crops/Neo-Babylonian/ZU/BM.38287_0201_ZU.png,ZU,Neo-Babylonian,BM.38287,imgs/BM.38287.jpg,annotations/gt_BM.38287.txt,True,True,171,train
+sign_crops/Hellenistic/KI/BM.34035_0135_KI.png,KI,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,89,train
+sign_crops/Middle Babylonian/PA/UM.29-15-399_0003_PA.png,PA,Middle Babylonian,UM.29-15-399,imgs/UM.29-15-399.jpg,annotations/gt_UM.29-15-399.txt,True,True,128,train
+sign_crops/Presargonic/UŠ/MLC.1497_0261_UŠ.png,UŠ,Presargonic,MLC.1497,imgs/MLC.1497.jpg,annotations/gt_MLC.1497.txt,True,True,164,train
+sign_crops/Neo-Assyrian/AN/K.3373_0004_AN.png,AN,Neo-Assyrian,K.3373,imgs/K.3373.jpg,annotations/gt_K.3373.txt,True,True,10,train
+sign_crops/Neo-Babylonian/LU₂/NBC.1089_0001_LU₂.png,LU₂,Neo-Babylonian,NBC.1089,imgs/NBC.1089.jpg,annotations/gt_NBC.1089.txt,True,True,105,train
+sign_crops/Neo-Babylonian/DIŠ/HS.454_0304_DIŠ.png,DIŠ,Neo-Babylonian,HS.454,imgs/HS.454.jpg,annotations/gt_HS.454.txt,True,True,33,train
+sign_crops/Old Babylonian/RA/U.30627_0047_RA.png,RA,Old Babylonian,U.30627,imgs/U.30627.jpg,annotations/gt_U.30627.txt,True,True,131,train
+sign_crops/Neo-Assyrian/UD/K.6393_0247_UD.png,UD,Neo-Assyrian,K.6393,imgs/K.6393.jpg,annotations/gt_K.6393.txt,True,True,159,train
+sign_crops/Old Assyrian/MA/NBC.4016_0337_MA.png,MA,Old Assyrian,NBC.4016,imgs/NBC.4016.jpg,annotations/gt_NBC.4016.txt,True,True,106,train
+sign_crops/Old Babylonian/NE/IM.58712_0008_NE.png,NE,Old Babylonian,IM.58712,imgs/IM.58712.jpg,annotations/gt_IM.58712.txt,True,True,123,train
+sign_crops/Neo-Assyrian/KA/K.127_0199_KA.png,KA,Neo-Assyrian,K.127,imgs/K.127.jpg,annotations/gt_K.127.txt,True,True,84,train
+sign_crops/Old Babylonian/UR/YBC.5698_0055_UR.png,UR,Old Babylonian,YBC.5698,imgs/YBC.5698.jpg,annotations/gt_YBC.5698.txt,True,True,162,train
+sign_crops/Old Babylonian/LUGAL/YBC.6248_0059_LUGAL.png,LUGAL,Old Babylonian,YBC.6248,imgs/YBC.6248.jpg,annotations/gt_YBC.6248.txt,True,True,102,train
+sign_crops/Neo-Assyrian/U/K.127_0301_U.png,U,Neo-Assyrian,K.127,imgs/K.127.jpg,annotations/gt_K.127.txt,True,True,157,train
+sign_crops/Ur III/_IGI.UR_/MLC.26_0161__IGI.UR_.png,_IGI.UR_,Ur III,MLC.26,imgs/MLC.26.jpg,annotations/gt_MLC.26.txt,True,True,186,train
+sign_crops/Middle Babylonian/DI/HS.1885_0353_DI.png,DI,Middle Babylonian,HS.1885,imgs/HS.1885.jpg,annotations/gt_HS.1885.txt,True,True,28,train
+sign_crops/Old Babylonian/I/YBC.5175_0069_I.png,I,Old Babylonian,YBC.5175,imgs/YBC.5175.jpg,annotations/gt_YBC.5175.txt,True,True,72,train
+sign_crops/Middle Babylonian/SU/BM.108874_0654_SU.png,SU,Middle Babylonian,BM.108874,imgs/BM.108874.jpg,annotations/gt_BM.108874.txt,True,True,142,train
+sign_crops/Neo-Assyrian/UD/BM.98505_0003_UD.png,UD,Neo-Assyrian,BM.98505,imgs/BM.98505.jpg,annotations/gt_BM.98505.txt,True,True,159,train
+sign_crops/Old Babylonian/I/YBC.7191_0082_I.png,I,Old Babylonian,YBC.7191,imgs/YBC.7191.jpg,annotations/gt_YBC.7191.txt,True,True,72,train
+sign_crops/Old Babylonian/RU/YBC.4598_0005_RU.png,RU,Old Babylonian,YBC.4598,imgs/YBC.4598.jpg,annotations/gt_YBC.4598.txt,True,True,133,train
+sign_crops/Neo-Assyrian/ZU/AO.9073_0028_ZU.png,ZU,Neo-Assyrian,AO.9073,imgs/AO.9073.jpg,annotations/gt_AO.9073.txt,True,True,171,train
+sign_crops/Middle Assyrian/DIŠ/VAT.9416_1397_DIŠ.png,DIŠ,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,33,train
+sign_crops/Neo-Babylonian/A/HS.452_0408_A.png,A,Neo-Babylonian,HS.452,imgs/HS.452.jpg,annotations/gt_HS.452.txt,True,True,1,train
+sign_crops/Neo-Babylonian/RU/CBS.1203_0051_RU.png,RU,Neo-Babylonian,CBS.1203,imgs/CBS.1203.jpg,annotations/gt_CBS.1203.txt,True,True,133,train
+sign_crops/Hellenistic/MU/NCBT.1961_0425_MU.png,MU,Hellenistic,NCBT.1961,imgs/NCBT.1961.jpg,annotations/gt_NCBT.1961.txt,True,True,117,train
+sign_crops/Presargonic/_U.U.U_/MLC.1473_0001__U.U.U_.png,_U.U.U_,Presargonic,MLC.1473,imgs/MLC.1473.jpg,annotations/gt_MLC.1473.txt,True,True,199,train
+sign_crops/Neo-Assyrian/MEŠ/DT.259_0001_MEŠ.png,MEŠ,Neo-Assyrian,DT.259,imgs/DT.259.jpg,annotations/gt_DT.259.txt,True,True,114,train
+sign_crops/Old Babylonian/PAP/YBC.5710_0046_PAP.png,PAP,Old Babylonian,YBC.5710,imgs/YBC.5710.jpg,annotations/gt_YBC.5710.txt,True,True,129,train
+sign_crops/Old Babylonian/LU/YBC.7073_0116_LU.png,LU,Old Babylonian,YBC.7073,imgs/YBC.7073.jpg,annotations/gt_YBC.7073.txt,True,True,101,train
+sign_crops/Neo-Assyrian/NU/CBS.1516_0573_NU.png,NU,Neo-Assyrian,CBS.1516,imgs/CBS.1516.jpg,annotations/gt_CBS.1516.txt,True,True,126,train
+sign_crops/Ur III/diš/HS.1151_0063_diš.png,diš,Ur III,HS.1151,imgs/HS.1151.jpg,annotations/gt_HS.1151.txt,True,True,206,train
+sign_crops/Parthian/NA/BM.33013_0013_NA.png,,Parthian,BM.33013,imgs/BM.33013.jpg,annotations/gt_BM.33013.txt,True,True,120,train
+sign_crops/Middle Assyrian/AN/VAT.9416_0604_AN.png,AN,Middle Assyrian,VAT.9416,imgs/VAT.9416.jpg,annotations/gt_VAT.9416.txt,True,True,10,train
+sign_crops/Neo-Babylonian/TA/BM.34679_0221_TA.png,TA,Neo-Babylonian,BM.34679,imgs/BM.34679.jpg,annotations/gt_BM.34679.txt,True,True,145,train
+sign_crops/Old Assyrian/NU/NBC.4017_0247_NU.png,NU,Old Assyrian,NBC.4017,imgs/NBC.4017.jpg,annotations/gt_NBC.4017.txt,True,True,126,train
+sign_crops/Neo-Assyrian/MA/K.20088_0001_MA.png,MA,Neo-Assyrian,K.20088,imgs/K.20088.jpg,annotations/gt_K.20088.txt,True,True,106,train
+sign_crops/Old Babylonian/I/YBC.4642_0165_I.png,I,Old Babylonian,YBC.4642,imgs/YBC.4642.jpg,annotations/gt_YBC.4642.txt,True,True,72,train
+sign_crops/Late Babylonian/KU/BM.33016_0109_KU.png,KU,Late Babylonian,BM.33016,imgs/BM.33016.jpg,annotations/gt_BM.33016.txt,True,True,92,train
+sign_crops/Neo-Babylonian/A/GCBC.243_0003_A.png,A,Neo-Babylonian,GCBC.243,imgs/GCBC.243.jpg,annotations/gt_GCBC.243.txt,True,True,1,train
+sign_crops/Middle Assyrian/A/BM.122625_0247_A.png,A,Middle Assyrian,BM.122625,imgs/BM.122625.jpg,annotations/gt_BM.122625.txt,True,True,1,train
+sign_crops/Old Assyrian/ZI/NBC.1751_0010_ZI.png,ZI,Old Assyrian,NBC.1751,imgs/NBC.1751.jpg,annotations/gt_NBC.1751.txt,True,True,169,train
+sign_crops/Middle Assyrian/SAL/VAT.8875_1302_SAL.png,SAL,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,136,train
+sign_crops/Old Babylonian/TUM/YBC.9091_0014_TUM.png,TUM,Old Babylonian,YBC.9091,imgs/YBC.9091.jpg,annotations/gt_YBC.9091.txt,True,True,155,train
+sign_crops/Old Babylonian/DAM/HS.2119_0035_DAM.png,DAM,Old Babylonian,HS.2119,imgs/HS.2119.jpg,annotations/gt_HS.2119.txt,True,True,26,train
+sign_crops/Persian/A₂/YBC.4045_0109_A₂.png,A₂,Persian,YBC.4045,imgs/YBC.4045.jpg,annotations/gt_YBC.4045.txt,True,True,17,train
+sign_crops/Old Babylonian/A/IM.58685_0003_A.png,A,Old Babylonian,IM.58685,imgs/IM.58685.jpg,annotations/gt_IM.58685.txt,True,True,1,train
+sign_crops/Middle Assyrian/_KI.MIN_/VAT.8875_0698__KI.MIN_.png,_KI.MIN_,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,188,train
+sign_crops/Persian/DIŠ/YBC.4093_0158_DIŠ.png,DIŠ,Persian,YBC.4093,imgs/YBC.4093.jpg,annotations/gt_YBC.4093.txt,True,True,33,train
+sign_crops/Neo-Assyrian/KI/IM.67570_0001_KI.png,KI,Neo-Assyrian,IM.67570,imgs/IM.67570.jpg,annotations/gt_IM.67570.txt,True,True,89,train
+sign_crops/Ur III/SA/HS.1082_0066_SA.png,SA,Ur III,HS.1082,imgs/HS.1082.jpg,annotations/gt_HS.1082.txt,True,True,134,train
+sign_crops/Old Assyrian/HA/HS.294_0030_HA.png,HA,Old Assyrian,HS.294,imgs/HS.294.jpg,annotations/gt_HS.294.txt,True,True,67,train
+sign_crops/Neo-Babylonian/ERIN₂/BM.40518_0017_ERIN₂.png,ERIN₂,Neo-Babylonian,BM.40518,imgs/BM.40518.jpg,annotations/gt_BM.40518.txt,True,True,42,train
+sign_crops/Old Babylonian/IGI/YBC.5721_0122_IGI.png,IGI,Old Babylonian,YBC.5721,imgs/YBC.5721.jpg,annotations/gt_YBC.5721.txt,True,True,76,train
+sign_crops/Middle Babylonian/NA/CBS.3558_0021_NA.png,,Middle Babylonian,CBS.3558,imgs/CBS.3558.jpg,annotations/gt_CBS.3558.txt,True,True,120,train
+sign_crops/Hellenistic/HU/NCBT.1961_0016_HU.png,HU,Hellenistic,NCBT.1961,imgs/NCBT.1961.jpg,annotations/gt_NCBT.1961.txt,True,True,71,train
+sign_crops/Middle Assyrian/MA/VAT.9307_0936_MA.png,MA,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,106,train
+sign_crops/Old Babylonian/KIN/YBC.4598_0099_KIN.png,KIN,Old Babylonian,YBC.4598,imgs/YBC.4598.jpg,annotations/gt_YBC.4598.txt,True,True,91,train
+sign_crops/Neo-Babylonian/A₂/K.9008_0005_A₂.png,A₂,Neo-Babylonian,K.9008,imgs/K.9008.jpg,annotations/gt_K.9008.txt,True,True,17,train
+sign_crops/Neo-Babylonian/AK/CBS.26_0023_AK.png,AK,Neo-Babylonian,CBS.26,imgs/CBS.26.jpg,annotations/gt_CBS.26.txt,True,True,6,train
+sign_crops/Neo-Babylonian/KA₂/BM.38287_0223_KA₂.png,KA₂,Neo-Babylonian,BM.38287,imgs/BM.38287.jpg,annotations/gt_BM.38287.txt,True,True,88,train
+sign_crops/Neo-Assyrian/MU/Sm.817_0003_MU.png,MU,Neo-Assyrian,Sm.817,imgs/Sm.817.jpg,annotations/gt_Sm.817.txt,True,True,117,train
+sign_crops/Old Babylonian/AŠ/YBC.8532_0037_AŠ.png,AŠ,Old Babylonian,YBC.8532,imgs/YBC.8532.jpg,annotations/gt_YBC.8532.txt,True,True,14,train
+sign_crops/Hellenistic/ŠU₂/BM.35660_0000_ŠU₂.png,ŠU₂,Hellenistic,BM.35660,imgs/BM.35660.jpg,annotations/gt_BM.35660.txt,True,True,217,train
+sign_crops/Old Assyrian/KU₃/NBC.1744_0033_KU₃.png,KU₃,Old Assyrian,NBC.1744,imgs/NBC.1744.jpg,annotations/gt_NBC.1744.txt,True,True,95,train
+sign_crops/Old Babylonian/TUK/CBS.1208_0038_TUK.png,TUK,Old Babylonian,CBS.1208,imgs/CBS.1208.jpg,annotations/gt_CBS.1208.txt,True,True,154,train
+sign_crops/Old Babylonian/ŠU/YBC.5684_0040_ŠU.png,ŠU,Old Babylonian,YBC.5684,imgs/YBC.5684.jpg,annotations/gt_YBC.5684.txt,True,True,216,train
+sign_crops/Presargonic/AL/BM.29982_0029_AL.png,AL,Presargonic,BM.29982,imgs/BM.29982.jpg,annotations/gt_BM.29982.txt,True,True,7,train
+sign_crops/Neo-Assyrian/TA/ND.6200_0049_TA.png,TA,Neo-Assyrian,ND.6200,imgs/ND.6200.jpg,annotations/gt_ND.6200.txt,True,True,145,train
+sign_crops/Old Babylonian/A/YBC.5730_0080_A.png,A,Old Babylonian,YBC.5730,imgs/YBC.5730.jpg,annotations/gt_YBC.5730.txt,True,True,1,train
+sign_crops/Old Babylonian/BAD/IM.58531_0036_BAD.png,BAD,Old Babylonian,IM.58531,imgs/IM.58531.jpg,annotations/gt_IM.58531.txt,True,True,19,train
+sign_crops/Middle Babylonian/A/CBS.15203_0191_A.png,A,Middle Babylonian,CBS.15203,imgs/CBS.15203.jpg,annotations/gt_CBS.15203.txt,True,True,1,train
+sign_crops/Neo-Assyrian/KI/K.3414_0039_KI.png,KI,Neo-Assyrian,K.3414,imgs/K.3414.jpg,annotations/gt_K.3414.txt,True,True,89,train
+sign_crops/Middle Assyrian/HA/VAT.9307_0923_HA.png,HA,Middle Assyrian,VAT.9307,imgs/VAT.9307.jpg,annotations/gt_VAT.9307.txt,True,True,67,train
+sign_crops/Old Assyrian/BU/HS.367_0065_BU.png,BU,Old Assyrian,HS.367,imgs/HS.367.jpg,annotations/gt_HS.367.txt,True,True,24,train
+sign_crops/Hellenistic/RU/K.3753_0538_RU.png,RU,Hellenistic,K.3753,imgs/K.3753.jpg,annotations/gt_K.3753.txt,True,True,133,train
+sign_crops/Parthian/DIN/BM.33013_0019_DIN.png,DIN,Parthian,BM.33013,imgs/BM.33013.jpg,annotations/gt_BM.33013.txt,True,True,32,train
+sign_crops/Late Babylonian/ZA/BM.114072_0025_ZA.png,ZA,Late Babylonian,BM.114072,imgs/BM.114072.jpg,annotations/gt_BM.114072.txt,True,True,166,train
+sign_crops/Ur III/SILA₃/HS.1309_0058_SILA₃.png,SILA₃,Ur III,HS.1309,imgs/HS.1309.jpg,annotations/gt_HS.1309.txt,True,True,141,train
+sign_crops/Middle Babylonian/AB/HS.1895_0043_AB.png,AB,Middle Babylonian,HS.1895,imgs/HS.1895.jpg,annotations/gt_HS.1895.txt,True,True,2,train
+sign_crops/Neo-Babylonian/UD/BM.40216_0088_UD.png,UD,Neo-Babylonian,BM.40216,imgs/BM.40216.jpg,annotations/gt_BM.40216.txt,True,True,159,train
+sign_crops/Neo-Babylonian/GAR/K.2936_0002_GAR.png,GAR,Neo-Babylonian,K.2936,imgs/K.2936.jpg,annotations/gt_K.2936.txt,True,True,51,train
+sign_crops/Neo-Babylonian/RA/BM.41003_0001_RA.png,RA,Neo-Babylonian,BM.41003,imgs/BM.41003.jpg,annotations/gt_BM.41003.txt,True,True,131,train
+sign_crops/Old Assyrian/NU/NBC.1740_0090_NU.png,NU,Old Assyrian,NBC.1740,imgs/NBC.1740.jpg,annotations/gt_NBC.1740.txt,True,True,126,train
+sign_crops/Persian/NU/HS.450_0135_NU.png,NU,Persian,HS.450,imgs/HS.450.jpg,annotations/gt_HS.450.txt,True,True,126,train
+sign_crops/Old Assyrian/E₂/NBC.1681_0026_E₂.png,E₂,Old Assyrian,NBC.1681,imgs/NBC.1681.jpg,annotations/gt_NBC.1681.txt,True,True,45,train
+sign_crops/Old Babylonian/NI/HS.2363_0138_NI.png,NI,Old Babylonian,HS.2363,imgs/HS.2363.jpg,annotations/gt_HS.2363.txt,True,True,124,train
+sign_crops/Middle Babylonian/DU/BM.108874_0069_DU.png,DU,Middle Babylonian,BM.108874,imgs/BM.108874.jpg,annotations/gt_BM.108874.txt,True,True,34,train
+sign_crops/Persian/NU/YBC.3836_0187_NU.png,NU,Persian,YBC.3836,imgs/YBC.3836.jpg,annotations/gt_YBC.3836.txt,True,True,126,train
+sign_crops/Old Babylonian/KA/YBC.5732_0181_KA.png,KA,Old Babylonian,YBC.5732,imgs/YBC.5732.jpg,annotations/gt_YBC.5732.txt,True,True,84,train
+sign_crops/Hellenistic/KA/BM.34035_0089_KA.png,KA,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,84,train
+sign_crops/Neo-Assyrian/E/K.6400_0027_E.png,E,Neo-Assyrian,K.6400,imgs/K.6400.jpg,annotations/gt_K.6400.txt,True,True,39,train
+sign_crops/Neo-Babylonian/TAR/K.20_0069_TAR.png,TAR,Neo-Babylonian,K.20,imgs/K.20.jpg,annotations/gt_K.20.txt,True,True,148,train
+sign_crops/Old Babylonian/UD/YBC.12303_0022_UD.png,UD,Old Babylonian,YBC.12303,imgs/YBC.12303.jpg,annotations/gt_YBC.12303.txt,True,True,159,train
+sign_crops/Middle Assyrian/E/VAT.8875_0175_E.png,E,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,39,train
+sign_crops/Neo-Assyrian/ŠU/MGT.3_0095_ŠU.png,ŠU,Neo-Assyrian,MGT.3,imgs/MGT.3.jpg,annotations/gt_MGT.3.txt,True,True,216,train
+"sign_crops/Neo-Babylonian/DAR/1881,0727.205_0036_DAR.png",DAR,Neo-Babylonian,"1881,0727.205","imgs/1881,0727.205.jpg","annotations/gt_1881,0727.205.txt",True,True,27,train
+sign_crops/Neo-Babylonian/BAD/BM.46596_0002_BAD.png,BAD,Neo-Babylonian,BM.46596,imgs/BM.46596.jpg,annotations/gt_BM.46596.txt,True,True,19,train
+sign_crops/Neo-Assyrian/LUGAL/Sm.902_0003_LUGAL.png,LUGAL,Neo-Assyrian,Sm.902,imgs/Sm.902.jpg,annotations/gt_Sm.902.txt,True,True,102,train
+sign_crops/Neo-Assyrian/NUN/K.4063_0015_NUN.png,NUN,Neo-Assyrian,K.4063,imgs/K.4063.jpg,annotations/gt_K.4063.txt,True,True,127,train
+sign_crops/Neo-Babylonian/I/EAH.202_0160_I.png,I,Neo-Babylonian,EAH.202,imgs/EAH.202.jpg,annotations/gt_EAH.202.txt,True,True,72,train
+sign_crops/Old Babylonian/NI/HS.2078_0213_NI.png,NI,Old Babylonian,HS.2078,imgs/HS.2078.jpg,annotations/gt_HS.2078.txt,True,True,124,train
+sign_crops/Neo-Babylonian/KI/CBS.733_0081_KI.png,KI,Neo-Babylonian,CBS.733,imgs/CBS.733.jpg,annotations/gt_CBS.733.txt,True,True,89,train
+sign_crops/Ur III/TI/IM.136546_0006_TI.png,TI,Ur III,IM.136546,imgs/IM.136546.jpg,annotations/gt_IM.136546.txt,True,True,150,train
+sign_crops/Old Babylonian/SA/YBC.8447_0005_SA.png,SA,Old Babylonian,YBC.8447,imgs/YBC.8447.jpg,annotations/gt_YBC.8447.txt,True,True,134,train
+sign_crops/Old Babylonian/AN/HS.2078_0109_AN.png,AN,Old Babylonian,HS.2078,imgs/HS.2078.jpg,annotations/gt_HS.2078.txt,True,True,10,train
+sign_crops/Middle Assyrian/LU₂/BM.99037_0064_LU₂.png,LU₂,Middle Assyrian,BM.99037,imgs/BM.99037.jpg,annotations/gt_BM.99037.txt,True,True,105,train
+sign_crops/Middle Babylonian/HU/BM.108874_0289_HU.png,HU,Middle Babylonian,BM.108874,imgs/BM.108874.jpg,annotations/gt_BM.108874.txt,True,True,71,train
+sign_crops/Old Babylonian/A/HS.2121_0176_A.png,A,Old Babylonian,HS.2121,imgs/HS.2121.jpg,annotations/gt_HS.2121.txt,True,True,1,train
+sign_crops/Ur III/ŠE/HS.1132_0032_ŠE.png,ŠE,Ur III,HS.1132,imgs/HS.1132.jpg,annotations/gt_HS.1132.txt,True,True,212,train
+sign_crops/Persian/ŠU₂/YBC.3925_0271_ŠU₂.png,ŠU₂,Persian,YBC.3925,imgs/YBC.3925.jpg,annotations/gt_YBC.3925.txt,True,True,217,train
+sign_crops/Presargonic/LU₂/MLC.1499_0169_LU₂.png,LU₂,Presargonic,MLC.1499,imgs/MLC.1499.jpg,annotations/gt_MLC.1499.txt,True,True,105,train
+sign_crops/Old Assyrian/ZI/HS.368_0038_ZI.png,ZI,Old Assyrian,HS.368,imgs/HS.368.jpg,annotations/gt_HS.368.txt,True,True,169,train
+sign_crops/Old Babylonian/AN/IM.58381_0009_AN.png,AN,Old Babylonian,IM.58381,imgs/IM.58381.jpg,annotations/gt_IM.58381.txt,True,True,10,train
+sign_crops/Old Babylonian/DI/CBS.1208_0044_DI.png,DI,Old Babylonian,CBS.1208,imgs/CBS.1208.jpg,annotations/gt_CBS.1208.txt,True,True,28,train
+sign_crops/Ur III/A/U.16525_0036_A.png,A,Ur III,U.16525,imgs/U.16525.jpg,annotations/gt_U.16525.txt,True,True,1,train
+sign_crops/Presargonic/_DIŠ.DIŠ.DIŠ_/MLC.1497_0151__DIŠ.DIŠ.DIŠ_.png,_DIŠ.DIŠ.DIŠ_,Presargonic,MLC.1497,imgs/MLC.1497.jpg,annotations/gt_MLC.1497.txt,True,True,176,train
+sign_crops/Late Babylonian/SAG/BM.34998_0019_SAG.png,SAG,Late Babylonian,BM.34998,imgs/BM.34998.jpg,annotations/gt_BM.34998.txt,True,True,135,train
+sign_crops/Neo-Babylonian/KUL/NBC.6176_0021_KUL.png,KUL,Neo-Babylonian,NBC.6176,imgs/NBC.6176.jpg,annotations/gt_NBC.6176.txt,True,True,93,train
+sign_crops/Old Babylonian/IGI/CBS.1422_0142_IGI.png,IGI,Old Babylonian,CBS.1422,imgs/CBS.1422.jpg,annotations/gt_CBS.1422.txt,True,True,76,train
+sign_crops/Hellenistic/KA/BM.34035_0476_KA.png,KA,Hellenistic,BM.34035,imgs/BM.34035.jpg,annotations/gt_BM.34035.txt,True,True,84,train
+sign_crops/Old Babylonian/ŠU/YBC.6208_0011_ŠU.png,ŠU,Old Babylonian,YBC.6208,imgs/YBC.6208.jpg,annotations/gt_YBC.6208.txt,True,True,216,train
+sign_crops/Ur III/GI₄/U.11529_0007_GI₄.png,GI₄,Ur III,U.11529,imgs/U.11529.jpg,annotations/gt_U.11529.txt,True,True,60,train
+sign_crops/Hellenistic/AN/MLC.1881_0145_AN.png,AN,Hellenistic,MLC.1881,imgs/MLC.1881.jpg,annotations/gt_MLC.1881.txt,True,True,10,train
+sign_crops/Neo-Babylonian/GAR/BM.39788_0001_GAR.png,GAR,Neo-Babylonian,BM.39788,imgs/BM.39788.jpg,annotations/gt_BM.39788.txt,True,True,51,train
+sign_crops/Neo-Assyrian/URU/K.13804_0002_URU.png,URU,Neo-Assyrian,K.13804,imgs/K.13804.jpg,annotations/gt_K.13804.txt,True,True,163,train
+sign_crops/Old Babylonian/LU₂/CBS.1208_0357_LU₂.png,LU₂,Old Babylonian,CBS.1208,imgs/CBS.1208.jpg,annotations/gt_CBS.1208.txt,True,True,105,train
+sign_crops/Presargonic/SAG/HS.908_0040_SAG.png,SAG,Presargonic,HS.908,imgs/HS.908.jpg,annotations/gt_HS.908.txt,True,True,135,train
+sign_crops/Old Babylonian/DIŠ/HS.2078_0093_DIŠ.png,DIŠ,Old Babylonian,HS.2078,imgs/HS.2078.jpg,annotations/gt_HS.2078.txt,True,True,33,train
+sign_crops/Persian/A/YBC.4109_0021_A.png,A,Persian,YBC.4109,imgs/YBC.4109.jpg,annotations/gt_YBC.4109.txt,True,True,1,train
+sign_crops/Ur III/GAL/IM.136871_0011_GAL.png,GAL,Ur III,IM.136871,imgs/IM.136871.jpg,annotations/gt_IM.136871.txt,True,True,48,train
+sign_crops/Ur III/MAŠ₂/HS.1064_0003_MAŠ₂.png,MAŠ₂,Ur III,HS.1064,imgs/HS.1064.jpg,annotations/gt_HS.1064.txt,True,True,110,train
+sign_crops/Neo-Assyrian/HI/K.4003_0145_HI.png,HI,Neo-Assyrian,K.4003,imgs/K.4003.jpg,annotations/gt_K.4003.txt,True,True,69,train
+sign_crops/Neo-Assyrian/BARA₂/K.3414_0027_BARA₂.png,BARA₂,Neo-Assyrian,K.3414,imgs/K.3414.jpg,annotations/gt_K.3414.txt,True,True,22,train
+sign_crops/Hellenistic/TUM/K.3753_0445_TUM.png,TUM,Hellenistic,K.3753,imgs/K.3753.jpg,annotations/gt_K.3753.txt,True,True,155,train
+sign_crops/Neo-Babylonian/A/YBC.7489_0023_A.png,A,Neo-Babylonian,YBC.7489,imgs/YBC.7489.jpg,annotations/gt_YBC.7489.txt,True,True,1,train
+sign_crops/Neo-Babylonian/MU/HS.445_0177_MU.png,MU,Neo-Babylonian,HS.445,imgs/HS.445.jpg,annotations/gt_HS.445.txt,True,True,117,train
+sign_crops/Middle Assyrian/TU/VAT.8875_0036_TU.png,TU,Middle Assyrian,VAT.8875,imgs/VAT.8875.jpg,annotations/gt_VAT.8875.txt,True,True,152,train
+sign_crops/Hellenistic/LU₂/MLC.2130_0682_LU₂.png,LU₂,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,105,train
+sign_crops/Old Babylonian/ŠU/BM.42264_0017_ŠU.png,ŠU,Old Babylonian,BM.42264,imgs/BM.42264.jpg,annotations/gt_BM.42264.txt,True,True,216,train
+sign_crops/Old Babylonian/NAM/YBC.5732_0050_NAM.png,NAM,Old Babylonian,YBC.5732,imgs/YBC.5732.jpg,annotations/gt_YBC.5732.txt,True,True,121,train
+sign_crops/Presargonic/_HI×BAD_/MLC.1497_0144__HI×BAD_.png,_HI×BAD_,Presargonic,MLC.1497,imgs/MLC.1497.jpg,annotations/gt_MLC.1497.txt,True,True,181,train
+sign_crops/Neo-Babylonian/BU/CBS.1203_0022_BU.png,BU,Neo-Babylonian,CBS.1203,imgs/CBS.1203.jpg,annotations/gt_CBS.1203.txt,True,True,24,train
+sign_crops/Presargonic/_SAL.TUG₂_/NBC.2501_0481__SAL.TUG₂_.png,_SAL.TUG₂_,Presargonic,NBC.2501,imgs/NBC.2501.jpg,annotations/gt_NBC.2501.txt,True,True,193,train
+sign_crops/Old Babylonian/NI/YBC.5748_0035_NI.png,NI,Old Babylonian,YBC.5748,imgs/YBC.5748.jpg,annotations/gt_YBC.5748.txt,True,True,124,train
+sign_crops/Neo-Assyrian/KUR/K.3992_0000_KUR.png,KUR,Neo-Assyrian,K.3992,imgs/K.3992.jpg,annotations/gt_K.3992.txt,True,True,94,train
+sign_crops/Late Babylonian/KI/GCBC.665_0000_KI.png,KI,Late Babylonian,GCBC.665,imgs/GCBC.665.jpg,annotations/gt_GCBC.665.txt,True,True,89,train
+sign_crops/Parthian/U/BM.33550_0059_U.png,U,Parthian,BM.33550,imgs/BM.33550.jpg,annotations/gt_BM.33550.txt,True,True,157,train
+sign_crops/Hellenistic/RA/MLC.2130_0234_RA.png,RA,Hellenistic,MLC.2130,imgs/MLC.2130.jpg,annotations/gt_MLC.2130.txt,True,True,131,train
+sign_crops/Old Babylonian/DU/NBC.7349_0057_DU.png,DU,Old Babylonian,NBC.7349,imgs/NBC.7349.jpg,annotations/gt_NBC.7349.txt,True,True,34,train
+sign_crops/Old Assyrian/A/NBC.3674_0009_A.png,A,Old Assyrian,NBC.3674,imgs/NBC.3674.jpg,annotations/gt_NBC.3674.txt,True,True,1,train
+sign_crops/Old Babylonian/KA/HS.2086_0344_KA.png,KA,Old Babylonian,HS.2086,imgs/HS.2086.jpg,annotations/gt_HS.2086.txt,True,True,84,train
+sign_crops/Old Babylonian/E/CBS.1422_0072_E.png,E,Old Babylonian,CBS.1422,imgs/CBS.1422.jpg,annotations/gt_CBS.1422.txt,True,True,39,train
+sign_crops/Parthian/_HI×BAD_/BM.41780_0043__HI×BAD_.png,_HI×BAD_,Parthian,BM.41780,imgs/BM.41780.jpg,annotations/gt_BM.41780.txt,True,True,181,train
+sign_crops/Persian/HI/YBC.3836_0006_HI.png,HI,Persian,YBC.3836,imgs/YBC.3836.jpg,annotations/gt_YBC.3836.txt,True,True,69,train
+sign_crops/Neo-Babylonian/TA/BM.34679_0006_TA.png,TA,Neo-Babylonian,BM.34679,imgs/BM.34679.jpg,annotations/gt_BM.34679.txt,True,True,145,train
+sign_crops/Neo-Babylonian/GAR/BM.36465_0001_GAR.png,GAR,Neo-Babylonian,BM.36465,imgs/BM.36465.jpg,annotations/gt_BM.36465.txt,True,True,51,train
+sign_crops/Old Assyrian/RU/NBC.1681_0115_RU.png,RU,Old Assyrian,NBC.1681,imgs/NBC.1681.jpg,annotations/gt_NBC.1681.txt,True,True,133,train
+sign_crops/Neo-Assyrian/AŠ/Rm.253_0005_AŠ.png,AŠ,Neo-Assyrian,Rm.253,imgs/Rm.253.jpg,annotations/gt_Rm.253.txt,True,True,14,train
+sign_crops/Hellenistic/UD/BM.33869_0002_UD.png,UD,Hellenistic,BM.33869,imgs/BM.33869.jpg,annotations/gt_BM.33869.txt,True,True,159,train
+sign_crops/Old Babylonian/AN/HS.2119_0078_AN.png,AN,Old Babylonian,HS.2119,imgs/HS.2119.jpg,annotations/gt_HS.2119.txt,True,True,10,train
+sign_crops/Neo-Assyrian/GAR/IM.67571_0003_GAR.png,GAR,Neo-Assyrian,IM.67571,imgs/IM.67571.jpg,annotations/gt_IM.67571.txt,True,True,51,train
+sign_crops/Middle Babylonian/KAK/CBS.1590_0054_KAK.png,KAK,Middle Babylonian,CBS.1590,imgs/CBS.1590.jpg,annotations/gt_CBS.1590.txt,True,True,86,train
+sign_crops/Hellenistic/AŠ/BM.30117_0337_AŠ.png,AŠ,Hellenistic,BM.30117,imgs/BM.30117.jpg,annotations/gt_BM.30117.txt,True,True,14,train
+sign_crops/Old Babylonian/ŠU/NBC.6270_0001_ŠU.png,ŠU,Old Babylonian,NBC.6270,imgs/NBC.6270.jpg,annotations/gt_NBC.6270.txt,True,True,216,train
+sign_crops/Old Babylonian/UB/YBC.5148_0194_UB.png,UB,Old Babylonian,YBC.5148,imgs/YBC.5148.jpg,annotations/gt_YBC.5148.txt,True,True,158,train
