@@ -113,7 +113,7 @@ python .\linear_probe_dinov2_npz.py `
   --output_dir (Join-Path $resultsRoot "linear_probe_dinov2_224")
 ```
 
-### CLIP ViT-B/16
+### CLIP
 
 Extract the features, then train the linear probe on the saved 512-dimensional vectors.
 
