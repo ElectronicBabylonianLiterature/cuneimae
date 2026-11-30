@@ -12,15 +12,17 @@ This repository contains the implementation of CuneiMAE, a domain-specific self-
 
 ## Pretrained Weights and Synthetic Data
 
-Download the CuneiMAE checkpoints and synthetic data from [Google Drive](https://drive.google.com/drive/folders/1mLR_oqpKiDpL77wXQKWMgHUhNcCX7NmL).
+Download the CuneiMAE checkpoints and synthetic sign crops from [Google Drive](https://drive.google.com/drive/folders/1mLR_oqpKiDpL77wXQKWMgHUhNcCX7NmL).
 
 | File or folder | Description |
 |---|---|
-| `checkpoint-scratch-99.pth` | CuneiMAE pretrained from scratch on cuneiform sign crops for 100 epochs. |
-| `checkpoint-imagenet-38.pth` | CuneiMAE initialized from ImageNet-MAE weights and then pretrained on cuneiform sign crops for 39 epochs. |
+| `checkpoint-scratch-99.pth` | CuneiMAE ViT-B/16 pretrained from scratch on cuneiform sign crops for 100 epochs. |
+| `checkpoint-imagenet-38.pth` | CuneiMAE ViT-B/16 initialized from ImageNet-MAE weights and then pretrained on cuneiform sign crops for 39 epochs. |
 | `synthetic_data/` | Synthetic sign crops used in the external CSDD augmentation experiments. |
 
-Checkpoint filenames use zero-based epoch indices. Index `99` corresponds to 100 completed epochs, and index `38` corresponds to 39 completed epochs.
+The CuneiMAE checkpoint filenames use zero-based epoch indices. Index `99` corresponds to 100 completed epochs, and index `38` corresponds to 39 completed epochs.
+
+Download the original ImageNet-pretrained MAE ViT-B/16 weights (`mae_pretrain_vit_base.pth`) from the [official MAE repository](https://github.com/facebookresearch/mae).
 
 ## Table 1. Frozen Linear Probing on the Internal Dataset
 
