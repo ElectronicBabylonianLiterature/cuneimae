@@ -22,6 +22,138 @@ Download the CuneiMAE checkpoints and synthetic data from [Google Drive](https:/
 
 Checkpoint filenames use zero-based epoch indices. Index `99` corresponds to 100 completed epochs, and index `38` corresponds to 39 completed epochs.
 
+## Table 1. Frozen Linear Probing on the Internal Dataset
+
+Table 1 compares CuneiMAE, ImageNet-MAE, DINOv2, and CLIP on the same 218-class cuneiform sign splits. CuneiMAE and ImageNet-MAE use the MAE linear-probing script. For DINOv2 and CLIP, first extract frozen features for each split, then train a linear classifier on the saved features.
+
+Run the commands in PowerShell from the repository root in the same shell session.
+
+```powershell
+conda activate mae
+
+$dataDir = ".\data\cuneiform_linear_probe_dataset"
+$trainCsv = Join-Path $dataDir "train.csv"
+$valCsv = Join-Path $dataDir "val.csv"
+$testCsv = Join-Path $dataDir "test.csv"
+$resultsRoot = ".\results\table1"
+```
+
+### CuneiMAE and ImageNet-MAE
+
+Place `checkpoint-scratch-99.pth` from the linked Google Drive folder and the original ImageNet-MAE checkpoint `mae_pretrain_vit_base.pth` under `checkpoints/`.
+
+```powershell
+$models = @(
+    @{ Name = "cuneimae_100ep"; Checkpoint = ".\checkpoints\checkpoint-scratch-99.pth" }
+    @{ Name = "imagenet_mae"; Checkpoint = ".\checkpoints\mae_pretrain_vit_base.pth" }
+)
+
+foreach ($model in $models) {
+    $out = Join-Path $resultsRoot $model.Name
+    New-Item -ItemType Directory -Force $out | Out-Null
+
+    python .\main_linprobe_cuneiform.py `
+      --model vit_base_patch16 `
+      --train_csv $trainCsv `
+      --val_csv $valCsv `
+      --test_csv $testCsv `
+      --nb_classes 218 `
+      --finetune $model.Checkpoint `
+      --batch_size 64 `
+      --epochs 90 `
+      --num_workers 0 `
+      --seed 42 `
+      --output_dir $out `
+      --log_dir $out
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "Linear probing failed for $($model.Name)."
+    }
+}
+```
+
+### DINOv2
+
+Extract the features, then train the linear probe on the saved 768-dimensional vectors.
+
+```powershell
+$dinoFeatures = Join-Path $resultsRoot "dinov2_features_224"
+$env:KMP_DUPLICATE_LIB_OK = "TRUE"
+
+python .\extract_dinov2_features_chunked.py `
+  --train_csv $trainCsv `
+  --val_csv $valCsv `
+  --test_csv $testCsv `
+  --output_dir $dinoFeatures `
+  --batch_size 4 `
+  --chunk_size 1000 `
+  --num_workers 0 `
+  --device cuda
+
+if ($LASTEXITCODE -ne 0) {
+    throw "DINOv2 feature extraction failed."
+}
+
+python .\linear_probe_dinov2_npz.py `
+  --train_npz (Join-Path $dinoFeatures "dinov2_train.npz") `
+  --val_npz (Join-Path $dinoFeatures "dinov2_val.npz") `
+  --test_npz (Join-Path $dinoFeatures "dinov2_test.npz") `
+  --nb_classes 218 `
+  --expected_feature_dim 768 `
+  --batch_size 64 `
+  --epochs 90 `
+  --warmup_epochs 10 `
+  --blr 0.1 `
+  --min_lr 0 `
+  --weight_decay 0 `
+  --momentum 0.9 `
+  --seed 42 `
+  --num_workers 0 `
+  --device cuda `
+  --output_dir (Join-Path $resultsRoot "linear_probe_dinov2_224")
+```
+
+### CLIP ViT-B/16
+
+Extract the features, then train the linear probe on the saved 512-dimensional vectors.
+
+```powershell
+$clipFeatures = Join-Path $resultsRoot "clip_features_224"
+
+python .\extract_clip_features.py `
+  --train_csv $trainCsv `
+  --val_csv $valCsv `
+  --test_csv $testCsv `
+  --output_dir $clipFeatures `
+  --model "ViT-B/16" `
+  --batch_size 4 `
+  --num_workers 0 `
+  --seed 42 `
+  --device cuda
+
+if ($LASTEXITCODE -ne 0) {
+    throw "CLIP feature extraction failed."
+}
+
+python .\linear_probe_clip_npz.py `
+  --train_npz (Join-Path $clipFeatures "clip_train.npz") `
+  --val_npz (Join-Path $clipFeatures "clip_val.npz") `
+  --test_npz (Join-Path $clipFeatures "clip_test.npz") `
+  --nb_classes 218 `
+  --expected_feature_dim 512 `
+  --batch_size 64 `
+  --epochs 90 `
+  --warmup_epochs 10 `
+  --blr 0.1 `
+  --min_lr 0 `
+  --weight_decay 0 `
+  --momentum 0.9 `
+  --seed 42 `
+  --num_workers 0 `
+  --device cuda `
+  --output_dir (Join-Path $resultsRoot "linear_probe_clip_224")
+```
+
 ## Internal Label-Efficiency Fine-Tuning (Table 3)
 
 ### ImageNet-Initialized ResNet-18 Baseline
