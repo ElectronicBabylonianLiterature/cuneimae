@@ -212,7 +212,7 @@ python .\qualitative_knn_balanced.py `
   --output ".\results\qualitative_knn\qualitative_knn_balanced.png"
 ```
 
-## Internal k-NN Evaluation
+## Internal k-NN Evaluation (Table 4)
 
 We evaluate sign classification on the internal 218-class dataset using frozen ViT-B/16 embeddings from CuneiMAE and ImageNet-MAE. The training split serves as the gallery, and the test split supplies the queries. We evaluate `k = 1, 5, 10, 15, 20`.
 
