@@ -66,6 +66,68 @@ python .\qualitative_knn_balanced.py `
   --output ".\results\qualitative_knn\qualitative_knn_balanced.png"
 ```
 
+## Cross-Period Linear Probing (Table 5)
+
+These experiments evaluate how well frozen CuneiMAE representations transfer across periods. Each run initializes the encoder from the 100-epoch CuneiMAE checkpoint and uses the train, validation, and test CSVs for one transfer direction.
+
+| Transfer direction | Number of classes |
+|---|---:|
+| Old Babylonian → Middle Babylonian | 154 |
+| Middle Babylonian → Old Babylonian | 126 |
+| Old Babylonian → Neo-Assyrian | 149 |
+| Neo-Assyrian → Old Babylonian | 131 |
+
+Run the following in PowerShell from the repository root. Set `$checkpoint` to the location of the 100-epoch CuneiMAE checkpoint.
+
+```powershell
+$checkpoint = ".\checkpoints\cuneimae_100_epoch_checkpoint.pth"
+$splitRoot = ".\data\cross_period_splits"
+$outputRoot = ".\results\cross_period_linear_cuneimae_100epoch"
+
+if (-not (Test-Path -LiteralPath $checkpoint -PathType Leaf)) {
+    throw "Checkpoint not found: $checkpoint"
+}
+
+$transfers = @(
+    @{ Name = "OB_to_MB"; Split = "Old_Babylonian_to_Middle_Babylonian"; Classes = 154 }
+    @{ Name = "MB_to_OB"; Split = "Middle_Babylonian_to_Old_Babylonian"; Classes = 126 }
+    @{ Name = "OB_to_NA"; Split = "Old_Babylonian_to_Neo-Assyrian"; Classes = 149 }
+    @{ Name = "NA_to_OB"; Split = "Neo-Assyrian_to_Old_Babylonian"; Classes = 131 }
+)
+
+foreach ($transfer in $transfers) {
+    $dataDir = Join-Path $splitRoot $transfer.Split
+    $runDir = Join-Path $outputRoot "$($transfer.Name)_CuneiMAE_100epoch"
+
+    New-Item -ItemType Directory -Path $runDir -Force | Out-Null
+    Write-Host "Running $($transfer.Name)..."
+
+    $probeArgs = @(
+        "--model", "vit_base_patch16"
+        "--nb_classes", $transfer.Classes
+        "--batch_size", "64"
+        "--epochs", "90"
+        "--blr", "0.1"
+        "--weight_decay", "0"
+        "--warmup_epochs", "10"
+        "--seed", "42"
+        "--num_workers", "0"
+        "--finetune", $checkpoint
+        "--train_csv", (Join-Path $dataDir "train.csv")
+        "--val_csv", (Join-Path $dataDir "val.csv")
+        "--test_csv", (Join-Path $dataDir "test.csv")
+        "--output_dir", $runDir
+        "--log_dir", $runDir
+    )
+
+    python -u .\main_linprobe_cuneiform.py @probeArgs
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "Run failed for $($transfer.Name) with exit code $LASTEXITCODE."
+    }
+}
+```
+
 ## External CSDD Evaluation
 
 The experiments use the reconstructed 187-class CSDD-derived split. ResNet-18 and ViT-B/16 are ImageNet-initialized baselines; only the CuneiMAE experiments use the 100-epoch CuneiMAE checkpoint.
