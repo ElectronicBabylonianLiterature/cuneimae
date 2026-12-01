@@ -129,7 +129,15 @@ python .\linear_probe_dinov2_npz.py `
 
 ### CLIP
 
-Extract the features, then train the linear probe on the saved 512-dimensional vectors.
+### CLIP
+
+After installing the shared experiment dependencies, install OpenAI CLIP and `tqdm` in the same Python environment. Git is required for the installation command.
+
+```powershell
+python -m pip install tqdm "git+https://github.com/openai/CLIP.git"
+```
+
+Extract frozen CLIP ViT-B/16 features for the train, validation, and test splits, then train the linear probe on the saved 512-dimensional features.
 
 ```powershell
 $clipFeatures = Join-Path $resultsRoot "clip_features_224"
