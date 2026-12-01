@@ -38,6 +38,13 @@ python -m pip install -r requirements.txt
 ```
 
 Run the experiment commands from the repository root using the shell indicated in each code block. Place the downloaded checkpoints in `checkpoints/`.
+
+### Internal Benchmark Data
+
+Download the internal sign crops from the [CuneiMAE Internal Benchmark on Hugging Face](https://huggingface.co/datasets/asimniaz-lmu/cuneiMAE_internal_benchmark).
+
+Place the `sign_crops/` directory at the repository root and preserve its subdirectory structure. The internal split CSVs are in `data/cuneiform_linear_probe_dataset/`, and the label-efficiency subset CSVs are in `data/cuneiform_label_efficiency_subsets/`.
+
 ## Table 1. Frozen Linear Probing on the Internal Dataset
 
 Table 1 compares CuneiMAE, ImageNet-MAE, DINOv2, and CLIP on the same 218-class cuneiform sign splits. CuneiMAE and ImageNet-MAE use the MAE linear-probing script. For DINOv2 and CLIP, first extract frozen features for each split, then train a linear classifier on the saved features.
