@@ -272,7 +272,7 @@ Run the following in PowerShell from the repository root. Set `$checkpoint` to t
 
 ```powershell
 $checkpoint = ".\checkpoints\checkpoint-scratch-99.pth"
-$splitRoot = ".\data\cross_period_splits"
+$splitRoot = "path\to\cross_period_splits"
 $outputRoot = ".\results\cross_period_linear_cuneimae_100epoch"
 
 if (-not (Test-Path -LiteralPath $checkpoint -PathType Leaf)) {
@@ -326,7 +326,7 @@ We evaluate 10-nearest-neighbor sign classification with frozen ViT-B/16 embeddi
 Run the following in PowerShell from the repository root. Adjust the checkpoint paths to match your local setup.
 
 ```powershell
-$splitRoot = ".\data\cross_period_splits"
+$splitRoot = "path\to\cross_period_splits"
 $outputRoot = ".\results\cross_period_knn"
 
 $models = @(
