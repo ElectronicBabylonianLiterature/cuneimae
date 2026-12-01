@@ -26,9 +26,13 @@ The original ImageNet-pretrained MAE ViT-B/16 weights (`mae_pretrain_vit_base.pt
 
 ## Experiment Setup
 
-Use a Python environment with the dependencies required by the experiment. Run each command from the repository root in the shell indicated by its code block.
+The CuneiMAE experiments were run with Python 3.11.15. Install the pinned dependencies from the repository root with the following command.
 
-Place the checkpoint files in `checkpoints/` using the filenames shown above.
+```bash
+python -m pip install -r requirements.txt
+```
+
+Run the experiment commands from the repository root using the shell indicated in each code block. Place the downloaded checkpoints in `checkpoints/`.
 ## Table 1. Frozen Linear Probing on the Internal Dataset
 
 Table 1 compares CuneiMAE, ImageNet-MAE, DINOv2, and CLIP on the same 218-class cuneiform sign splits. CuneiMAE and ImageNet-MAE use the MAE linear-probing script. For DINOv2 and CLIP, first extract frozen features for each split, then train a linear classifier on the saved features.
