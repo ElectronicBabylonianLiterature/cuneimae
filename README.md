@@ -192,26 +192,6 @@ python .\main_finetune_cuneimae_label_efficiency_nocrop.py `
   --percentages 1 25 50 75 100
 ```
 
-## Qualitative Nearest-Neighbor Retrieval (Figure 2 in Supp. Material)
-
-Run the following command in PowerShell from the repository root. Adjust the CSV and checkpoint paths to match your setup. The CuneiMAE checkpoint is from the 100-epoch pretraining run.
-
-```powershell
-New-Item -ItemType Directory -Force ".\results\qualitative_knn" | Out-Null
-
-python .\qualitative_knn_balanced.py `
-  --gallery_csv ".\data\cuneiform_linear_probe_dataset\train.csv" `
-  --query_csv ".\data\cuneiform_linear_probe_dataset\test.csv" `
-  --imagenet_checkpoint ".\checkpoints\mae_pretrain_vit_base.pth" `
-  --cunei_checkpoint "\checkpoints\checkpoint-scratch-99.pth" `
-  --model vit_base_patch16 `
-  --neighbors 3 `
-  --batch_size 32 `
-  --seed 42 `
-  --device cuda `
-  --output ".\results\qualitative_knn\qualitative_knn_balanced.png"
-```
-
 ## Internal k-NN Evaluation (Table 4)
 
 We evaluate sign classification on the internal 218-class dataset using frozen ViT-B/16 embeddings from CuneiMAE and ImageNet-MAE. The training split serves as the gallery, and the test split supplies the queries. We evaluate `k = 1, 5, 10, 15, 20`.
@@ -617,6 +597,27 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
   --num_workers 0 \
   --seed 42
 ```
+
+## Qualitative Nearest-Neighbor Retrieval (Figure 2 in Supp. Material)
+
+Run the following command in PowerShell from the repository root. Adjust the CSV and checkpoint paths to match your setup. The CuneiMAE checkpoint is from the 100-epoch pretraining run.
+
+```powershell
+New-Item -ItemType Directory -Force ".\results\qualitative_knn" | Out-Null
+
+python .\qualitative_knn_balanced.py `
+  --gallery_csv ".\data\cuneiform_linear_probe_dataset\train.csv" `
+  --query_csv ".\data\cuneiform_linear_probe_dataset\test.csv" `
+  --imagenet_checkpoint ".\checkpoints\mae_pretrain_vit_base.pth" `
+  --cunei_checkpoint ".\checkpoints\checkpoint-scratch-99.pth" `
+  --model vit_base_patch16 `
+  --neighbors 3 `
+  --batch_size 32 `
+  --seed 42 `
+  --device cuda `
+  --output ".\results\qualitative_knn\qualitative_knn_balanced.png"
+```
+
 ## Acknowledgments
 
 CuneiMAE builds on the PyTorch implementation of Masked Autoencoders from [Facebook Research](https://github.com/facebookresearch/mae). We thank the contributors to the [Electronic Babylonian Literature sign-classification repository](https://github.com/ElectronicBabylonianLiterature/signs-classification) and the [cuneiform OCR data repository](https://github.com/ElectronicBabylonianLiterature/cuneiform-ocr-data) for making their code and resources available. We also thank the developers of [ProtoSnap](https://github.com/TAU-VAILab/ProtoSnap) for releasing the models used to generate synthetic sign samples.
