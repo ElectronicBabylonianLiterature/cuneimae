@@ -359,33 +359,29 @@ foreach ($model in $models) {
 
 ## External CSDD Evaluation
 
-The experiments use the reconstructed 187-class CSDD-derived split. ResNet-18 and ViT-B/16 are ImageNet-initialized baselines; only the CuneiMAE experiments use the 100-epoch CuneiMAE checkpoint.
+These experiments use the reconstructed 187-class CSDD-derived split. ResNet-18 and the ViT-B/16 baseline use ImageNet initialization. The CuneiMAE runs below use `checkpoint-scratch-99.pth`, pretrained from scratch for 100 epochs.
 
-### CuneiMAE Path Configuration
+### Data and Checkpoint Setup
 
-Set these paths for the CuneiMAE commands. Replace the examples with your paths, and run the Bash commands in the same shell session so the variables remain available.
+The split CSVs are in `data/external_preparation/`. Make the real and synthetic sign crops available at the paths expected by the dataset loaders. Download `checkpoint-scratch-99.pth` from [Pretrained Weights and Synthetic Data](#pretrained-weights-and-synthetic-data) and place it in `checkpoints/`.
+
+Run the PowerShell and Bash commands from the repository root. Before running any CuneiMAE command in Table 7 or Table 8, define these variables in the same Bash session.
 
 ```bash
-PROJECT_DIR="/path/to/cuneimae"
-DATA_DIR="/path/to/csdd_data"
-PRETRAINED_CHECKPOINT="/path/to/checkpoint-scratch-99.pth"
-RESULTS_DIR="/path/to/results"
+DATA_DIR="./data/external_preparation"
+PRETRAINED_CHECKPOINT="./checkpoints/checkpoint-scratch-99.pth"
+RESULTS_DIR="./results/csdd_cuneimae"
 
-TRAIN_CSV="$DATA_DIR/train.csv"
-VAL_CSV="$DATA_DIR/validation.csv"
-TEST_CSV="$DATA_DIR/test.csv"
-
-cd "$PROJECT_DIR"
-mkdir -p "$RESULTS_DIR"
+TRAIN_CSV="$DATA_DIR/external_train_probe.csv"
+VAL_CSV="$DATA_DIR/external_val_probe.csv"
+TEST_CSV="$DATA_DIR/external_test.csv"
 ```
 
-### Table 7: Real-Data and Staged Synthetic-Augmentation Experiments
+### Table 7. Real-Data and Staged Synthetic-Augmentation Experiments
 
-Table 7 reports sign-classification performance on the reconstructed 187-class CSDD-derived test split without cropping. In the staged settings, stage 1 uses 8 epochs of real-plus-synthetic training, followed by 10 epochs of fine-tuning on real data. SD and CN refer to samples generated with the released ProtoSnap diffusion and ControlNet models, respectively.
+Table 7 reports sign-classification performance using whole sign crops. Real-data baselines train for 10 epochs. Staged runs train for 8 epochs on real and synthetic data, then fine-tune for 10 epochs on real data only. SD and CN refer to samples generated with the released ProtoSnap diffusion and ControlNet models, respectively.
 
 #### ResNet-18 Real-Data Baseline
-
-This 10-epoch baseline uses ImageNet initialization and real CSDD training data.
 
 ```powershell
 python .\train_external_resnet18_nocrops.py `
@@ -404,11 +400,9 @@ python .\train_external_resnet18_nocrops.py `
 
 #### ResNet-18 Stage-Wise Fine-Tuning with SD-Augmented Data
 
-This ImageNet-initialized ResNet-18 uses SD-augmented data for 8 epochs, followed by 10 epochs of fine-tuning on real CSDD data.
-
 ```powershell
 python .\train_external_resnet18_sd_nocrop.py `
-  --stage1_train_csv ".\data\external_train_probe_plus_sd.csv" `
+  --stage1_train_csv ".\data\external_preparation\external_train_probe_plus_sd.csv" `
   --stage2_train_csv ".\data\external_preparation\external_train_probe.csv" `
   --val_csv ".\data\external_preparation\external_val_probe.csv" `
   --test_csv ".\data\external_preparation\external_test.csv" `
@@ -425,11 +419,9 @@ python .\train_external_resnet18_sd_nocrop.py `
 
 #### ResNet-18 Stage-Wise Fine-Tuning with CN-Augmented Data
 
-This ImageNet-initialized ResNet-18 uses CN-augmented data for 8 epochs, followed by 10 epochs of fine-tuning on real CSDD data.
-
 ```powershell
 python .\train_external_resnet18_cn_nocrop.py `
-  --stage1_train_csv ".\data\external_train_probe_plus_cn.csv" `
+  --stage1_train_csv ".\data\external_preparation\external_train_probe_plus_cn.csv" `
   --stage2_train_csv ".\data\external_preparation\external_train_probe.csv" `
   --val_csv ".\data\external_preparation\external_val_probe.csv" `
   --test_csv ".\data\external_preparation\external_test.csv" `
@@ -445,8 +437,6 @@ python .\train_external_resnet18_cn_nocrop.py `
 ```
 
 #### CuneiMAE Fine-Tuning on Real Data for 10 Epochs
-
-This run initializes from the 100-epoch CuneiMAE checkpoint and fine-tunes on real CSDD training data for 10 epochs.
 
 ```bash
 OUT="$RESULTS_DIR/finetuning_10_epochs"
@@ -473,15 +463,13 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
 
 #### CuneiMAE Stage-Wise Fine-Tuning with SD-Augmented Data
 
-This run initializes from the 100-epoch CuneiMAE checkpoint. Stage 1 uses SD-augmented data for 8 epochs, followed by 10 epochs of fine-tuning on real CSDD data.
-
 ```bash
 OUT="$RESULTS_DIR/stagewise_sd"
 mkdir -p "$OUT"
 
 python train_external_cuneimae_sd_nocrop.py \
-  --stage1_train_csv "$DATA_DIR/stage1_sd_train.csv" \
-  --stage2_train_csv "$DATA_DIR/stage2_train.csv" \
+  --stage1_train_csv "$DATA_DIR/external_train_probe_plus_sd.csv" \
+  --stage2_train_csv "$TRAIN_CSV" \
   --val_csv "$VAL_CSV" \
   --test_csv "$TEST_CSV" \
   --output_dir "$OUT" \
@@ -501,15 +489,13 @@ python train_external_cuneimae_sd_nocrop.py \
 
 #### CuneiMAE Stage-Wise Fine-Tuning with CN-Augmented Data
 
-This run initializes from the 100-epoch CuneiMAE checkpoint. Stage 1 uses CN-augmented data for 8 epochs, followed by 10 epochs of fine-tuning on real CSDD data.
-
 ```bash
 OUT="$RESULTS_DIR/stagewise_cn"
 mkdir -p "$OUT"
 
 python train_external_cuneimae_cn_nocrop.py \
-  --stage1_train_csv "$DATA_DIR/stage1_cn_train.csv" \
-  --stage2_train_csv "$DATA_DIR/stage2_train.csv" \
+  --stage1_train_csv "$DATA_DIR/external_train_probe_plus_cn.csv" \
+  --stage2_train_csv "$TRAIN_CSV" \
   --val_csv "$VAL_CSV" \
   --test_csv "$TEST_CSV" \
   --output_dir "$OUT" \
@@ -527,13 +513,11 @@ python train_external_cuneimae_cn_nocrop.py \
   --seed 42
 ```
 
-### Table 8: End-to-End Fine-Tuning for 90 Epochs
+### Table 8. End-to-End Fine-Tuning for 90 Epochs
 
-Table 8 reports fine-tuned performance on the reconstructed 187-class CSDD-derived test split. These experiments use 90 epochs of end-to-end fine-tuning without synthetic augmentation, with checkpoint selection based on validation performance.
+Table 8 uses the same real-data splits. All models are fine-tuned end to end for 90 epochs on real CSDD data, with checkpoint selection based on validation performance.
 
 #### ResNet-18 Full Fine-Tuning
-
-This 90-epoch ResNet-18 run uses ImageNet initialization.
 
 ```powershell
 python .\train_external_resnet18_nocrops.py `
@@ -551,8 +535,6 @@ python .\train_external_resnet18_nocrops.py `
 ```
 
 #### ImageNet-Initialized ViT-B/16 Fine-Tuning
-
-This 90-epoch ViT-B/16 run is the ImageNet-initialized baseline; it does not use CuneiMAE weights.
 
 ```powershell
 python .\train_external_imagenet_vit_nocrop.py `
@@ -572,8 +554,6 @@ python .\train_external_imagenet_vit_nocrop.py `
 ```
 
 #### CuneiMAE Full Fine-Tuning
-
-This 90-epoch run initializes from the 100-epoch CuneiMAE checkpoint and uses no synthetic augmentation.
 
 ```bash
 OUT="$RESULTS_DIR/full_finetuning_90_epochs"
@@ -597,7 +577,6 @@ python main_finetune_cuneiform_accuracy_nocrop2.py \
   --num_workers 0 \
   --seed 42
 ```
-
 ## Qualitative Nearest-Neighbor Retrieval (Figure 2 in Supp. Material)
 
 Run the following command in PowerShell from the repository root. Adjust the CSV and checkpoint paths to match your setup. The CuneiMAE checkpoint is from the 100-epoch pretraining run.
