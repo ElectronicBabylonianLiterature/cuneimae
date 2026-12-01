@@ -17,13 +17,18 @@ Download the CuneiMAE checkpoints and synthetic sign crops from [Google Drive](h
 | File or folder | Description |
 |---|---|
 | `checkpoint-scratch-99.pth` | CuneiMAE ViT-B/16 pretrained from scratch on cuneiform sign crops for 100 epochs. |
-| `checkpoint-imagenet-38.pth` | CuneiMAE ViT-B/16 initialized from ImageNet-MAE weights and then pretrained on cuneiform sign crops for 39 epochs. |
+| `checkpoint-imagenet-38.pth` | CuneiMAE ViT-B/16 initialized with ImageNet-MAE weights and then pretrained on cuneiform sign crops for 39 epochs. |
 | `synthetic_data/` | Synthetic sign crops used in the external CSDD augmentation experiments. |
 
-The CuneiMAE checkpoint filenames use zero-based epoch indices. Index `99` corresponds to 100 completed epochs, and index `38` corresponds to 39 completed epochs.
+The CuneiMAE checkpoint filenames use zero-based epoch indices.
 
-Download the original ImageNet-pretrained MAE ViT-B/16 weights (`mae_pretrain_vit_base.pth`) from the [official MAE repository](https://github.com/facebookresearch/mae).
+The original ImageNet-pretrained MAE ViT-B/16 weights (`mae_pretrain_vit_base.pth`) are available from the [official MAE repository](https://github.com/facebookresearch/mae).
 
+## Experiment Setup
+
+Use a Python environment with the dependencies required by the experiment. Run each command from the repository root in the shell indicated by its code block.
+
+Place the checkpoint files in `checkpoints/` using the filenames shown above.
 ## Table 1. Frozen Linear Probing on the Internal Dataset
 
 Table 1 compares CuneiMAE, ImageNet-MAE, DINOv2, and CLIP on the same 218-class cuneiform sign splits. CuneiMAE and ImageNet-MAE use the MAE linear-probing script. For DINOv2 and CLIP, first extract frozen features for each split, then train a linear classifier on the saved features.
