@@ -24,6 +24,11 @@ The CuneiMAE checkpoint filenames use zero-based epoch indices.
 
 The original ImageNet-pretrained MAE ViT-B/16 weights (`mae_pretrain_vit_base.pth`) are available from the [official MAE repository](https://github.com/facebookresearch/mae).
 
+### Pretraining Fragment Manifest
+
+[`cuneimae_pretraining_fragment_ids.csv`](data/pretraining/cuneimae_pretraining_fragment_ids.csv)
+lists the 79,218 fragment groups represented in the 940,602-crop CuneiMAE pretraining corpus. It covers both the training and validation splits and records each group ID, its split, and the original source ID spellings for matching against downstream dataset identifiers.
+
 ## Experiment Setup
 
 The CuneiMAE experiments were run with Python 3.11.15. Install the pinned dependencies from the repository root with the following command.
