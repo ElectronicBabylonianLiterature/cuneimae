@@ -40,8 +40,6 @@ Table 1 compares CuneiMAE, ImageNet-MAE, DINOv2, and CLIP on the same 218-class 
 Run the commands in PowerShell from the repository root in the same shell session.
 
 ```powershell
-conda activate mae
-
 $dataDir = ".\data\cuneiform_linear_probe_dataset"
 $trainCsv = Join-Path $dataDir "train.csv"
 $valCsv = Join-Path $dataDir "val.csv"
