@@ -363,9 +363,9 @@ These experiments use the reconstructed 187-class CSDD-derived split. ResNet-18 
 
 ### Data and Checkpoint Setup
 
-The split CSVs are in `data/external_preparation/`. Make the real and synthetic sign crops available at the paths expected by the dataset loaders. Download `checkpoint-scratch-99.pth` from [Pretrained Weights and Synthetic Data](#pretrained-weights-and-synthetic-data) and place it in `checkpoints/`.
+The split CSVs are in `data/external_preparation/`. Make the real and synthetic sign crops available at the paths expected by the dataset loaders.
 
-Run the PowerShell and Bash commands from the repository root. Before running any CuneiMAE command in Table 7 or Table 8, define these variables in the same Bash session.
+Before running a CuneiMAE command for Table 7 or Table 8, define the variables below in the same Bash session.
 
 ```bash
 DATA_DIR="./data/external_preparation"
