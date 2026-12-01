@@ -129,8 +129,6 @@ python .\linear_probe_dinov2_npz.py `
 
 ### CLIP
 
-### CLIP
-
 After installing the shared experiment dependencies, install OpenAI CLIP and `tqdm` in the same Python environment. Git is required for the installation command.
 
 ```powershell
