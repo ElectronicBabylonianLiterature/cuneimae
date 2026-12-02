@@ -626,6 +626,21 @@ python .\qualitative_knn_balanced.py `
   --output ".\results\qualitative_knn\qualitative_knn_balanced.png"
 ```
 
+## Citation
+
+If you use CuneiMAE or its benchmark splits, please cite the following preprint.
+
+```bibtex
+@misc{niaz2026cuneimae,
+  author        = {Niaz, Asim and Alper, Morris and Gordin, Shai and Jiménez, Enrique},
+  title         = {{Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation}},
+  year          = {2026},
+  eprint        = {2611.28712},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.28712v2}
+}
+```
+
 ## Acknowledgments
 
 CuneiMAE builds on the PyTorch implementation of Masked Autoencoders from [Facebook Research](https://github.com/facebookresearch/mae). We thank the contributors to the [Electronic Babylonian Literature sign-classification repository](https://github.com/ElectronicBabylonianLiterature/signs-classification) and the [cuneiform OCR data repository](https://github.com/ElectronicBabylonianLiterature/cuneiform-ocr-data) for making their code and resources available. We also thank the developers of [ProtoSnap](https://github.com/TAU-VAILab/ProtoSnap) for releasing the models used to generate synthetic sign samples.
