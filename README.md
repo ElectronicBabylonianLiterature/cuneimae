@@ -24,6 +24,47 @@ The CuneiMAE checkpoint filenames use zero-based epoch indices.
 
 The original ImageNet-pretrained MAE ViT-B/16 weights (`mae_pretrain_vit_base.pth`) are available from the [official MAE repository](https://github.com/facebookresearch/mae).
 
+## Pretraining CuneiMAE from scratch
+
+Run the commands below from the repository root in an environment with the repository dependencies, CUDA-enabled PyTorch, and the Hugging Face CLI. The release manifest selects 940,602 sign crops and defines the pretraining and validation splits.
+
+### Download the data
+
+```bash
+hf download asimniaz-lmu/cuneiMAE_internal_benchmark \
+    pretraining/swin_used_crops_835693_renamed.tar \
+    pretraining/cuneiform_train_only.tar \
+    pretraining/pretrain_group_split_release.csv \
+    pretraining/csdd_pretrain_matched_source_ids.txt \
+    --repo-type dataset --local-dir .
+```
+
+### Train on one GPU
+
+Keep the TARs in the order shown so they match the archive indices in the manifest.
+
+```bash
+python -u main_pretrain.py \
+    --tar_paths pretraining/swin_used_crops_835693_renamed.tar,pretraining/cuneiform_train_only.tar \
+    --split_manifest pretraining/pretrain_group_split_release.csv \
+    --exclude_source_ids_file pretraining/csdd_pretrain_matched_source_ids.txt \
+    --output_dir outputs/pretraining/cuneimae_vit_base_scratch/checkpoints \
+    --log_dir outputs/pretraining/cuneimae_vit_base_scratch/tensorboard \
+    --model mae_vit_base_patch16 \
+    --norm_pix_loss \
+    --mask_ratio 0.75 \
+    --batch_size 64 \
+    --accum_iter 4 \
+    --blr 1.5e-4 \
+    --weight_decay 0.05 \
+    --epochs 100 \
+    --warmup_epochs 5 \
+    --min_epochs 40 \
+    --patience 10 \
+    --min_delta 0.0 \
+    --num_workers 12
+```
+
 ### Pretraining Fragment Manifest
 
 [`cuneimae_pretraining_fragment_ids.csv`](data/pretraining/cuneimae_pretraining_fragment_ids.csv)
