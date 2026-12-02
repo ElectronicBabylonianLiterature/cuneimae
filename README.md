@@ -384,7 +384,11 @@ foreach ($model in $models) {
 
 ## External CSDD Evaluation
 
-These experiments use the reconstructed 187-class CSDD-derived split. ResNet-18 and the ViT-B/16 baseline use ImageNet initialization. The CuneiMAE runs below use `checkpoint-scratch-99.pth`, pretrained from scratch for 100 epochs.
+For external sign classification, we constructed training, validation, and test splits covering 187 classes from the Cuneiform Sign Detection Dataset (CSDD) released by Dencker et al. (2020). The ResNet-18 and ViT-B/16 baselines use ImageNet initialization.
+
+If you use these splits, please cite the CuneiMAE paper for the split construction and the following paper for the source dataset.
+
+> Tobias Dencker, Pablo Klinkisch, Stefan M. Maul, and Björn Ommer. “Deep learning of cuneiform sign detection with weak supervision using transliteration alignment.” *PLOS ONE*, 15(12), e0243039, 2020. [DOI](https://doi.org/10.1371/journal.pone.0243039)
 
 ### Data and Checkpoint Setup
 
