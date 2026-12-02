@@ -26,18 +26,16 @@ The original ImageNet-pretrained MAE ViT-B/16 weights (`mae_pretrain_vit_base.pt
 
 ## Pretraining CuneiMAE from scratch
 
-Run the commands below from the repository root in an environment with the repository dependencies, CUDA-enabled PyTorch, and the Hugging Face CLI. The release manifest selects 940,602 sign crops and defines the pretraining and validation splits.
+Run the training command from the repository root in an environment with the repository dependencies and CUDA-enabled PyTorch. The release manifest selects 940,602 sign crops and assigns them to the MAE training and validation splits.
 
-### Download the data
+### Download the pretraining data
 
-```bash
-hf download asimniaz-lmu/cuneiMAE_internal_benchmark \
-    pretraining/swin_used_crops_835693_renamed.tar \
-    pretraining/cuneiform_train_only.tar \
-    pretraining/pretrain_group_split_release.csv \
-    pretraining/csdd_pretrain_matched_source_ids.txt \
-    --repo-type dataset --local-dir .
-```
+Create a `pretraining/` folder in the repository root and save the four files below there with their original filenames. The training script reads the TAR archives directly.
+
+- [swin_used_crops_835693_renamed.tar](https://huggingface.co/datasets/asimniaz-lmu/cuneiMAE_internal_benchmark/resolve/main/pretraining/swin_used_crops_835693_renamed.tar)
+- [cuneiform_train_only.tar](https://huggingface.co/datasets/asimniaz-lmu/cuneiMAE_internal_benchmark/resolve/main/pretraining/cuneiform_train_only.tar)
+- [pretrain_group_split_release.csv](https://huggingface.co/datasets/asimniaz-lmu/cuneiMAE_internal_benchmark/resolve/main/pretraining/pretrain_group_split_release.csv)
+- [csdd_pretrain_matched_source_ids.txt](https://huggingface.co/datasets/asimniaz-lmu/cuneiMAE_internal_benchmark/resolve/main/pretraining/csdd_pretrain_matched_source_ids.txt)
 
 ### Train on one GPU
 
